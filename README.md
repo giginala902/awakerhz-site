@@ -24,7 +24,7 @@ Stile, colori e font sono **identici** al sito attuale (palette viola/ciano, fon
 AwakerHz-Site/
 ├─ index.html              Home (hero animato + tile delle aree + anteprima frequenze + missione + newsletter)
 ├─ frequencies.html        Le 9 frequenze Solfeggio (card espandibili) + video
-├─ books.html              Libri
+├─ books.html              Guide
 ├─ store.html              Store
 ├─ health.html             Salute & Cibo
 ├─ hidden-knowledge.html   Conoscenza Nascosta
@@ -79,7 +79,7 @@ Poi apri <http://localhost:8000> nel browser.
 
 ## Note
 
-- Pagine Libri / Store / Salute / Conoscenza Nascosta sono **impalcature pronte** con card
+- Pagine Guide / Store / Salute / Conoscenza Nascosta sono **impalcature pronte** con card
   segnaposto: appena hai i contenuti reali si riempiono in pochi minuti.
 - Questa versione è "in attesa" dei file originali: quando arriva l'altro PC valuteremo se
   migrare i contenuti o tenere questa base (lo stack qui è volutamente semplice e portabile).

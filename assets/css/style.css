@@ -875,14 +875,14 @@ footer {
   padding:5px 10px; border-radius:999px; line-height:1.3;
 }
 .kc-badge-clinical { background:rgba(34,211,238,.12); color:var(--cyan-l); border:1px solid rgba(34,211,238,.35); }
-.kc-badge-historical { background:rgba(245,158,11,.12); color:var(--gold); border:1px solid rgba(245,158,11,.4); }
+.kc-badge-historical { background:rgba(196,181,253,.12); color:#c4b5fd; border:1px solid rgba(196,181,253,.4); }
 .kc-badge-tradition { background:rgba(168,85,247,.14); color:var(--purple-l); border:1px solid rgba(168,85,247,.4); }
 .kc-author { font-size:12px; letter-spacing:1px; color:var(--cyan-l); margin:0; }
 .kc-title {
   font-family:'Cinzel',Georgia,serif; font-size:18px; line-height:1.3;
   color:var(--text); margin:0;
 }
-.kc-blurb { font-size:13px; color:var(--gold); line-height:1.55; margin:0; font-weight:600; }
+.kc-blurb { font-size:13px; color:#7dd3fc; line-height:1.55; margin:0; font-weight:600; }
 .kc-desc { font-size:13px; color:#A0AEC0; line-height:1.7; margin:0; font-weight:300; }
 .kc-block {
   background:rgba(255,255,255,.025);
@@ -897,13 +897,45 @@ footer {
 }
 .kc-block-risk .kc-label { color:var(--gold); }
 .kc-text { font-size:13px; color:var(--muted); line-height:1.65; margin:0; font-weight:300; }
-.kc-amazon {
-  margin-top:auto; align-self:flex-start;
-  font-size:11px; letter-spacing:1.6px; text-transform:uppercase;
-  color:var(--cyan-l); text-decoration:none;
-  border:1px solid var(--cyan); padding:7px 14px; border-radius:20px;
+.guides {
+  max-width:780px;
+  margin:0 auto;
+  text-align:center;
 }
-.kc-amazon:hover { background:rgba(6,182,212,.08); }
+.guides-lead {
+  font-size:clamp(16px,1.7vw,19px);
+  line-height:1.85;
+  color:#A0AEC0;
+  font-weight:300;
+  margin:0 auto 36px;
+  max-width:680px;
+}
+.guide-block {
+  margin:0 auto 34px;
+  padding:0 8px 8px;
+}
+.guide-block h2 {
+  font-family:'Cinzel',Georgia,serif;
+  font-size:clamp(18px,2vw,22px);
+  line-height:1.35;
+  color:var(--text);
+  margin:0 0 14px;
+  letter-spacing:.4px;
+}
+.guide-block p {
+  font-size:15px;
+  line-height:1.9;
+  color:#A0AEC0;
+  font-weight:300;
+  margin:0 auto 14px;
+  max-width:680px;
+}
+.guide-block p:last-child { margin-bottom:0; }
+@media (max-width:700px) {
+  .guides { padding:0 4px; }
+  .guides-lead, .guide-block p { font-size:15px; line-height:1.8; }
+  .guide-block { margin-bottom:28px; }
+}
 @media (max-width: 980px) and (min-width: 701px) {
   .card-grid .content-card,
   .kc-grid .kc-card {

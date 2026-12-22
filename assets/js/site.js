@@ -16,7 +16,7 @@
   const NAV_ITEMS = [
     { page: 'home',        href: 'index.html',            key: 'nav.home',        en: 'Home' },
     { page: 'frequencies', href: 'frequencies.html',      key: 'nav.frequencies', en: 'Frequencies' },
-    { page: 'books',       href: 'books.html',            key: 'nav.books',       en: 'Books' },
+    { page: 'books',       href: 'books.html',            key: 'nav.books',       en: 'Guides' },
     { page: 'store',       href: 'store.html',            key: 'nav.store',       en: 'Store' },
     { page: 'health',      href: 'health.html',           key: 'nav.health',      en: 'Health & Food' },
     { page: 'sleepfocus',  href: 'sleep-focus.html',      key: 'nav.sleepfocus',  en: 'Sleep & Focus' },
@@ -64,7 +64,7 @@
         <a href="${X_URL}" target="_blank" rel="noopener noreferrer">X</a>
         <a href="${SHOP_URL}" data-shop-link data-i18n="nav.store">Store</a>
         <a href="frequencies.html" data-i18n="nav.frequencies">Frequencies</a>
-        <a href="books.html" data-i18n="nav.books">Books</a>
+        <a href="books.html" data-i18n="nav.books">Guides</a>
         <a href="health.html" data-i18n="nav.health">Health &amp; Food</a>
         <a href="about.html" data-i18n="nav.about">Manifesto</a>
         <a href="mailto:contact@awakerhz.com">contact@awakerhz.com</a>

@@ -28,8 +28,8 @@ def check_copy():
             for token in FORBIDDEN:
                 if token in c["author"]:
                     bad.append(f"{c['id']}.author: {token}")
-    if len(CARDS) != 59:
-        bad.append(f"expected 59 cards, got {len(CARDS)}")
+    if len(CARDS) != 50:
+        bad.append(f"expected 50 cards, got {len(CARDS)}")
     if len(set(ids)) != len(ids):
         bad.append("duplicate ids")
     missing_photo = [i for i in ids if not os.path.isfile(os.path.join(IMG, i + ".jpg"))]
@@ -52,9 +52,6 @@ def card_payload(c):
     }
     if c.get("author"):
         out["author"] = c["author"]
-    if c.get("amazon"):
-        q = c["amazon"].replace(" ", "+")
-        out["amazon"] = f"https://www.amazon.com/s?k={q}"
     return out
 
 
@@ -161,29 +158,27 @@ def main():
         "topics": [card_payload(c) for c in CARDS if c["section"] == "hidden"],
     })
 
-    book_groups = [
-        ("sleep", {"it": "Sonno e ritmi circadiani", "en": "Sleep and circadian rhythms", "es": "Sueno y ritmos circadianos"}),
-        ("breath", {"it": "Respiro e fisiologia", "en": "Breath and physiology", "es": "Respiracion y fisiologia"}),
-        ("nutrition", {"it": "Nutrizione e microbioma", "en": "Nutrition and microbiome", "es": "Nutricion y microbioma"}),
-        ("sound", {"it": "Suono e neuroscienze", "en": "Sound and neuroscience", "es": "Sonido y neurociencia"}),
-        ("focus", {"it": "Focus profondo", "en": "Deep focus", "es": "Enfoque profundo"}),
-        ("ancient", {"it": "Conoscenza antica", "en": "Ancient knowledge", "es": "Conocimiento antiguo"}),
-    ]
-    dump("books.json", {
-        "sections": [
-            {
-                "id": gid,
-                "title": title,
-                "intro": {
-                    "it": "Titoli verificati, con autore e anno. Il link Amazon e una ricerca pronta da sostituire con un affiliato.",
-                    "en": "Verified titles, with author and year. The Amazon link is a search ready to swap for an affiliate URL.",
-                    "es": "Titulos verificados, con autor y ano. El enlace de Amazon es una busqueda lista para sustituir por un afiliado.",
-                },
-                "books": [card_payload(c) for c in CARDS if c["section"] == "books" and c["group"] == gid],
-            }
-            for gid, title in book_groups
-        ]
-    })
+    guides_path = os.path.join(DATA, "books.json")
+    with open(guides_path, encoding="utf-8") as f:
+        guides = json.load(f)
+    themes = guides.get("themes") or []
+    if len(themes) != 6:
+        raise SystemExit(f"expected 6 guide themes, got {len(themes)}")
+    guide_bad = []
+    def walk(obj, path):
+        if isinstance(obj, dict):
+            for k, v in obj.items():
+                walk(v, f"{path}.{k}")
+        elif isinstance(obj, list):
+            for i, v in enumerate(obj):
+                walk(v, f"{path}[{i}]")
+        elif isinstance(obj, str):
+            for token in FORBIDDEN:
+                if token in obj:
+                    guide_bad.append(f"{path}: {token}")
+    walk(guides, "books")
+    if guide_bad:
+        raise SystemExit("Guide copy check failed:\n" + "\n".join(guide_bad))
     print(f"Wrote {len(CARDS)} cards")
 
 

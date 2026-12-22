@@ -27,7 +27,7 @@ EXPECTED_CARDS = {
     "frequencies.html": 10,
     "sleep-focus.html": 10,
     "hidden-knowledge.html": 8,
-    "books.html": 9,
+    "books.html": 0,
 }
 
 
@@ -111,7 +111,14 @@ def main():
                     shot_name = "store_desktop.png"
                 if shot_name:
                     page.screenshot(path=os.path.join(OUT, shot_name), full_page=False)
-                if path in EXPECTED_CARDS:
+                if path == "books.html":
+                    guides = page.locator(".guide-block").count()
+                    nav = page.locator('.nav-links a[data-page-link="books"]').inner_text()
+                    if guides != 6:
+                        report["issues"].append(f"{path} {vp_name}: expected 6 guide themes, got {guides}")
+                    if nav.strip().lower() != "guides":
+                        report["issues"].append(f"{path} {vp_name}: nav label is {nav!r}")
+                if path in EXPECTED_CARDS and EXPECTED_CARDS[path]:
                     page.locator(".kc-card").first.scroll_into_view_if_needed()
                     page.wait_for_timeout(200)
                     page.screenshot(path=os.path.join(OUT, f"{path.replace('.html','')}_cards_{vp_name}.png"), full_page=False)
