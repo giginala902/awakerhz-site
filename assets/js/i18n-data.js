@@ -12,6 +12,8 @@ window.I18N = {
     /* nav */
     "nav.home": "Home",
     "nav.frequencies": "Frequenze",
+    "nav.ask": "Chiedi AwakerHz",
+    "nav.ask.short": "Ask",
     "nav.books": "Guide",
     "nav.store": "Store",
     "nav.health": "Salute & Cibo",
@@ -147,6 +149,15 @@ window.I18N = {
     "books.sub": "Sei temi pratici su sonno, respiro, nutrizione, suono, focus e conoscenza antica.",
     "books.notice.title": "Elenco selezionato in arrivo",
     "books.notice.text": "Sto curando la mia lista di letture consigliate. Torna presto per la collezione completa.",
+    "ask.eyebrow": "Guida locale",
+    "ask.title": "Chiedi AwakerHz",
+    "ask.sub": "Fai una domanda breve di tutti i giorni. Le risposte restano su questo dispositivo e usano solo le schede verificate gia pubblicate sul sito.",
+    "ask.label": "La tua domanda",
+    "ask.placeholder": "Scrivi una domanda, per esempio Ho mal di testa",
+    "ask.submit": "Chiedi",
+    "ask.chips": "Esempi rapidi",
+    "ask.disclaimer.title": "Avvertenza medica",
+    "ask.disclaimer.text": "Questa pagina offre informazioni educative generali tratte dalle schede AwakerHz. Non e una diagnosi ne un trattamento medico e non sostituisce il parere di un clinico qualificato. Se i sintomi sono gravi, improvvisi o preoccupanti, cerca assistenza medica.",
 
     /* pagina Store */
     "store.eyebrow": "Negozio",
@@ -185,6 +196,8 @@ window.I18N = {
     /* nav */
     "nav.home": "Inicio",
     "nav.frequencies": "Frecuencias",
+    "nav.ask": "Pregunta AwakerHz",
+    "nav.ask.short": "Ask",
     "nav.books": "Guías",
     "nav.store": "Tienda",
     "nav.health": "Salud & Comida",
@@ -320,6 +333,15 @@ window.I18N = {
     "books.sub": "Seis temas prácticos sobre sueño, respiración, nutrición, sonido, enfoque y conocimiento antiguo.",
     "books.notice.title": "Lista seleccionada próximamente",
     "books.notice.text": "Estoy curando mi lista de lecturas recomendadas. Vuelve pronto para ver la colección completa.",
+    "ask.eyebrow": "Guia local",
+    "ask.title": "Pregunta AwakerHz",
+    "ask.sub": "Haz una pregunta breve de cada dia. Las respuestas se quedan en este dispositivo y usan solo las fichas verificadas ya publicadas en el sitio.",
+    "ask.label": "Tu pregunta",
+    "ask.placeholder": "Escribe una pregunta, por ejemplo Tengo dolor de cabeza",
+    "ask.submit": "Preguntar",
+    "ask.chips": "Ejemplos rapidos",
+    "ask.disclaimer.title": "Aviso medico",
+    "ask.disclaimer.text": "Esta pagina ofrece informacion educativa general tomada de las fichas de AwakerHz. No es un diagnostico ni un tratamiento medico y no sustituye la atencion de un clinico cualificado. Si los sintomas son graves, repentinos o preocupantes, busca atencion medica.",
 
     /* página Tienda */
     "store.eyebrow": "Tienda",

@@ -16,6 +16,7 @@
   const NAV_ITEMS = [
     { page: 'home',        href: 'index.html',            key: 'nav.home',        en: 'Home' },
     { page: 'frequencies', href: 'frequencies.html',      key: 'nav.frequencies', en: 'Frequencies' },
+    { page: 'ask',         href: 'ask.html',              key: 'nav.ask',         en: 'Ask AwakerHz', short: 'Ask' },
     { page: 'books',       href: 'books.html',            key: 'nav.books',       en: 'Guides' },
     { page: 'store',       href: 'store.html',            key: 'nav.store',       en: 'Store' },
     { page: 'health',      href: 'health.html',           key: 'nav.health',      en: 'Health & Food' },
@@ -24,9 +25,16 @@
     { page: 'about',       href: 'about.html',            key: 'nav.about',       en: 'Manifesto' }
   ];
 
+  function navLabel(i, shortOk) {
+    if (shortOk && i.short) {
+      return `<span class="nav-label-full" data-i18n="${i.key}">${i.en}</span><span class="nav-label-short" data-i18n="nav.ask.short">${i.short}</span>`;
+    }
+    return `<span data-i18n="${i.key}">${i.en}</span>`;
+  }
+
   function navLinks(cls) {
     return NAV_ITEMS.map(i =>
-      `<a class="${cls}" data-page-link="${i.page}" href="${i.href}" data-i18n="${i.key}">${i.en}</a>`
+      `<a class="${cls}" data-page-link="${i.page}" href="${i.href}">${navLabel(i, false)}</a>`
     ).join('');
   }
 
@@ -43,7 +51,7 @@
       <nav id="mainNav">
         <a href="index.html" class="nav-logo">AWAKERHZ</a>
         <ul class="nav-links">
-          ${NAV_ITEMS.map(i => `<li><a data-page-link="${i.page}" href="${i.href}" data-i18n="${i.key}">${i.en}</a></li>`).join('')}
+          ${NAV_ITEMS.map(i => `<li><a data-page-link="${i.page}" href="${i.href}">${navLabel(i, true)}</a></li>`).join('')}
         </ul>
         <button class="nav-ham" type="button" aria-label="Menu" id="navHam">☰</button>
       </nav>
@@ -64,6 +72,7 @@
         <a href="${X_URL}" target="_blank" rel="noopener noreferrer">X</a>
         <a href="${SHOP_URL}" data-shop-link data-i18n="nav.store">Store</a>
         <a href="frequencies.html" data-i18n="nav.frequencies">Frequencies</a>
+        <a href="ask.html" data-i18n="nav.ask">Ask AwakerHz</a>
         <a href="books.html" data-i18n="nav.books">Guides</a>
         <a href="health.html" data-i18n="nav.health">Health &amp; Food</a>
         <a href="about.html" data-i18n="nav.about">Manifesto</a>

@@ -24,6 +24,7 @@ Stile, colori e font sono **identici** al sito attuale (palette viola/ciano, fon
 AwakerHz-Site/
 ├─ index.html              Home (hero animato + tile delle aree + anteprima frequenze + missione + newsletter)
 ├─ frequencies.html        Le 9 frequenze Solfeggio (card espandibili) + video
+├─ ask.html                Ask AwakerHz, risposte locali dalle schede del sito
 ├─ books.html              Guide
 ├─ store.html              Store
 ├─ health.html             Salute & Cibo
