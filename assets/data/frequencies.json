@@ -1,0 +1,334 @@
+{
+  "sections": [
+    {
+      "id": "science",
+      "title": {
+        "it": "Scienza acustica",
+        "en": "Acoustic science",
+        "es": "Ciencia acustica"
+      },
+      "intro": {
+        "it": "Sei schede su neuroscienze, mascheramento acustico, voce, cimatica e risonanza di Schumann, con il livello di evidenza dichiarato.",
+        "en": "Six cards on neuroscience, acoustic masking, voice, cymatics and Schumann resonance, with the evidence level stated.",
+        "es": "Seis fichas sobre neurociencia, enmascaramiento acustico, voz, cimatica y resonancia de Schumann, con el nivel de evidencia declarado."
+      },
+      "items": [
+        {
+          "id": "f-40hz",
+          "image": "assets/img/cards/f-40hz.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Stimolazione 40 Hz (onde Gamma)",
+            "en": "40 Hz stimulation (Gamma waves)",
+            "es": "Estimulacion 40 Hz (ondas Gamma)"
+          },
+          "blurb": {
+            "it": "Ricerca MIT GENUS su sincronizzazione neurale.",
+            "en": "MIT GENUS research on neural synchrony.",
+            "es": "Investigacion MIT GENUS sobre sincronia neural."
+          },
+          "description": {
+            "it": "Il laboratorio di Li-Huei Tsai al MIT studia la stimolazione sensoriale (suono e luce) a 40 Hz: studi clinici preliminari esplorano l'effetto su sincronizzazione gamma e supporto cognitivo.",
+            "en": "Li-Huei Tsai's lab at MIT studies 40 Hz sensory stimulation (sound and light): preliminary clinical work explores effects on gamma synchrony and cognitive support.",
+            "es": "El laboratorio de Li-Huei Tsai en el MIT estudia la estimulacion sensorial (sonido y luz) a 40 Hz: estudios clinicos preliminares exploran el efecto sobre la sincronia gamma y el apoyo cognitivo."
+          },
+          "usage": {
+            "it": "Sessioni di ascolto da 20-30 minuti con treni di impulsi a 40 Hz a volume confortevole durante studio o lavoro mentale. Non e una terapia medica.",
+            "en": "Listening sessions of 20-30 minutes with 40 Hz pulse trains at a comfortable volume during study or mental work. This is not medical therapy.",
+            "es": "Sesiones de escucha de 20-30 minutos con trenes de pulsos a 40 Hz a volumen comodo durante el estudio o el trabajo mental. No es una terapia medica."
+          },
+          "risks": {
+            "it": "Usare stimolazione luminosa stroboscopica a 40 Hz e rischioso in soggetti con epilessia fotosensibile o emicrania; volumi alti o sessioni troppo lunghe causano affaticamento uditivo e irritabilita. Non sostituisce cure mediche.",
+            "en": "Strobe light at 40 Hz is risky for people with photosensitive epilepsy or migraine; high volume or overly long sessions cause hearing fatigue and irritability. It does not replace medical care.",
+            "es": "Usar estimulacion luminosa estroboscopica a 40 Hz es arriesgado en personas con epilepsia fotosensible o migrana; volumenes altos o sesiones demasiado largas causan fatiga auditiva e irritabilidad. No sustituye la atencion medica."
+          }
+        },
+        {
+          "id": "f-binaural",
+          "image": "assets/img/cards/f-binaural.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Battimenti binaurali Alpha (8-12 Hz) e Theta (4-8 Hz)",
+            "en": "Alpha (8-12 Hz) and Theta (4-8 Hz) binaural beats",
+            "es": "Pulsos binaurales Alfa (8-12 Hz) y Theta (4-8 Hz)"
+          },
+          "blurb": {
+            "it": "Effetti modesti ma misurabili su ansia e attenzione.",
+            "en": "Modest but measurable effects on anxiety and attention.",
+            "es": "Efectos modestos pero medibles sobre ansiedad y atencion."
+          },
+          "description": {
+            "it": "Presentando due toni leggermente diversi in cuffia (es. 200 Hz e 210 Hz), il cervello percepisce un battito di 10 Hz. La meta-analisi di Garcia-Argibay et al. (2019) rileva effetti moderati su ansia e memoria, dipendenti dalla durata.",
+            "en": "When two slightly different tones reach each ear (for example 200 Hz and 210 Hz), the brain perceives a 10 Hz beat. The meta-analysis by Garcia-Argibay et al. (2019) finds moderate effects on anxiety and memory, depending on duration.",
+            "es": "Al presentar dos tonos ligeramente distintos en auriculares (p. ej. 200 Hz y 210 Hz), el cerebro percibe un pulso de 10 Hz. El metaanalisis de Garcia-Argibay et al. (2019) halla efectos moderados sobre ansiedad y memoria, segun la duracion."
+          },
+          "usage": {
+            "it": "Usare cuffie stereo per 15-30 minuti a volume basso-medio (45-55 dB). Alpha per calma vigile, Theta per rilassamento profondo.",
+            "en": "Use stereo headphones for 15-30 minutes at low to medium volume (45-55 dB). Alpha for alert calm, Theta for deep relaxation.",
+            "es": "Usar auriculares estereo durante 15-30 minutos a volumen bajo-medio (45-55 dB). Alfa para calma vigil, Theta para relajacion profunda."
+          },
+          "risks": {
+            "it": "Ascoltarli senza cuffie stereo annulla l'effetto binaurale. Volumi eccessivi affaticano l'udito; tracce Theta durante la guida o lavori a rischio possono indurre sonnolenza e cali di vigilanza.",
+            "en": "Listening without stereo headphones cancels the binaural effect. Excess volume fatigues hearing; Theta tracks while driving or doing risky work can cause drowsiness and lapses of vigilance.",
+            "es": "Escucharlos sin auriculares estereo anula el efecto binaural. Volumenes excesivos fatigan el oido; pistas Theta al conducir o en trabajos de riesgo pueden inducir somnolencia y bajadas de vigilancia."
+          }
+        },
+        {
+          "id": "f-noise",
+          "image": "assets/img/cards/f-noise.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Rumore rosa e rumore marrone",
+            "en": "Pink noise and brown noise",
+            "es": "Ruido rosa y ruido marron"
+          },
+          "blurb": {
+            "it": "Mascheramento acustico per sonno e concentrazione.",
+            "en": "Acoustic masking for sleep and focus.",
+            "es": "Enmascaramiento acustico para sueno y concentracion."
+          },
+          "description": {
+            "it": "Il rumore rosa (-3 dB/ottava) e marrone (-6 dB/ottava) attenuano le alte frequenze stridenti e mascherano i rumori ambientali improvvisi che frammentano sonno e attenzione.",
+            "en": "Pink noise (-3 dB/octave) and brown noise (-6 dB/octave) soften harsh high frequencies and mask sudden room sounds that fragment sleep and attention.",
+            "es": "El ruido rosa (-3 dB/octava) y el marron (-6 dB/octava) atenuan las altas frecuencias estridentes y enmascaran ruidos ambientales bruscos que fragmentan sueno y atencion."
+          },
+          "usage": {
+            "it": "Riproduzione continua in sottofondo a volume basso (sotto 50 dB per il sonno, mai cuffie in-ear ad alto volume tutta la notte).",
+            "en": "Continuous low-volume playback (under 50 dB for sleep; never loud in-ear headphones all night).",
+            "es": "Reproduccion continua de fondo a volumen bajo (por debajo de 50 dB para dormir; nunca auriculares intrauditivos a alto volumen toda la noche)."
+          },
+          "risks": {
+            "it": "Dormire in ambienti con picchi di rumore improvvisi provoca micro-risvegli anche se non li ricordi. Al contrario, tenere il rumore di fondo sopra i 60-65 dB o in cuffia tutta la notte danneggia l'udito e irrita il condotto uditivo.",
+            "en": "Sleeping where sudden noise peaks occur causes micro-awakenings even if you do not remember them. Conversely, background noise above 60-65 dB or headphones all night harms hearing and irritates the ear canal.",
+            "es": "Dormir donde hay picos de ruido bruscos provoca microdespertares aunque no se recuerden. Al contrario, mantener el fondo por encima de 60-65 dB o con auriculares toda la noche dana el oido e irrita el conducto auditivo."
+          }
+        },
+        {
+          "id": "f-vagal",
+          "image": "assets/img/cards/f-vagal.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Suono vocale prolungato e HRV",
+            "en": "Sustained vocal sound and HRV",
+            "es": "Sonido vocal prolongado y HRV"
+          },
+          "blurb": {
+            "it": "Espirazione lunga + vibrazione laringea.",
+            "en": "Long exhale + laryngeal vibration.",
+            "es": "Exhalacion larga + vibracion laringea."
+          },
+          "description": {
+            "it": "Emettere suoni continui a bassa frequenza allunga l'espirazione (circa 6 respiri/min), sincronizzando frequenza cardiaca e respiro (aritmia sinusale respiratoria) e aumentando la variabilita cardiaca (HRV).",
+            "en": "Sustained low vocal tones lengthen the exhale (about 6 breaths/min), syncing heart rate with breath (respiratory sinus arrhythmia) and raising heart rate variability (HRV).",
+            "es": "Emitir sonidos continuos de baja frecuencia alarga la exhalacion (unos 6 respiraciones/min), sincronizando frecuencia cardiaca y respiracion (arritmia sinusal respiratoria) y aumentando la variabilidad cardiaca (HRV)."
+          },
+          "usage": {
+            "it": "5 minuti di vocalizzazione lenta (es. mmm o omm) con espirazione di 6-8 secondi, seduti con schiena dritta.",
+            "en": "5 minutes of slow vocalizing (for example mmm or omm) with a 6-8 second exhale, seated with a straight back.",
+            "es": "5 minutos de vocalizacion lenta (p. ej. mmm u omm) con exhalacion de 6-8 segundos, sentado con la espalda recta."
+          },
+          "risks": {
+            "it": "Trascurare il rallentamento respiratorio lascia un tono simpatico elevato (HRV bassa, recupero scarso sotto stress). Forzare l'apnea o la gola in caso di laringite provoca tensione e capogiri.",
+            "en": "Skipping slower breathing leaves a high sympathetic tone (low HRV, poor recovery under stress). Forcing breath holds or the throat during laryngitis causes strain and dizziness.",
+            "es": "Descuidar la respiracion lenta deja un tono simpatico elevado (HRV baja, mala recuperacion bajo estres). Forzar la apnea o la garganta con laringitis provoca tension y mareos."
+          }
+        },
+        {
+          "id": "f-cymatics",
+          "image": "assets/img/cards/f-cymatics.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Cimatica e figure di Chladni",
+            "en": "Cymatics and Chladni figures",
+            "es": "Cimatica y figuras de Chladni"
+          },
+          "blurb": {
+            "it": "Fisica reale delle onde stazionarie nella materia.",
+            "en": "Real physics of standing waves in matter.",
+            "es": "Fisica real de las ondas estacionarias en la materia."
+          },
+          "description": {
+            "it": "Ernst Chladni (1787) dimostro che una piastra vibrante con sabbia forma nodi geometrici precisi in base a frequenza e forma del supporto. Dimostra la fisica della risonanza meccanica, senza implicare effetti medici automatici.",
+            "en": "Ernst Chladni (1787) showed that a vibrating plate with sand forms precise geometric nodes based on frequency and plate shape. It demonstrates mechanical resonance physics, without implying automatic medical effects.",
+            "es": "Ernst Chladni (1787) demostro que una placa vibrante con arena forma nodos geometricos precisos segun la frecuencia y la forma del soporte. Demuestra la fisica de la resonancia mecanica, sin implicar efectos medicos automaticos."
+          },
+          "usage": {
+            "it": "Sezione divulgativa ideale per video visivi AwakerHz: collegare fisica reale delle onde stazionarie e musica.",
+            "en": "A clear explainer for AwakerHz visual videos: link real standing-wave physics with music.",
+            "es": "Ficha divulgativa ideal para videos visuales AwakerHz: unir la fisica real de las ondas estacionarias y la musica."
+          },
+          "risks": {
+            "it": "Errore tipico da evitare: spacciare figure di sabbia su metallo come prova che una frequenza ristruttura le cellule. Mescolare fisica reale e claim pseudoscientifici fa perdere credibilita al sito.",
+            "en": "A typical error to avoid: presenting sand figures on metal as proof that a frequency restructures cells. Mixing real physics with pseudoscientific claims costs the site credibility.",
+            "es": "Error tipico a evitar: presentar figuras de arena sobre metal como prueba de que una frecuencia reestructura las celulas. Mezclar fisica real y afirmaciones pseudocientificas resta credibilidad al sitio."
+          }
+        },
+        {
+          "id": "f-schumann",
+          "image": "assets/img/cards/f-schumann.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Risonanza di Schumann (7,83 Hz)",
+            "en": "Schumann resonance (7.83 Hz)",
+            "es": "Resonancia de Schumann (7,83 Hz)"
+          },
+          "blurb": {
+            "it": "Fisica della cavita Terra-ionosfera, non cura clinica.",
+            "en": "Earth-ionosphere cavity physics, not a clinical cure.",
+            "es": "Fisica de la cavidad Tierra-ionosfera, no una cura clinica."
+          },
+          "description": {
+            "it": "E una frequenza elettromagnetica reale (picco fondamentale 7,83 Hz) generata dai fulmini nella cavita tra superficie terrestre e ionosfera. L'uso audio a 7,83 Hz e solo una trasposizione acustica in banda Theta/Alpha.",
+            "en": "It is a real electromagnetic frequency (fundamental peak 7.83 Hz) generated by lightning in the cavity between Earth's surface and the ionosphere. Audio use at 7.83 Hz is only an acoustic transposition into the Theta/Alpha band.",
+            "es": "Es una frecuencia electromagnetica real (pico fundamental 7,83 Hz) generada por los rayos en la cavidad entre la superficie terrestre y la ionosfera. El uso de audio a 7,83 Hz es solo una transposicion acustica a la banda Theta/Alfa."
+          },
+          "usage": {
+            "it": "Ascolto in cuffia come binaurale 7,83 Hz per 15-20 minuti di rilassamento, specificando sul sito la distinzione tra fisica atmosferica e uso meditativo.",
+            "en": "Listen on headphones as a 7.83 Hz binaural for 15-20 minutes of relaxation, stating clearly the difference between atmospheric physics and meditative use.",
+            "es": "Escucha con auriculares como binaural de 7,83 Hz durante 15-20 minutos de relajacion, dejando clara la distincion entre fisica atmosferica y uso meditativo."
+          },
+          "risks": {
+            "it": "Presentarla come terapia medica o confondere onde elettromagnetiche atmosferiche con onde sonore e un errore tecnico che espone il brand a critiche e sfiducia.",
+            "en": "Presenting it as medical therapy, or confusing atmospheric electromagnetic waves with sound waves, is a technical error that exposes the brand to criticism and distrust.",
+            "es": "Presentarla como terapia medica o confundir ondas electromagneticas atmosfericas con ondas sonoras es un error tecnico que expone la marca a criticas y desconfianza."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tradition",
+      "title": {
+        "it": "Tradizioni sonore",
+        "en": "Sound traditions",
+        "es": "Tradiciones sonoras"
+      },
+      "intro": {
+        "it": "Quattro pratiche simboliche presentate con trasparenza: utili come ascolto contemplativo, senza promesse cliniche.",
+        "en": "Four symbolic practices presented transparently: useful as contemplative listening, without clinical promises.",
+        "es": "Cuatro practicas simbolicas presentadas con transparencia: utiles como escucha contemplativa, sin promesas clinicas."
+      },
+      "items": [
+        {
+          "id": "f-solfeggio",
+          "image": "assets/img/cards/f-solfeggio.svg",
+          "evidence": "tradition",
+          "title": {
+            "it": "Scale Solfeggio moderne (174 - 963 Hz)",
+            "en": "Modern Solfeggio scales (174 - 963 Hz)",
+            "es": "Escalas Solfeggio modernas (174 - 963 Hz)"
+          },
+          "blurb": {
+            "it": "Strumento contemplativo moderno, origine storica chiarita.",
+            "en": "A modern contemplative tool, with historical origin clarified.",
+            "es": "Herramienta contemplativa moderna, con origen historico aclarado."
+          },
+          "description": {
+            "it": "I nomi delle note derivano dall'inno di Guido d'Arezzo (XI sec.), ma le frequenze specifiche (396, 417, 528, 639, 741, 852 Hz) sono una codifica moderna degli anni '90. Utili come ambient rilassante, non esistono prove cliniche di riparazione del DNA.",
+            "en": "The note names come from Guido d'Arezzo's hymn (11th century), but the specific frequencies (396, 417, 528, 639, 741, 852 Hz) are a modern 1990s coding. Useful as relaxing ambient sound; there is no clinical proof of DNA repair.",
+            "es": "Los nombres de las notas derivan del himno de Guido d'Arezzo (siglo XI), pero las frecuencias concretas (396, 417, 528, 639, 741, 852 Hz) son una codificacion moderna de los anos 90. Utiles como ambient relajante; no hay pruebas clinicas de reparacion del ADN."
+          },
+          "usage": {
+            "it": "Ascolto in sottofondo per meditazione, respirazione o sonno a volume basso, presentandole con onesta come pratica sonora contemplativa.",
+            "en": "Low-volume background listening for meditation, breathing or sleep, presented honestly as a contemplative sound practice.",
+            "es": "Escucha de fondo para meditacion, respiracion o sueno a volumen bajo, presentandolas con honestidad como practica sonora contemplativa."
+          },
+          "risks": {
+            "it": "Rischio principale: usarle al posto di cure mediche reali o promettere guarigione cellulare/DNA (falso scientificamente e rischioso anche per le policy di monetizzazione/ads).",
+            "en": "Main risk: using them instead of real medical care, or promising cell/DNA healing (scientifically false and also risky for monetization and ads policies).",
+            "es": "Riesgo principal: usarlas en lugar de atencion medica real o prometer curacion celular/ADN (falso cientificamente y arriesgado tambien para politicas de monetizacion y anuncios)."
+          }
+        },
+        {
+          "id": "f-432",
+          "image": "assets/img/cards/f-432.svg",
+          "evidence": "tradition",
+          "title": {
+            "it": "Intonazione 432 Hz vs 440 Hz",
+            "en": "432 Hz vs 440 Hz tuning",
+            "es": "Afinacion 432 Hz vs 440 Hz"
+          },
+          "blurb": {
+            "it": "Differenza timbrica sottile, scelta estetica.",
+            "en": "A subtle timbre difference, an aesthetic choice.",
+            "es": "Diferencia timbrica sutil, una eleccion estetica."
+          },
+          "description": {
+            "it": "Accordare il La a 432 Hz abbassa il pitch di circa 32 cent rispetto allo standard ISO 440 Hz. Alcuni ascoltatori lo percepiscono piu caldo; piccoli studi preliminari non provano benefici medici superiori.",
+            "en": "Tuning A to 432 Hz lowers pitch by about 32 cents versus the ISO 440 Hz standard. Some listeners hear it as warmer; small preliminary studies do not prove superior medical benefits.",
+            "es": "Afinar el La a 432 Hz baja el tono unos 32 cents respecto al estandar ISO 440 Hz. Algunos oyentes lo perciben mas calido; pequenos estudios preliminares no prueban beneficios medicos superiores."
+          },
+          "usage": {
+            "it": "Proporre tracce a 432 Hz come alternativa rilassante e meno brillante per l'ascolto serale.",
+            "en": "Offer 432 Hz tracks as a softer, less bright option for evening listening.",
+            "es": "Proponer pistas a 432 Hz como alternativa mas suave y menos brillante para la escucha nocturna."
+          },
+          "risks": {
+            "it": "Diffondere bufale storiche sul 440 Hz (frequenza di controllo) scredita il sito presso il pubblico informato; il volume eccessivo resta il vero rischio uditivo indipendentemente dall'accordatura.",
+            "en": "Spreading historical myths about 440 Hz (a control frequency) discredits the site with informed listeners; excess volume remains the real hearing risk regardless of tuning.",
+            "es": "Difundir bulos historicos sobre el 440 Hz (frecuencia de control) desacredita el sitio ante el publico informado; el volumen excesivo sigue siendo el verdadero riesgo auditivo con cualquier afinacion."
+          }
+        },
+        {
+          "id": "f-bowls",
+          "image": "assets/img/cards/f-bowls.svg",
+          "evidence": "tradition",
+          "title": {
+            "it": "Campane tibetane e gong",
+            "en": "Tibetan bowls and gongs",
+            "es": "Cuencos tibetanos y gongs"
+          },
+          "blurb": {
+            "it": "Armonici ricchi per favorire lo stato parasimpatico.",
+            "en": "Rich harmonics that favor a parasympathetic state.",
+            "es": "Armonicos ricos que favorecen el estado parasimpatico."
+          },
+          "description": {
+            "it": "Il decadimento lungo e ricco di armonici attira l'attenzione uditiva e riduce il rimuginio mentale. Piccoli studi osservazionali riportano cali di tensione percepita, legati al rilassamento acustico.",
+            "en": "A long, harmonic-rich decay holds auditory attention and reduces mental rumination. Small observational studies report drops in perceived tension linked to acoustic relaxation.",
+            "es": "El decaimiento largo y rico en armonicos atrae la atencion auditiva y reduce la rumiacion mental. Pequenos estudios observacionales recogen bajadas de tension percibida ligadas a la relajacion acustica."
+          },
+          "usage": {
+            "it": "10-20 minuti a fine giornata in ambiente silenzioso, da sdraiati con respiro lento.",
+            "en": "10-20 minutes at the end of the day in a quiet room, lying down with slow breathing.",
+            "es": "10-20 minutos al final del dia en un ambiente silencioso, tumbado con respiracion lenta."
+          },
+          "risks": {
+            "it": "Colpi di gong o campane troppo vicini alle orecchie o ad alto volume possono causare fastidio, acufeni temporanei o mal di testa in soggetti con iperacusia o emicrania.",
+            "en": "Gong or bowl strikes too close to the ears or at high volume can cause discomfort, temporary tinnitus or headache in people with hyperacusis or migraine.",
+            "es": "Golpes de gong o cuencos demasiado cerca de los oidos o a alto volumen pueden causar molestia, acufenos temporales o dolor de cabeza en personas con hiperacusia o migrana."
+          }
+        },
+        {
+          "id": "f-chakras",
+          "image": "assets/img/cards/f-chakras.svg",
+          "evidence": "tradition",
+          "title": {
+            "it": "Sistema dei 7 Chakra",
+            "en": "The 7 Chakra system",
+            "es": "El sistema de los 7 chakras"
+          },
+          "blurb": {
+            "it": "Mappa simbolica della tradizione yogica.",
+            "en": "A symbolic map from yogic tradition.",
+            "es": "Mapa simbolico de la tradicion yoguica."
+          },
+          "description": {
+            "it": "Struttura storica delle tradizioni tantriche e yogiche usata per focalizzare attenzione corporea e respiro. Non corrisponde a organi o ghiandole misurabili in senso biomedico.",
+            "en": "A historical framework from tantric and yogic traditions used to focus body attention and breath. It does not map to measurable organs or glands in a biomedical sense.",
+            "es": "Estructura historica de las tradiciones tantricas y yoguicas usada para enfocar la atencion corporal y la respiracion. No corresponde a organos o glandulas medibles en sentido biomedico."
+          },
+          "usage": {
+            "it": "Usare come guida meditativa di body-scan (attenzione dal basso verso l'alto), etichettandola chiaramente come tradizione simbolica.",
+            "en": "Use it as a body-scan meditation guide (attention from base to crown), labeled clearly as symbolic tradition.",
+            "es": "Usarlo como guia meditativa de body-scan (atencion de abajo hacia arriba), etiquetandolo claramente como tradicion simbolica."
+          },
+          "risks": {
+            "it": "Trattare i chakra come diagnosi clinica di disturbi fisici o psicologici ritarda interventi medici efficaci; mantenerli come metafora meditativa evita confusione.",
+            "en": "Treating chakras as a clinical diagnosis of physical or psychological disorders delays effective medical care; keeping them as a meditative metaphor avoids confusion.",
+            "es": "Tratar los chakras como diagnostico clinico de trastornos fisicos o psicologicos retrasa intervenciones medicas eficaces; mantenerlos como metafora meditativa evita confusion."
+          }
+        }
+      ]
+    }
+  ]
+}

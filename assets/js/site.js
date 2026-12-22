@@ -8,6 +8,9 @@
 (function () {
 
   const YT = 'https://youtube.com/@AwakerHz';
+  const X_URL = 'https://x.com/thereal_Awaker';
+  // Swap this to the Fourthwall shop URL when it is ready.
+  const SHOP_URL = 'store.html';
 
   /* ─────────────── HEADER ─────────────── */
   const NAV_ITEMS = [
@@ -36,19 +39,20 @@
   }
 
   const HEADER = `
-    <nav id="mainNav">
-      <a href="index.html" class="nav-logo">AWAKERHZ</a>
-      <ul class="nav-links">
-        ${NAV_ITEMS.map(i => `<li><a data-page-link="${i.page}" href="${i.href}" data-i18n="${i.key}">${i.en}</a></li>`).join('')}
-      </ul>
-      <div class="nav-right">
-        ${langSwitch()}
+    <div class="site-chrome">
+      <nav id="mainNav">
+        <a href="index.html" class="nav-logo">AWAKERHZ</a>
+        <ul class="nav-links">
+          ${NAV_ITEMS.map(i => `<li><a data-page-link="${i.page}" href="${i.href}" data-i18n="${i.key}">${i.en}</a></li>`).join('')}
+        </ul>
+        <button class="nav-ham" type="button" aria-label="Menu" id="navHam">☰</button>
+      </nav>
+      <div class="lang-bar" id="langBar" role="navigation" aria-label="Language">
+        ${langSwitch('lang-switch-bar')}
       </div>
-      <button class="nav-ham" type="button" aria-label="Menu" id="navHam">☰</button>
-    </nav>
+    </div>
     <div class="nav-mobile" id="mobileMenu">
       ${navLinks('')}
-      ${langSwitch('lang-switch-mobile')}
     </div>`;
 
   const FOOTER = `
@@ -57,7 +61,8 @@
       <div class="footer-logo">AWAKERHZ</div>
       <div class="footer-tagline" data-i18n="footer.tagline">Awaken body, mind and consciousness</div>
       <div class="footer-links">
-        <a href="${YT}" target="_blank" rel="noopener">YouTube</a>
+        <a href="${X_URL}" target="_blank" rel="noopener noreferrer">X</a>
+        <a href="${SHOP_URL}" data-shop-link data-i18n="nav.store">Store</a>
         <a href="frequencies.html" data-i18n="nav.frequencies">Frequencies</a>
         <a href="books.html" data-i18n="nav.books">Books</a>
         <a href="health.html" data-i18n="nav.health">Health &amp; Food</a>
@@ -91,6 +96,7 @@
     wireFreqRows();
     wireSubtabs();
     wireSocials();
+    wireShopLinks();
     wireNewsletter();
     wireFadeIn();
     cookieBanner();
@@ -236,11 +242,15 @@
     });
   }
 
-  // link social non ancora configurati (href="#") → non far saltare la pagina
-  function wireSocials() {
-    document.addEventListener('click', (e) => {
-      const a = e.target.closest('.hero-social[data-soon]');
-      if (a) e.preventDefault();
+  function wireSocials() {}
+
+  function wireShopLinks() {
+    document.querySelectorAll('[data-shop-link]').forEach(a => {
+      a.setAttribute('href', SHOP_URL);
+      if (/^https?:/i.test(SHOP_URL)) {
+        a.setAttribute('target', '_blank');
+        a.setAttribute('rel', 'noopener noreferrer');
+      }
     });
   }
 
