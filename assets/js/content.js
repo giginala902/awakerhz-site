@@ -40,7 +40,7 @@
 
   function knowledgeCard(item) {
     const img = item.image
-      ? `<div class="kc-visual"><img src="${esc(item.image)}" alt="" width="320" height="180" loading="lazy"></div>`
+      ? `<div class="kc-visual"><img src="${esc(item.image)}" alt="" width="800" height="500" loading="lazy"></div>`
       : '';
     const author = item.author ? `<p class="kc-author">${esc(item.author)}</p>` : '';
     const amazon = item.amazon

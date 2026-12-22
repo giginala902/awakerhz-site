@@ -7,7 +7,7 @@
   "topics": [
     {
       "id": "sf-temp",
-      "image": "assets/img/cards/sf-temp.svg",
+      "image": "assets/images/cards/sf-temp.jpg",
       "evidence": "clinical",
       "title": {
         "it": "Termoregolazione: 17-19 C e doccia calda serale",
@@ -37,7 +37,7 @@
     },
     {
       "id": "sf-cherry",
-      "image": "assets/img/cards/sf-cherry.svg",
+      "image": "assets/images/cards/sf-cherry.jpg",
       "evidence": "clinical",
       "title": {
         "it": "Succo di amarena (Prunus cerasus)",
@@ -67,7 +67,7 @@
     },
     {
       "id": "sf-mag-gly",
-      "image": "assets/img/cards/sf-mag-gly.svg",
+      "image": "assets/images/cards/sf-mag-gly.jpg",
       "evidence": "clinical",
       "title": {
         "it": "Magnesio e glicina (dieta o integrazione mirata)",
@@ -97,7 +97,7 @@
     },
     {
       "id": "sf-lux",
-      "image": "assets/img/cards/sf-lux.svg",
+      "image": "assets/images/cards/sf-lux.jpg",
       "evidence": "clinical",
       "title": {
         "it": "Soglia luce serale sotto 10 lux",
@@ -127,7 +127,7 @@
     },
     {
       "id": "sf-nsdr",
-      "image": "assets/img/cards/sf-nsdr.svg",
+      "image": "assets/images/cards/sf-nsdr.jpg",
       "evidence": "clinical",
       "title": {
         "it": "Protocollo risveglio notturno (NSDR / controllo stimolo)",

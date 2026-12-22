@@ -1,16 +1,15 @@
 #!/usr/bin/env python3
-"""Generate JSON content files and SVG card visuals."""
+"""Generate JSON content files. Card images are local photographs."""
 import json
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 from cards_data import CARDS
-from svg_motifs import MOTIFS, render
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DATA = os.path.join(ROOT, "assets", "data")
-IMG = os.path.join(ROOT, "assets", "img", "cards")
+IMG = os.path.join(ROOT, "assets", "images", "cards")
 
 FORBIDDEN = ("--", "—", "–")
 
@@ -33,20 +32,17 @@ def check_copy():
         bad.append(f"expected 59 cards, got {len(CARDS)}")
     if len(set(ids)) != len(ids):
         bad.append("duplicate ids")
-    missing_svg = [i for i in ids if i not in MOTIFS]
-    if missing_svg:
-        bad.append("missing motifs: " + ", ".join(missing_svg))
-    extra_svg = [i for i in MOTIFS if i not in ids]
-    if extra_svg:
-        bad.append("extra motifs: " + ", ".join(extra_svg))
+    missing_photo = [i for i in ids if not os.path.isfile(os.path.join(IMG, i + ".jpg"))]
+    if missing_photo:
+        bad.append("missing photos: " + ", ".join(missing_photo))
     if bad:
-        raise SystemExit("Copy/SVG check failed:\n" + "\n".join(bad))
+        raise SystemExit("Copy/photo check failed:\n" + "\n".join(bad))
 
 
 def card_payload(c):
     out = {
         "id": c["id"],
-        "image": f"assets/img/cards/{c['id']}.svg",
+        "image": f"assets/images/cards/{c['id']}.jpg",
         "evidence": c["evidence"],
         "title": c["title"],
         "blurb": c["blurb"],
@@ -84,10 +80,6 @@ def groups(section, mapping):
 
 def main():
     check_copy()
-    os.makedirs(IMG, exist_ok=True)
-    for c in CARDS:
-        with open(os.path.join(IMG, c["id"] + ".svg"), "w", encoding="utf-8") as f:
-            f.write(render(c["id"]))
 
     dump("food.json", {
         "disclaimer": {
@@ -192,7 +184,7 @@ def main():
             for gid, title in book_groups
         ]
     })
-    print(f"Wrote {len(CARDS)} cards and SVG visuals")
+    print(f"Wrote {len(CARDS)} cards")
 
 
 if __name__ == "__main__":

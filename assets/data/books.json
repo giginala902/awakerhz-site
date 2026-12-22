@@ -15,7 +15,7 @@
       "books": [
         {
           "id": "b-walker",
-          "image": "assets/img/cards/b-walker.svg",
+          "image": "assets/images/cards/b-walker.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Why We Sleep",
@@ -47,7 +47,7 @@
         },
         {
           "id": "b-panda",
-          "image": "assets/img/cards/b-panda.svg",
+          "image": "assets/images/cards/b-panda.jpg",
           "evidence": "clinical",
           "title": {
             "it": "The Circadian Code",
@@ -94,7 +94,7 @@
       "books": [
         {
           "id": "b-nestor",
-          "image": "assets/img/cards/b-nestor.svg",
+          "image": "assets/images/cards/b-nestor.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Breath: The New Science of a Lost Art",
@@ -141,7 +141,7 @@
       "books": [
         {
           "id": "b-bulsiewicz",
-          "image": "assets/img/cards/b-bulsiewicz.svg",
+          "image": "assets/images/cards/b-bulsiewicz.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Fiber Fueled",
@@ -173,7 +173,7 @@
         },
         {
           "id": "b-sonnenburg",
-          "image": "assets/img/cards/b-sonnenburg.svg",
+          "image": "assets/images/cards/b-sonnenburg.jpg",
           "evidence": "clinical",
           "title": {
             "it": "The Good Gut",
@@ -220,7 +220,7 @@
       "books": [
         {
           "id": "b-levitin",
-          "image": "assets/img/cards/b-levitin.svg",
+          "image": "assets/images/cards/b-levitin.jpg",
           "evidence": "clinical",
           "title": {
             "it": "This Is Your Brain on Music",
@@ -252,7 +252,7 @@
         },
         {
           "id": "b-sacks",
-          "image": "assets/img/cards/b-sacks.svg",
+          "image": "assets/images/cards/b-sacks.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Musicophilia",
@@ -299,7 +299,7 @@
       "books": [
         {
           "id": "b-newport",
-          "image": "assets/img/cards/b-newport.svg",
+          "image": "assets/images/cards/b-newport.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Deep Work",
@@ -346,7 +346,7 @@
       "books": [
         {
           "id": "b-marchant",
-          "image": "assets/img/cards/b-marchant.svg",
+          "image": "assets/images/cards/b-marchant.jpg",
           "evidence": "historical",
           "title": {
             "it": "Decoding the Heavens",

@@ -857,10 +857,17 @@ footer {
 }
 .kc-visual {
   background:linear-gradient(135deg,#0f0825,#051a2a);
-  aspect-ratio:16/9;
+  width:100%;
+  aspect-ratio:16 / 10;
   overflow:hidden;
 }
-.kc-visual img { width:100%; height:100%; object-fit:cover; display:block; }
+.kc-visual img {
+  width:100%;
+  height:100%;
+  aspect-ratio:16 / 10;
+  object-fit:cover;
+  display:block;
+}
 .kc-body { padding:18px 18px 20px; display:flex; flex-direction:column; gap:10px; flex:1; }
 .kc-badge {
   align-self:flex-start;

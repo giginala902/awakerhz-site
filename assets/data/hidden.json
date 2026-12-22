@@ -7,7 +7,7 @@
   "topics": [
     {
       "id": "hk-concrete",
-      "image": "assets/img/cards/hk-concrete.svg",
+      "image": "assets/images/cards/hk-concrete.jpg",
       "evidence": "clinical",
       "title": {
         "it": "Calcestruzzo marino romano autoriparante",
@@ -37,7 +37,7 @@
     },
     {
       "id": "hk-antikythera",
-      "image": "assets/img/cards/hk-antikythera.svg",
+      "image": "assets/images/cards/hk-antikythera.jpg",
       "evidence": "historical",
       "title": {
         "it": "Meccanismo di Anticitera",
@@ -67,7 +67,7 @@
     },
     {
       "id": "hk-damascus",
-      "image": "assets/img/cards/hk-damascus.svg",
+      "image": "assets/images/cards/hk-damascus.jpg",
       "evidence": "clinical",
       "title": {
         "it": "Acciaio di Damasco e metallurgia Wootz",
@@ -97,7 +97,7 @@
     },
     {
       "id": "hk-epidaurus",
-      "image": "assets/img/cards/hk-epidaurus.svg",
+      "image": "assets/images/cards/hk-epidaurus.jpg",
       "evidence": "clinical",
       "title": {
         "it": "Acustica del Teatro di Epidauro",
@@ -127,7 +127,7 @@
     },
     {
       "id": "hk-hypogeum",
-      "image": "assets/img/cards/hk-hypogeum.svg",
+      "image": "assets/images/cards/hk-hypogeum.jpg",
       "evidence": "historical",
       "title": {
         "it": "Ipogeo di Hal-Saflieni (Malta)",
@@ -157,7 +157,7 @@
     },
     {
       "id": "hk-finsen",
-      "image": "assets/img/cards/hk-finsen.svg",
+      "image": "assets/images/cards/hk-finsen.jpg",
       "evidence": "historical",
       "title": {
         "it": "Elioterapia e fototerapia: il Nobel del 1903",
@@ -187,7 +187,7 @@
     },
     {
       "id": "hk-tesla",
-      "image": "assets/img/cards/hk-tesla.svg",
+      "image": "assets/images/cards/hk-tesla.jpg",
       "evidence": "historical",
       "title": {
         "it": "Nikola Tesla: brevetti reali vs miti",
@@ -217,7 +217,7 @@
     },
     {
       "id": "hk-ferment",
-      "image": "assets/img/cards/hk-ferment.svg",
+      "image": "assets/images/cards/hk-ferment.jpg",
       "evidence": "historical",
       "title": {
         "it": "Fermentazione antica come biotecnologia domestica",
