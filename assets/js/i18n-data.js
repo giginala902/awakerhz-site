@@ -18,10 +18,11 @@ window.I18N = {
     "nav.sleepfocus": "Sonno e Focus",
     "sf.eyebrow": "Riposo e Concentrazione",
     "sf.title": "Sonno e Focus",
-    "sf.intro": "Consigli pratici e le frequenze adatte a ogni obiettivo: rallentare e dormire meglio la sera, trovare una concentrazione calma di giorno. Idee semplici da provare e adattare a te.",
+    "sf.intro": "Cinque protocolli avanzati per il sonno e cinque per il focus, ciascuno con uso pratico, cautele e badge di evidenza.",
     "sftab.sleep": "Sonno",
     "sftab.focus": "Focus",
     "nav.hidden": "Conoscenza Nascosta",
+    "hidden.eyebrow": "Storia documentata",
     "nav.about": "Manifesto",
     "nav.subscribe": "▶ Iscriviti",
 
@@ -30,6 +31,8 @@ window.I18N = {
     "hero.tagline": "Risveglia corpo, mente e coscienza",
     "hero.btn_sub": "Iscriviti su YouTube",
     "hero.btn_explore": "Esplora le Frequenze ↓",
+    "hero.btn_x": "@thereal_Awaker",
+    "hero.btn_shop": "Shop",
 
     /* home — esplora */
     "home.explore.label": "Esplora",
@@ -37,11 +40,11 @@ window.I18N = {
     "home.explore.sub": "Frequenze, conoscenza e strumenti per corpo, mente e spirito.",
     "intro.label": "Cos'è AwakerHz",
     "intro.text": "AwakerHz è una piattaforma di ricerca e condivisione dedicata a pratiche, conoscenze e scoperte deliberatamente escluse dai canali mainstream. Attraverso frequenze vibrazionali, antiche sapienze e innovazioni scientifiche dimenticate, AwakerHz illumina percorsi verso la vera salute psicofisica e la libertà mentale. Ogni contenuto è costruito con rigore metodologico per smantellare i vincoli del sistema e restituire all'individuo il potere della piena consapevolezza e dell'autodeterminazione.",
-    "tile.freq.text": "Le 9 frequenze Solfeggio e ciò a cui ciascuna è tradizionalmente associata.",
-    "tile.books.text": "Letture selezionate su coscienza, guarigione e storia nascosta.",
+    "tile.freq.text": "Scienza acustica e tradizioni sonore, con il livello di evidenza su ogni scheda.",
+    "tile.books.text": "Nove libri verificati su sonno, respiro, nutrizione, suono, focus e storia antica.",
     "tile.store.text": "Strumenti, merch e risorse per sostenere la tua pratica.",
-    "tile.health.text": "Cibo, erbe e abitudini che elevano la tua vibrazione.",
-    "tile.hidden.text": "Saggezza antica e verità dimenticate, riportate alla luce.",
+    "tile.health.text": "Cibi da supermercato, protocolli quotidiani e abitudini da limitare, con dosi pratiche.",
+    "tile.hidden.text": "Ingegneria antica documentata, acustica e scienza medica dimenticata.",
     "tile.about.text": "La mia missione: dove la scienza incontra la spiritualità.",
     "tile.cta": "Esplora",
     "freqtab.solfeggio": "Solfeggio",
@@ -49,17 +52,17 @@ window.I18N = {
     "freqtab.binaural": "Binaural Beats",
 
     /* frequenze */
-    "freq.label": "Solfeggio e Oltre",
+    "freq.label": "Suono ed evidenza",
     "freqtab.sleepfocus": "Sonno e Focus",
-    "sec.hidden.intro": "Sapienza antica, geometria sacra e simbolismo che il tempo ha messo da parte, riportati alla luce con rispetto per il mistero e onestà verso la ragione. Qui scienza e storia dimenticate tornano a essere spunti per osservare il mondo con occhi nuovi.",
-    "sec.health.intro": "Cibo, erbe e piccole abitudini che molti scelgono per accompagnare energia, calma e benessere nella vita di tutti i giorni. Idee pratiche e semplici, da provare e adattare al tuo ritmo.",
+    "sec.hidden.intro": "Otto temi documentati: calcestruzzo romano, meccanismo di Anticitera, acciaio di Damasco, acustica antica, fototerapia di Finsen, brevetti di Tesla e fermentazione domestica.",
+    "sec.health.intro": "Cibi da supermercato, protocolli fisiologici brevi e voci da ridurre con criterio. Ogni scheda mostra uso pratico, cautele e livello di evidenza.",
     "sec.store.intro": "Strumenti, stampe e risorse a tema frequenze e geometria, pensati per accompagnare la tua pratica di ascolto, focus e rilassamento. Oggetti semplici da tenere vicino, ogni giorno.",
-    "freq.title": "Frequenze di Guarigione",
-    "freq.sub": "Ogni frequenza risuona con uno strato distinto del tuo essere, dalla calma profonda al risveglio interiore. Tradizione Solfeggio e ascolto consapevole, senza promesse: solo un invito a respirare e lasciar fluire.",
-    "freq.about.title": "Cosa sono le frequenze Solfeggio?",
-    "freq.about.text": "Le frequenze Solfeggio sono una serie di toni (da 174 a 963 Hz) che affondano in un'antica tradizione musicale, ognuno storicamente legato a una qualità diversa, dal radicamento e la calma alla concentrazione e all'apertura. Non sono una medicina: pensale come un'atmosfera sonora per rilassarti, concentrarti o addormentarti. Qui sotto trovi a cosa è tradizionalmente associata ciascuna.",
-    "freq.howto.title": "Come usarle",
-    "freq.howto.text": "Usa le cuffie per un tono più pulito, tieni il volume basso e confortevole, e lascia scorrere il suono in sottofondo mentre ti rilassi, lavori, studi, fai yoga o ti addormenti. Non c'è nulla da fare: ascolta e respira. Sessioni da 30 minuti a qualche ora funzionano bene; scegli la frequenza il cui tema si adatta al tuo momento.",
+    "freq.title": "Frequenze e Suono",
+    "freq.sub": "Scienza acustica e tradizioni sonore, con il livello di evidenza dichiarato su ogni scheda.",
+    "freq.about.title": "Scienza e tradizione, tenute distinte",
+    "freq.about.text": "Questa pagina separa la scienza acustica dalle tradizioni sonore simboliche. Le schede cliniche o scientifiche descrivono effetti misurabili. Le schede di tradizione sono etichettate come pratica contemplativa, senza promesse mediche.",
+    "freq.howto.title": "Come ascoltare",
+    "freq.howto.text": "Usa cuffie stereo quando la scheda lo richiede, tieni il volume basso e confortevole, e tratta ogni sessione come pratica di ascolto. Nessuna di queste schede sostituisce le cure mediche.",
     "freq.badge": "Più Cercata",
     "freq.watch": "▶ Guarda su YouTube",
 
@@ -141,7 +144,7 @@ window.I18N = {
     /* pagina Libri */
     "books.eyebrow": "Libreria",
     "books.title": "Libri & Letture",
-    "books.sub": "Libri scelti con cura su coscienza, frequenze, guarigione e la storia nascosta dell'umanità.",
+    "books.sub": "Nove titoli verificati su sonno, respiro, nutrizione, suono, focus e conoscenza antica.",
     "books.notice.title": "Elenco selezionato in arrivo",
     "books.notice.text": "Sto curando la mia lista di letture consigliate. Torna presto per la collezione completa.",
 
@@ -154,13 +157,13 @@ window.I18N = {
 
     /* pagina Salute & Cibo */
     "health.eyebrow": "Benessere",
-    "health.title": "Consigli Salute & Cibo",
+    "health.title": "Salute e Cibo",
     "health.sub": "Cibo, erbe, rimedi e abitudini per nutrire il corpo ed elevare la tua vibrazione.",
     "health.notice.title": "Articoli in arrivo",
     "health.notice.text": "Sto preparando guide e consigli pratici su salute e alimentazione. Torna presto.",
 
     /* pagina Conoscenza Nascosta */
-    "hidden.eyebrow": "Esoterismo",
+    "hidden.eyebrow": "Storia documentata",
     "hidden.title": "Conoscenza Nascosta",
     "hidden.sub": "Saggezza antica, simbolismo e verità dimenticate, riportate alla luce.",
     "hidden.notice.title": "Contenuti in arrivo",
@@ -188,10 +191,11 @@ window.I18N = {
     "nav.sleepfocus": "Sueño y Enfoque",
     "sf.eyebrow": "Descanso y Concentración",
     "sf.title": "Sueño y Enfoque",
-    "sf.intro": "Consejos prácticos y las frecuencias adecuadas a cada objetivo: bajar el ritmo y dormir mejor por la noche, encontrar una concentración tranquila de día. Ideas sencillas para probar y adaptar a ti.",
+    "sf.intro": "Cinco protocolos avanzados para el sueno y cinco para el enfoque, cada uno con uso practico, precauciones e insignia de evidencia.",
     "sftab.sleep": "Sueño",
     "sftab.focus": "Enfoque",
     "nav.hidden": "Conocimiento Oculto",
+    "hidden.eyebrow": "Historia documentada",
     "nav.about": "Manifiesto",
     "nav.subscribe": "▶ Suscríbete",
 
@@ -200,6 +204,8 @@ window.I18N = {
     "hero.tagline": "Despierta cuerpo, mente y consciencia",
     "hero.btn_sub": "Suscríbete en YouTube",
     "hero.btn_explore": "Explora las Frecuencias ↓",
+    "hero.btn_x": "@thereal_Awaker",
+    "hero.btn_shop": "Tienda",
 
     /* home — explora */
     "home.explore.label": "Explora",
@@ -207,11 +213,11 @@ window.I18N = {
     "home.explore.sub": "Frecuencias, conocimiento y herramientas para cuerpo, mente y espíritu.",
     "intro.label": "Qué es AwakerHz",
     "intro.text": "AwakerHz es una plataforma de investigación e intercambio dedicada a prácticas, conocimientos y descubrimientos deliberadamente excluidos de los canales mainstream. A través de frecuencias vibracionales, sabiduría antigua e innovaciones científicas olvidadas, AwakerHz ilumina caminos hacia la verdadera salud psicofísica y la libertad mental. Cada contenido se construye con rigor metodológico para desmantelar las ataduras del sistema y devolver al individuo el poder de la plena consciencia y la autodeterminación.",
-    "tile.freq.text": "Las 9 frecuencias Solfeggio y aquello con lo que cada una se asocia tradicionalmente.",
-    "tile.books.text": "Lecturas seleccionadas sobre conciencia, sanación e historia oculta.",
+    "tile.freq.text": "Ciencia acustica y tradiciones sonoras, con el nivel de evidencia en cada ficha.",
+    "tile.books.text": "Nueve libros verificados sobre sueno, respiracion, nutricion, sonido, enfoque e historia antigua.",
     "tile.store.text": "Herramientas, merch y recursos para apoyar tu práctica.",
-    "tile.health.text": "Comida, hierbas y hábitos que elevan tu vibración.",
-    "tile.hidden.text": "Sabiduría antigua y verdades olvidadas, traídas a la luz.",
+    "tile.health.text": "Alimentos de supermercado, protocolos diarios y habitos a limitar, con dosis practicas.",
+    "tile.hidden.text": "Ingenieria antigua documentada, acustica y ciencia medica olvidada.",
     "tile.about.text": "Mi misión: donde la ciencia se encuentra con la espiritualidad.",
     "tile.cta": "Explorar",
     "freqtab.solfeggio": "Solfeggio",
@@ -219,17 +225,17 @@ window.I18N = {
     "freqtab.binaural": "Binaural Beats",
 
     /* frecuencias */
-    "freq.label": "Solfeggio y Más Allá",
+    "freq.label": "Sonido y evidencia",
     "freqtab.sleepfocus": "Sueño y Enfoque",
-    "sec.hidden.intro": "Sabiduría antigua, geometría sagrada y simbolismo que el tiempo dejó de lado, traídos de nuevo a la luz con respeto por el misterio y honestidad hacia la razón. Aquí la ciencia y la historia olvidadas vuelven a ser una forma nueva de mirar el mundo.",
-    "sec.health.intro": "Comida, hierbas y pequeños hábitos que muchos eligen para acompañar la energía, la calma y el bienestar diario. Ideas prácticas y sencillas para probar y adaptar a tu propio ritmo.",
+    "sec.hidden.intro": "Ocho temas documentados: hormigon romano, mecanismo de Anticitera, acero de Damasco, acustica antigua, fototerapia de Finsen, patentes de Tesla y fermentacion domestica.",
+    "sec.health.intro": "Alimentos de supermercado, protocolos fisiologicos breves y puntos a reducir con criterio. Cada ficha muestra uso practico, precauciones y nivel de evidencia.",
     "sec.store.intro": "Herramientas, láminas y recursos con temática de frecuencias y geometría, pensados para acompañar tu práctica de escucha, concentración y relajación. Objetos sencillos para tener cerca cada día.",
-    "freq.title": "Frecuencias de Sanación",
-    "freq.sub": "Cada frecuencia resuena con una capa distinta de tu ser, desde la calma profunda hasta el despertar interior. Tradición Solfeggio y escucha consciente, sin promesas: solo una invitación a respirar y dejar fluir.",
-    "freq.about.title": "¿Qué son las frecuencias Solfeggio?",
-    "freq.about.text": "Las frecuencias Solfeggio son un conjunto de tonos (de 174 a 963 Hz) que provienen de una antigua tradición musical, cada uno ligado históricamente a una cualidad distinta, del enraizamiento y la calma a la concentración y la apertura. No son medicina: piénsalas como una atmósfera sonora para relajarte, concentrarte o dormirte. Abajo encontrarás con qué se asocia tradicionalmente cada una.",
-    "freq.howto.title": "Cómo usarlas",
-    "freq.howto.text": "Usa auriculares para un tono más limpio, mantén el volumen bajo y cómodo, y deja sonar la música de fondo mientras te relajas, trabajas, estudias, haces yoga o te duermes. No hay nada que hacer: solo escucha y respira. Sesiones de 30 minutos a unas horas funcionan bien; elige la frecuencia cuyo tema encaje con tu momento.",
+    "freq.title": "Frecuencias y Sonido",
+    "freq.sub": "Ciencia acustica y tradiciones sonoras, con el nivel de evidencia declarado en cada ficha.",
+    "freq.about.title": "Ciencia y tradicion, mantenidas distintas",
+    "freq.about.text": "Esta pagina separa la ciencia acustica de las tradiciones sonoras simbolicas. Las fichas clinicas o cientificas describen efectos medibles. Las fichas de tradicion se etiquetan como practica contemplativa, sin promesas medicas.",
+    "freq.howto.title": "Como escuchar",
+    "freq.howto.text": "Usa auriculares estereo cuando la ficha lo pida, manten el volumen bajo y comodo, y trata cada sesion como practica de escucha. Ninguna de estas fichas sustituye la atencion medica.",
     "freq.badge": "Más Buscada",
     "freq.watch": "▶ Ver en YouTube",
 
@@ -311,7 +317,7 @@ window.I18N = {
     /* página Libros */
     "books.eyebrow": "Biblioteca",
     "books.title": "Libros y Lecturas",
-    "books.sub": "Libros elegidos con cuidado sobre conciencia, frecuencias, sanación y la historia oculta de la humanidad.",
+    "books.sub": "Nueve titulos verificados sobre sueno, respiracion, nutricion, sonido, enfoque y conocimiento antiguo.",
     "books.notice.title": "Lista seleccionada próximamente",
     "books.notice.text": "Estoy curando mi lista de lecturas recomendadas. Vuelve pronto para ver la colección completa.",
 
@@ -330,7 +336,7 @@ window.I18N = {
     "health.notice.text": "Estoy preparando guías y consejos prácticos sobre salud y alimentación. Vuelve pronto.",
 
     /* página Conocimiento Oculto */
-    "hidden.eyebrow": "Esoterismo",
+    "hidden.eyebrow": "Historia documentada",
     "hidden.title": "Conocimiento Oculto",
     "hidden.sub": "Sabiduría antigua, simbolismo y verdades olvidadas, traídas a la luz.",
     "hidden.notice.title": "Contenido próximamente",

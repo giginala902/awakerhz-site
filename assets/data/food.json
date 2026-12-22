@@ -1,306 +1,711 @@
 {
   "disclaimer": {
-    "it": "I contenuti di questa sezione hanno finalità puramente informative e di benessere e riflettono usi tradizionali; non costituiscono consigli medici, diagnosi o cure. Per qualsiasi condizione di salute, prima di assumere integratori o modificare la dieta, consulta un professionista sanitario qualificato.",
-    "en": "The content in this section is intended for informational and wellness purposes only and reflects traditional uses; it does not constitute medical advice, diagnosis, or treatment. For any health condition, consult a qualified healthcare professional before taking supplements or changing your diet.",
-    "es": "El contenido de esta sección tiene fines puramente informativos y de bienestar y refleja usos tradicionales; no constituye consejo médico, diagnóstico ni tratamiento. Ante cualquier condición de salud, consulta a un profesional sanitario cualificado antes de tomar suplementos o modificar tu alimentación."
+    "it": "I contenuti di questa sezione hanno finalita informative e di benessere. Non costituiscono consigli medici, diagnosi o cure. Per qualsiasi condizione di salute, prima di modificare dieta o integratori, consulta un professionista sanitario qualificato.",
+    "en": "The content in this section is for information and wellness only. It is not medical advice, diagnosis, or treatment. For any health condition, consult a qualified healthcare professional before changing diet or supplements.",
+    "es": "El contenido de esta seccion es solo informativo y de bienestar. No constituye consejo medico, diagnostico ni tratamiento. Ante cualquier condicion de salud, consulta a un profesional sanitario cualificado antes de cambiar la dieta o los suplementos."
   },
   "sections": [
     {
-      "id": "herbs",
+      "id": "foods",
       "title": {
-        "it": "Erbe e radici della tradizione",
-        "en": "Herbs and Roots of Tradition",
-        "es": "Hierbas y raíces de la tradición"
+        "it": "Cibi da supermercato",
+        "en": "Supermarket foods",
+        "es": "Alimentos de supermercado"
       },
       "intro": {
-        "it": "Piante che da secoli accompagnano i rituali di benessere di molte culture. Qui le riscopri come parte di una quotidianità consapevole, dove l'antica sapienza erboristica incontra una vita più armoniosa.",
-        "en": "Plants that have accompanied the wellness rituals of many cultures for centuries. Here you rediscover them as part of a mindful daily life, where ancient herbal wisdom meets a more harmonious way of living.",
-        "es": "Plantas que durante siglos han acompañado los rituales de bienestar de muchas culturas. Aquí las redescubres como parte de una vida cotidiana consciente, donde la antigua sabiduría herbal se encuentra con una existencia más armoniosa."
+        "it": "Dodici alimenti accessibili, con dosi pratiche e cautele reali. Ogni scheda indica cosa succede se si usa male o si ignora il punto.",
+        "en": "Twelve accessible foods, with practical doses and real cautions. Each card states what happens if the point is misused or ignored.",
+        "es": "Doce alimentos accesibles, con dosis practicas y precauciones reales. Cada ficha indica que ocurre si se usa mal o se ignora el punto."
       },
       "items": [
         {
-          "name": {
-            "it": "Ashwagandha",
-            "en": "Ashwagandha",
-            "es": "Ashwagandha"
+          "id": "h-garlic",
+          "image": "assets/img/cards/h-garlic.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Aglio crudo schiacciato",
+            "en": "Crushed raw garlic",
+            "es": "Ajo crudo machacado"
           },
-          "desc": {
-            "it": "Radice cardine della tradizione ayurvedica, conosciuta come pianta adattogena e usata da secoli in rituali volti a coltivare equilibrio e radicamento. Spesso assunta come polvere sciolta in bevande calde la sera.",
-            "en": "A cornerstone root of the Ayurvedic tradition, known as an adaptogenic plant and used for centuries in rituals meant to nurture balance and grounding. Often taken as a powder dissolved in warm evening drinks.",
-            "es": "Raíz fundamental de la tradición ayurvédica, conocida como planta adaptógena y usada durante siglos en rituales para cultivar el equilibrio y el arraigo. A menudo se toma en polvo disuelto en bebidas calientes por la noche."
+          "blurb": {
+            "it": "Allicina attiva solo dopo taglio e riposo.",
+            "en": "Allicin forms only after cutting and resting.",
+            "es": "La alicina se forma solo tras cortar y reposar."
           },
-          "long": {
-            "it": "L'ashwagandha è la radice di un piccolo arbusto che cresce nelle regioni aride dell'India, dove fa parte da secoli di una delle medicine tradizionali più antiche del mondo. In quella tradizione viene classificata come adattogena, un termine antico che indica le piante ritenute capaci di accompagnare il corpo nei periodi di stanchezza e tensione. Si raccoglie la radice, la si essicca e la si riduce in polvere fine: è così che viene tramandato il suo uso. Molti la stemperano in una bevanda calda la sera, spesso latte vegetale con un pizzico di spezie, perché secondo gli usi antichi si presta ai momenti di chiusura della giornata e di raccoglimento. È il gesto, lento e rituale, a renderla preziosa per chi la apprezza.",
-            "en": "Ashwagandha is the root of a small shrub that grows in the dry regions of India, where it has been part of one of the world's oldest healing traditions for centuries. Within that tradition it is described as an adaptogen, an old term for plants thought to accompany the body through periods of fatigue and strain. The root is dug up, dried and ground into a fine powder: this is how its use has been handed down. Many people stir it into a warm drink in the evening, often plant milk with a pinch of spices, because according to ancient custom it suits the closing hours of the day and quiet reflection. It is the slow, ritual gesture itself that those who appreciate it find most valuable.",
-            "es": "La ashwagandha es la raíz de un pequeño arbusto que crece en las regiones áridas de la India, donde forma parte desde hace siglos de una de las medicinas tradicionales más antiguas del mundo. En esa tradición se describe como adaptógena, un término antiguo que designa las plantas que se cree acompañan al cuerpo en los períodos de cansancio y tensión. Se extrae la raíz, se seca y se reduce a polvo fino: así se ha transmitido su uso. Muchos la disuelven en una bebida caliente por la noche, a menudo leche vegetal con una pizca de especias, porque según las costumbres antiguas se presta a las horas de cierre del día y al recogimiento. Es el gesto lento y ritual lo que más aprecian quienes la usan."
+          "description": {
+            "it": "Schiacciando lo spicchio, l'enzima allinasi converte l'alliina in allicina, composto solforato associato a supporto cardiovascolare e modulazione della pressione. Il calore immediato distrugge l'enzima prima che si formi allicina.",
+            "en": "When the clove is crushed, the enzyme alliinase converts alliin into allicin, a sulfur compound linked to cardiovascular support and blood pressure modulation. Immediate heat destroys the enzyme before allicin can form.",
+            "es": "Al machacar el diente, la enzima alinasa convierte la aliina en alicina, un compuesto sulfurado asociado al apoyo cardiovascular y a la modulacion de la presion. El calor inmediato destruye la enzima antes de que se forme alicina."
+          },
+          "usage": {
+            "it": "1 spicchio (3-4 g) al giorno: schiacciare o tritare e lasciare riposare 5-10 minuti a temperatura ambiente prima di aggiungere a crudo o a fine cottura.",
+            "en": "1 clove (3-4 g) a day: crush or chop and rest 5-10 minutes at room temperature before adding raw or at the end of cooking.",
+            "es": "1 diente (3-4 g) al dia: machacar o picar y dejar reposar 5-10 minutos a temperatura ambiente antes de anadir en crudo o al final de la coccion."
+          },
+          "risks": {
+            "it": "Cuocerlo subito azzera la formazione di allicina e fa perdere gran parte del beneficio. In eccesso o a stomaco vuoto puo causare bruciore gastrico, reflusso e interagire con farmaci anticoagulanti.",
+            "en": "Cooking it immediately stops allicin from forming and loses most of the benefit. Excess amounts or an empty stomach can cause gastric burning, reflux, and interactions with anticoagulant medicines.",
+            "es": "Cocinarlo al momento anula la formacion de alicina y pierde gran parte del beneficio. En exceso o en ayunas puede causar ardor gastrico, reflujo e interactuar con anticoagulantes."
           }
         },
         {
-          "name": {
-            "it": "Curcuma",
-            "en": "Turmeric",
-            "es": "Cúrcuma"
+          "id": "h-broccoli",
+          "image": "assets/img/cards/h-broccoli.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Broccoli e crucifere + semi di senape",
+            "en": "Broccoli and crucifers + mustard seed",
+            "es": "Brocoli y cruciferas + semillas de mostaza"
           },
-          "desc": {
-            "it": "Radice dal colore dorato, venerata nelle cucine e nelle pratiche tradizionali dell'Oriente. Si accompagna spesso a un pizzico di pepe nero e a un grasso buono, secondo l'uso antico, in tisane e \"latti d'oro\".",
-            "en": "A golden-hued root revered in the kitchens and traditional practices of the East. Following ancient custom, it is often paired with a pinch of black pepper and a good fat, in infusions and \"golden milks\".",
-            "es": "Raíz de color dorado, venerada en las cocinas y prácticas tradicionales de Oriente. Según la costumbre antigua, suele combinarse con una pizca de pimienta negra y una grasa saludable, en infusiones y \"leches doradas\"."
+          "blurb": {
+            "it": "Sulforafano potenziato dalla mirosinasi.",
+            "en": "Sulforaphane boosted by myrosinase.",
+            "es": "Sulforafano potenciado por la mirosinasa."
           },
-          "long": {
-            "it": "La curcuma è il rizoma di una pianta erbacea delle zone tropicali dell'Asia, dove da migliaia di anni colora cucine, tessuti e cerimonie. La sua tonalità dorata viene da un pigmento naturale poco solubile in acqua: per questo, secondo un'usanza tramandata, la si accompagna a un grasso buono e a un pizzico di pepe nero, combinazione che da sempre se ne sposa il sapore e l'intensità. In molte tradizioni orientali entra nelle tisane e nel cosiddetto latte dorato, una bevanda calda e speziata spesso bevuta la sera. La sua presenza nei piatti di festa e nei riti di passaggio ne racconta il valore simbolico, legato alla luce e alla purezza. Chi la apprezza ne ama soprattutto il calore avvolgente e il gesto antico di prepararla con cura.",
-            "en": "Turmeric is the rhizome of a leafy plant from the tropical regions of Asia, where for thousands of years it has coloured kitchens, fabrics and ceremonies. Its golden tone comes from a natural pigment that dissolves poorly in water: for this reason, by handed-down custom, it is paired with a good fat and a pinch of black pepper, a combination that has long suited its flavour and intensity. In many Eastern traditions it goes into herbal infusions and into so-called golden milk, a warm, spiced drink often taken in the evening. Its presence in festive dishes and rites of passage speaks of a symbolic value tied to light and purity. Those who appreciate it love above all its enveloping warmth and the ancient gesture of preparing it with care.",
-            "es": "La cúrcuma es el rizoma de una planta herbácea de las regiones tropicales de Asia, donde desde hace miles de años da color a cocinas, tejidos y ceremonias. Su tono dorado proviene de un pigmento natural poco soluble en agua: por eso, según una costumbre transmitida, se acompaña con una grasa buena y una pizca de pimienta negra, combinación que desde siempre realza su sabor e intensidad. En muchas tradiciones orientales entra en las infusiones y en la llamada leche dorada, una bebida caliente y especiada que suele tomarse por la noche. Su presencia en los platos de fiesta y en los ritos de paso habla de un valor simbólico ligado a la luz y a la pureza. Quienes la aprecian aman sobre todo su calidez envolvente y el gesto antiguo de prepararla con cuidado."
+          "description": {
+            "it": "Broccoli, cavoli e rucola contengono glucorafanina, precursore del sulforafano (attivatore del pathway cellulare Nrf2). La cottura inattiva l'enzima mirosinasi necessario alla conversione, ma aggiungere una crucifera cruda la riattiva.",
+            "en": "Broccoli, cabbage and rocket contain glucoraphanin, the precursor of sulforaphane (an activator of the cellular Nrf2 pathway). Cooking inactivates myrosinase, the enzyme needed for conversion, but adding a raw crucifer restores it.",
+            "es": "El brocoli, las coles y la rucula contienen glucorafanina, precursor del sulforafano (activador de la via celular Nrf2). La coccion inactiva la mirosinasa necesaria para la conversion, pero anadir una crucifera cruda la reactiva."
+          },
+          "usage": {
+            "it": "100-150 g di broccoli cotti al vapore leggero (3-4 min), poi aggiungere 1/2 cucchiaino (circa 1 g) di semi di senape gialla macinati o un pizzico di rucola cruda.",
+            "en": "100-150 g of lightly steamed broccoli (3-4 min), then add 1/2 teaspoon (about 1 g) of ground yellow mustard seed or a pinch of raw rocket.",
+            "es": "100-150 g de brocoli al vapor suave (3-4 min), luego anadir 1/2 cucharadita (cerca de 1 g) de mostaza amarilla molida o una pizca de rucula cruda."
+          },
+          "risks": {
+            "it": "Bollirli a lungo senza fonte di mirosinasi distrugge quasi tutta la produzione di sulforafano. Porzioni molto abbondanti di crucifere crude possono provocare gonfiore in chi ha intestino irritabile.",
+            "en": "Boiling them for a long time with no myrosinase source destroys almost all sulforaphane production. Very large portions of raw crucifers can cause bloating in people with irritable bowel.",
+            "es": "Hervirlos mucho tiempo sin una fuente de mirosinasa destruye casi toda la produccion de sulforafano. Raciones muy abundantes de cruciferas crudas pueden causar hinchazon en quien tiene intestino irritable."
           }
         },
         {
-          "name": {
-            "it": "Zenzero",
-            "en": "Ginger",
-            "es": "Jengibre"
+          "id": "h-evoo",
+          "image": "assets/img/cards/h-evoo.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Olio extravergine d'oliva ad alti polifenoli",
+            "en": "High-polyphenol extra virgin olive oil",
+            "es": "Aceite de oliva virgen extra alto en polifenoles"
           },
-          "desc": {
-            "it": "Radice dal sapore vivo e pungente, presente da millenni nelle tradizioni di benessere asiatiche. Tradizionalmente apprezzata in infusioni calde, da sola o con limone e miele, come gesto di conforto quotidiano.",
-            "en": "A root with a lively, pungent flavor, present in Asian wellness traditions for millennia. Traditionally enjoyed in warm infusions, alone or with lemon and honey, as a gesture of daily comfort.",
-            "es": "Raíz de sabor vivo y picante, presente desde hace milenios en las tradiciones de bienestar asiáticas. Tradicionalmente se aprecia en infusiones calientes, sola o con limón y miel, como gesto de consuelo cotidiano."
+          "blurb": {
+            "it": "Oleocantale con azione antinfiammatoria naturale.",
+            "en": "Oleocanthal with natural anti-inflammatory action.",
+            "es": "Oleocantal con accion antiinflamatoria natural."
           },
-          "long": {
-            "it": "Lo zenzero è il rizoma nodoso di una pianta tropicale coltivata da millenni nelle tradizioni dell'Asia, da dove ha viaggiato lungo le antiche rotte commerciali fino a diventare una delle spezie più diffuse al mondo. Il suo sapore pungente e caldo nasce da composti naturali concentrati nella radice, che si liberano quando viene tagliata, grattugiata o messa in infusione. Per questo, secondo usi antichi che attraversano molte culture, lo si prepara spesso in infusi caldi, con una fetta di limone e un cucchiaino di miele: un rito semplice, soprattutto nelle stagioni fredde e umide. La sua lunga storia, fatta di scambi tra Oriente e Occidente, ne ha fatto un simbolo di vitalità e di ospitalità. Molti lo apprezzano per il calore immediato che porta a un momento di pausa.",
-            "en": "Ginger is the knobbly rhizome of a tropical plant cultivated for thousands of years in the traditions of Asia, from where it travelled along ancient trade routes to become one of the most widespread spices in the world. Its sharp, warm flavour comes from natural compounds concentrated in the root, released when it is sliced, grated or steeped. For this reason, by old customs shared across many cultures, it is often prepared as a warm infusion, with a slice of lemon and a spoonful of honey: a simple ritual, especially in the cold, damp seasons. Its long history of exchange between East and West has made it a symbol of vitality and hospitality. Many people appreciate it for the immediate warmth it brings to a moment of pause.",
-            "es": "El jengibre es el rizoma nudoso de una planta tropical cultivada desde hace milenios en las tradiciones de Asia, desde donde viajó por las antiguas rutas comerciales hasta convertirse en una de las especias más extendidas del mundo. Su sabor punzante y cálido nace de compuestos naturales concentrados en la raíz, que se liberan cuando se corta, se ralla o se pone en infusión. Por eso, según usos antiguos compartidos por muchas culturas, suele prepararse en infusiones calientes, con una rodaja de limón y una cucharadita de miel: un rito sencillo, sobre todo en las estaciones frías y húmedas. Su larga historia de intercambio entre Oriente y Occidente lo ha convertido en un símbolo de vitalidad y hospitalidad. Muchos lo aprecian por el calor inmediato que aporta a un momento de pausa."
+          "description": {
+            "it": "L'EVO fresco e di raccolta precoce contiene oleocantale (studio Beauchamp et al., Nature 2005), fenolo che inibisce gli enzimi COX in modo simile a micro dosi di ibuprofene. Il pizzicore in gola indica la presenza di oleocantale.",
+            "en": "Fresh, early-harvest EVOO contains oleocanthal (Beauchamp et al., Nature 2005), a phenol that inhibits COX enzymes in a way similar to micro doses of ibuprofen. A peppery sting in the throat signals oleocanthal.",
+            "es": "El AOVE fresco de cosecha temprana contiene oleocantal (Beauchamp et al., Nature 2005), un fenol que inhibe las enzimas COX de forma similar a microdosis de ibuprofeno. El picor en la garganta indica presencia de oleocantal."
+          },
+          "usage": {
+            "it": "2-3 cucchiai (20-30 ml) al giorno a crudo su verdure, legumi o cereali. Conservare in bottiglia scura lontano da fonti di calore.",
+            "en": "2-3 tablespoons (20-30 ml) a day, raw, on vegetables, legumes or grains. Store in a dark bottle away from heat.",
+            "es": "2-3 cucharadas (20-30 ml) al dia en crudo sobre verduras, legumbres o cereales. Conservar en botella oscura lejos del calor."
+          },
+          "risks": {
+            "it": "Usare oli vecchi, raffinati o esposti a luce e calore fa ossidare i polifenoli e lascia solo calorie vuote. Essendo molto calorico (circa 90 kcal a cucchiaio), l'eccesso porta facilmente a surplus calorico.",
+            "en": "Old, refined, or light and heat exposed oils oxidize polyphenols and leave only empty calories. Because it is energy dense (about 90 kcal per tablespoon), excess easily creates a calorie surplus.",
+            "es": "Usar aceites viejos, refinados o expuestos a luz y calor oxida los polifenoles y deja solo calorias vacias. Al ser muy calorico (unas 90 kcal por cucharada), el exceso lleva facilmente a un superavit."
           }
         },
         {
-          "name": {
-            "it": "Ortica",
-            "en": "Nettle",
-            "es": "Ortiga"
+          "id": "h-turmeric",
+          "image": "assets/img/cards/h-turmeric.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Curcuma + pepe nero + grasso",
+            "en": "Turmeric + black pepper + fat",
+            "es": "Curcuma + pimienta negra + grasa"
           },
-          "desc": {
-            "it": "Pianta spontanea della tradizione erboristica europea, raccolta da generazioni e impiegata in infusi e zuppe. Le sue foglie, una volta essiccate o cotte, sono da sempre parte dei rituali stagionali di rinnovamento.",
-            "en": "A wild plant of the European herbal tradition, gathered for generations and used in infusions and soups. Once dried or cooked, its leaves have long been part of seasonal rituals of renewal.",
-            "es": "Planta silvestre de la tradición herbal europea, recolectada durante generaciones y empleada en infusiones y sopas. Sus hojas, una vez secas o cocidas, han formado parte desde siempre de los rituales estacionales de renovación."
+          "blurb": {
+            "it": "Curcumina biodisponibile grazie alla piperina.",
+            "en": "Curcumin made bioavailable by piperine.",
+            "es": "Curcumina biodisponible gracias a la piperina."
           },
-          "long": {
-            "it": "L'ortica è una pianta spontanea diffusissima nei prati e ai margini dei boschi europei, riconoscibile per i peli urticanti che ricoprono foglie e stelo: piccoli aghi cavi che, sfiorati, rilasciano sostanze irritanti, un meccanismo di difesa naturale che scompare del tutto con l'essiccazione o la cottura. Proprio per questo, nella tradizione erboristica del continente, le sue foglie venivano raccolte con guanti e poi essiccate o bollite per infusi e zuppe. La sua raccolta segue il ritmo delle stagioni, in genere a primavera quando i germogli sono giovani e teneri, ed è da sempre legata a rituali di rinnovamento dopo i mesi freddi. Tradizionalmente apprezzata come alimento povero e generoso dei campi, l'ortica racconta un sapere antico di chi sapeva leggere e usare ciò che la terra offriva.",
-            "en": "Nettle is a wild plant found abundantly in meadows and along the edges of European woodlands, recognisable by the stinging hairs that cover its leaves and stem: tiny hollow needles that, when brushed, release irritating substances, a natural defence that disappears entirely with drying or cooking. For exactly this reason, in the continent's herbal tradition, its leaves were gathered with gloves and then dried or boiled for infusions and soups. Its harvest follows the rhythm of the seasons, usually in spring when the shoots are young and tender, and it has long been tied to rituals of renewal after the cold months. Traditionally valued as a humble and generous food of the fields, nettle tells of an old knowledge held by those who could read and use what the land offered.",
-            "es": "La ortiga es una planta silvestre muy común en los prados y en los márgenes de los bosques europeos, reconocible por los pelos urticantes que cubren hojas y tallo: pequeñas agujas huecas que, al rozarlas, liberan sustancias irritantes, un mecanismo de defensa natural que desaparece por completo con el secado o la cocción. Precisamente por eso, en la tradición herbolaria del continente, sus hojas se recogían con guantes y luego se secaban o se hervían para infusiones y sopas. Su recolección sigue el ritmo de las estaciones, normalmente en primavera cuando los brotes son jóvenes y tiernos, y desde siempre se ha ligado a rituales de renovación tras los meses fríos. Tradicionalmente apreciada como alimento humilde y generoso del campo, la ortiga habla de un saber antiguo de quienes sabían leer y usar lo que la tierra ofrecía."
+          "description": {
+            "it": "La curcumina da sola viene assorbita pochissimo. Abbinarla alla piperina del pepe nero aumenta la biodisponibilita fino a 20 volte (Shoba et al., 1998); un grasso ne facilita il passaggio linfatico.",
+            "en": "Curcumin alone is poorly absorbed. Pairing it with piperine from black pepper can raise bioavailability up to 20 times (Shoba et al., 1998); a fat helps lymphatic uptake.",
+            "es": "La curcumina sola se absorbe muy poco. Combinarla con la piperina de la pimienta negra aumenta la biodisponibilidad hasta 20 veces (Shoba et al., 1998); una grasa facilita el paso linfatico."
+          },
+          "usage": {
+            "it": "1/2 - 1 cucchiaino (1,5-3 g) di curcuma in polvere con 1 pizzico di pepe nero macinato fresco e 1 cucchiaino di olio EVO o latte intero/vegetale grasso.",
+            "en": "1/2 to 1 teaspoon (1.5-3 g) of turmeric powder with 1 pinch of freshly ground black pepper and 1 teaspoon of EVOO or whole dairy or fatty plant milk.",
+            "es": "1/2 a 1 cucharadita (1,5-3 g) de curcuma en polvo con 1 pizca de pimienta negra recien molida y 1 cucharadita de AOVE o leche entera o vegetal grasa."
+          },
+          "risks": {
+            "it": "Assumerla da sola senza pepe e grassi ne rende l'assorbimento quasi nullo. Integratori ad alte dosi possono irritare lo stomaco, peggiorare calcoli biliari o interagire con anticoagulanti (sono stati segnalati rari casi di epatotossicita da estratti concentrati).",
+            "en": "Taking it alone without pepper and fat makes absorption nearly nil. High dose supplements can irritate the stomach, worsen gallstones, or interact with anticoagulants (rare liver toxicity has been reported with concentrated extracts).",
+            "es": "Tomarla sola sin pimienta ni grasa deja la absorcion casi nula. Los suplementos a dosis altas pueden irritar el estomago, empeorar calculos biliares o interactuar con anticoagulantes (se han senalado raros casos de hepatotoxicidad por extractos concentrados)."
           }
         },
         {
-          "name": {
-            "it": "Tulsi (Basilico sacro)",
-            "en": "Tulsi (Holy Basil)",
-            "es": "Tulsi (Albahaca sagrada)"
+          "id": "h-starch",
+          "image": "assets/img/cards/h-starch.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Riso e patate cotti e raffreddati",
+            "en": "Cooked and cooled rice and potatoes",
+            "es": "Arroz y patatas cocidos y enfriados"
           },
-          "desc": {
-            "it": "Pianta sacra in India, dove è venerata e coltivata nei cortili delle case da tempi immemorabili. Tradizionalmente preparata in infuso, accompagna momenti di raccoglimento e di quiete interiore.",
-            "en": "A sacred plant in India, where it has been revered and grown in household courtyards since time immemorial. Traditionally prepared as an infusion, it accompanies moments of contemplation and inner stillness.",
-            "es": "Planta sagrada en la India, donde se venera y cultiva en los patios de las casas desde tiempos inmemoriales. Tradicionalmente preparada en infusión, acompaña momentos de recogimiento y quietud interior."
+          "blurb": {
+            "it": "Amido resistente per microbioma e glicemia.",
+            "en": "Resistant starch for microbiome and glucose.",
+            "es": "Almidon resistente para microbioma y glucemia."
           },
-          "long": {
-            "it": "Il tulsi, noto anche come basilico sacro, è una pianta aromatica della famiglia del basilico, coltivata da tempi remoti nei cortili e davanti alle case in India, dove è considerata sacra e custodita con cura quotidiana. Le sue foglie, dal profumo intenso e leggermente speziato, vengono tradizionalmente colte fresche o essiccate per preparare un infuso caldo. In molte culture del subcontinente questo gesto accompagna i momenti di quiete, di preghiera e di raccoglimento mattutino, intrecciando la pianta alla vita domestica e spirituale. La sua presenza accanto alla soglia di casa ne fa un simbolo di protezione e di armonia tra le persone e l'ambiente che le circonda. Chi lo apprezza ne ama soprattutto l'aroma vivo e il ritmo lento del prepararlo, un piccolo rito che segna l'inizio o la chiusura della giornata.",
-            "en": "Tulsi, also known as holy basil, is an aromatic plant of the basil family, cultivated since ancient times in courtyards and in front of homes in India, where it is considered sacred and tended with daily care. Its leaves, with their intense and slightly spiced scent, are traditionally picked fresh or dried to prepare a warm infusion. In many cultures of the subcontinent this gesture accompanies moments of quiet, of prayer and of morning reflection, weaving the plant into domestic and spiritual life. Its presence beside the threshold of the home makes it a symbol of protection and of harmony between people and the world around them. Those who appreciate it love above all its living aroma and the slow rhythm of preparing it, a small ritual that marks the opening or the close of the day.",
-            "es": "El tulsi, también conocido como albahaca sagrada, es una planta aromática de la familia de la albahaca, cultivada desde tiempos remotos en los patios y frente a las casas en la India, donde se considera sagrada y se cuida a diario. Sus hojas, de aroma intenso y ligeramente especiado, se recogen tradicionalmente frescas o secas para preparar una infusión caliente. En muchas culturas del subcontinente este gesto acompaña los momentos de quietud, de oración y de recogimiento matinal, entrelazando la planta con la vida doméstica y espiritual. Su presencia junto al umbral de la casa la convierte en un símbolo de protección y de armonía entre las personas y el entorno que las rodea. Quienes la aprecian aman sobre todo su aroma vivo y el ritmo lento de prepararla, un pequeño rito que marca el inicio o el cierre del día."
+          "description": {
+            "it": "Raffreddare riso o patate cotti per almeno 12-24 ore in frigo trasforma parte dell'amido in amido resistente di tipo 3 (retrogradazione, Sonia et al., 2015). Nutre i batteri produttori di butirrato e riduce il picco glicemico.",
+            "en": "Cooling cooked rice or potatoes for at least 12-24 hours in the fridge turns part of the starch into type 3 resistant starch (retrogradation, Sonia et al., 2015). It feeds butyrate producing bacteria and lowers the glucose spike.",
+            "es": "Enfriar arroz o patatas cocidos al menos 12-24 horas en la nevera transforma parte del almidon en almidon resistente de tipo 3 (retrogradacion, Sonia et al., 2015). Nutre bacterias productoras de butirato y reduce el pico glucemico."
+          },
+          "usage": {
+            "it": "Cuocere normalmente, raffreddare in frigo 12-24 ore, poi consumare freddi o riscaldati dolcemente (sotto i 130 C l'effetto si mantiene).",
+            "en": "Cook as usual, chill 12-24 hours, then eat cold or gently reheated (below 130 C the effect remains).",
+            "es": "Cocinar con normalidad, enfriar 12-24 horas y consumir frios o recalentados con suavidad (por debajo de 130 C el efecto se mantiene)."
+          },
+          "risks": {
+            "it": "Consumare amidi bianchi sempre caldi e isolati provoca picchi glicemici piu rapidi e cali energetici successivi. Attenzione igienica: non lasciare il riso cotto a temperatura ambiente oltre 2 ore (rischio Bacillus cereus); raffreddare rapidamente in frigo.",
+            "en": "Eating white starches always hot and alone causes faster glucose spikes and later energy dips. Food safety: do not leave cooked rice at room temperature beyond 2 hours (Bacillus cereus risk); chill it promptly.",
+            "es": "Consumir almidones blancos siempre calientes y solos provoca picos glucemicos mas rapidos y bajones posteriores. Higiene: no dejar el arroz cocido a temperatura ambiente mas de 2 horas (riesgo de Bacillus cereus); enfriar pronto en la nevera."
+          }
+        },
+        {
+          "id": "h-sardines",
+          "image": "assets/img/cards/h-sardines.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Sardine e sgombro",
+            "en": "Sardines and mackerel",
+            "es": "Sardinas y caballa"
+          },
+          "blurb": {
+            "it": "Omega-3 EPA/DHA ad alta densita e basso mercurio.",
+            "en": "Dense EPA/DHA omega-3 with low mercury.",
+            "es": "Omega-3 EPA/DHA de alta densidad y bajo mercurio."
+          },
+          "description": {
+            "it": "Pesci azzurri di piccola taglia ricchi di EPA e DHA per salute cerebrale e cardiovascolare, con accumulo di metalli pesanti molto inferiore a tonno o pesce spada. Le lische morbide delle sardine apportano calcio biodisponibile.",
+            "en": "Small oily fish rich in EPA and DHA for brain and cardiovascular health, with far lower heavy metal buildup than tuna or swordfish. Soft sardine bones supply bioavailable calcium.",
+            "es": "Pescados azules pequenos ricos en EPA y DHA para la salud cerebral y cardiovascular, con mucha menos acumulacion de metales pesados que el atun o el pez espada. Las espinas blandas de las sardinas aportan calcio biodisponible."
+          },
+          "usage": {
+            "it": "2-3 porzioni a settimana (100-120 g a porzione), freschi o in vetro/scatola al naturale o in olio EVO.",
+            "en": "2-3 servings a week (100-120 g each), fresh or canned in water or EVOO.",
+            "es": "2-3 raciones a la semana (100-120 g cada una), frescos o en lata al natural o en AOVE."
+          },
+          "risks": {
+            "it": "Un apporto cronicamente basso di EPA/DHA si associa a maggiore profilo infiammatorio e peggiore salute cardiovascolare; sostituirli spesso con tonno grande o pesce spada aumenta l'esposizione a mercurio. In chi soffre di gotta o iperuricemia, dosi eccessive apportano purine.",
+            "en": "A chronically low EPA/DHA intake is linked to a more inflammatory profile and poorer cardiovascular health; often swapping them for large tuna or swordfish raises mercury exposure. In gout or hyperuricemia, excess amounts add purines.",
+            "es": "Un aporte cronicamente bajo de EPA/DHA se asocia a un perfil mas inflamatorio y peor salud cardiovascular; sustituirlos a menudo por atun grande o pez espada aumenta el mercurio. En gota o hiperuricemia, dosis excesivas aportan purinas."
+          }
+        },
+        {
+          "id": "h-eggs",
+          "image": "assets/img/cards/h-eggs.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Uova intere",
+            "en": "Whole eggs",
+            "es": "Huevos enteros"
+          },
+          "blurb": {
+            "it": "Fonte primaria di colina per memoria e acetilcolina.",
+            "en": "A primary choline source for memory and acetylcholine.",
+            "es": "Fuente primaria de colina para memoria y acetilcolina."
+          },
+          "description": {
+            "it": "Un tuorlo fornisce circa 140 mg di colina, nutriente essenziale per la sintesi di acetilcolina (memoria e focus) e membrane cellulari, oltre a luteina e zeaxantina per la retina.",
+            "en": "One yolk provides about 140 mg of choline, essential for acetylcholine synthesis (memory and focus) and cell membranes, plus lutein and zeaxanthin for the retina.",
+            "es": "Una yema aporta unos 140 mg de colina, nutriente esencial para la sintesis de acetilcolina (memoria y enfoque) y las membranas celulares, ademas de luteina y zeaxantina para la retina."
+          },
+          "usage": {
+            "it": "1-2 uova intere al giorno, preferibilmente con tuorlo morbido (alla coque o in camicia) per preservare i carotenoidi e limitare l'ossidazione dei lipidi.",
+            "en": "1-2 whole eggs a day, preferably with a soft yolk (soft boiled or poached) to preserve carotenoids and limit lipid oxidation.",
+            "es": "1-2 huevos enteros al dia, preferiblemente con yema blanda (pasados por agua o poche) para preservar carotenoides y limitar la oxidacion de lipidos."
+          },
+          "risks": {
+            "it": "Scartare il tuorlo elimina quasi tutta la colina, la vitamina D e i carotenoidi; una carenza di colina favorisce accumulo lipidico epatico. Consumare albume crudo riduce l'assorbimento della biotina (avidina) e comporta rischio Salmonella.",
+            "en": "Discarding the yolk removes nearly all choline, vitamin D and carotenoids; choline shortage favors liver fat buildup. Raw egg white reduces biotin absorption (avidin) and carries Salmonella risk.",
+            "es": "Descartar la yema elimina casi toda la colina, la vitamina D y los carotenoides; la falta de colina favorece la acumulacion de grasa hepatica. La clara cruda reduce la absorcion de biotina (avidina) y conlleva riesgo de Salmonella."
+          }
+        },
+        {
+          "id": "h-fermented",
+          "image": "assets/img/cards/h-fermented.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Kefir e crauti non pastorizzati",
+            "en": "Unpasteurized kefir and sauerkraut",
+            "es": "Kefir y chucrut no pasteurizados"
+          },
+          "blurb": {
+            "it": "Colture vive per diversita del microbioma.",
+            "en": "Live cultures for microbiome diversity.",
+            "es": "Cultivos vivos para la diversidad del microbioma."
+          },
+          "description": {
+            "it": "Alimenti lattofermentati non pastorizzati apportano ceppi batterici vivi e acidi organici che aumentano la diversita microbica intestinale e modulano i marcatori infiammatori.",
+            "en": "Unpasteurized lacto-fermented foods supply live bacterial strains and organic acids that raise gut microbial diversity and modulate inflammatory markers.",
+            "es": "Los alimentos lactofermentados no pasteurizados aportan cepas bacterianas vivas y acidos organicos que aumentan la diversidad microbiana intestinal y modulan marcadores inflamatorios."
+          },
+          "usage": {
+            "it": "100-150 ml di kefir bianco non zuccherato o 2-3 cucchiai (30-50 g) di crauti crudi refrigerati al giorno, a crudo. Verificare in etichetta: non pastorizzato.",
+            "en": "100-150 ml of unsweetened plain kefir or 2-3 tablespoons (30-50 g) of chilled raw sauerkraut a day, unheated. Check the label: unpasteurized.",
+            "es": "100-150 ml de kefir blanco sin azucar o 2-3 cucharadas (30-50 g) de chucrut crudo refrigerado al dia, en crudo. Revisar la etiqueta: no pasteurizado."
+          },
+          "risks": {
+            "it": "Comprare versioni pastorizzate o cuocerli uccide i batteri vivi e annulla l'effetto probiotico. Introdurli troppo velocemente o in eccesso puo causare gonfiore, gas o reazioni in chi ha intolleranza all'istamina.",
+            "en": "Buying pasteurized versions or cooking them kills live bacteria and cancels the probiotic effect. Introducing them too fast or in excess can cause bloating, gas, or reactions in histamine intolerance.",
+            "es": "Comprar versiones pasteurizadas o cocinarlos mata las bacterias vivas y anula el efecto probiotico. Introducirlos demasiado rapido o en exceso puede causar hinchazon, gases o reacciones si hay intolerancia a la histamina."
+          }
+        },
+        {
+          "id": "h-cacao",
+          "image": "assets/img/cards/h-cacao.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Cacao amaro non alcalinizzato (o fondente 85%+)",
+            "en": "Non-alkalized bitter cacao (or 85%+ dark chocolate)",
+            "es": "Cacao amargo no alcalinizado (o negro 85%+)"
+          },
+          "blurb": {
+            "it": "Flavanoli per microcircolo e ossido nitrico.",
+            "en": "Flavanols for microcirculation and nitric oxide.",
+            "es": "Flavanoles para microcirculacion y oxido nitrico."
+          },
+          "description": {
+            "it": "I flavanoli del cacao supportano la vasodilatazione endoteliale e il flusso ematico cerebrale. Il processo di alcalinizzazione (Dutch-processed) riduce drasticamente i polifenoli.",
+            "en": "Cacao flavanols support endothelial vasodilation and cerebral blood flow. Alkalizing (Dutch processing) sharply cuts polyphenols.",
+            "es": "Los flavanoles del cacao apoyan la vasodilatacion endotelial y el flujo sanguineo cerebral. La alcalinizacion (proceso holandes) reduce drasticamente los polifenoles."
+          },
+          "usage": {
+            "it": "1-2 cucchiaini (5-10 g) di cacao amaro naturale o 15-20 g di fondente 85%+ al mattino o primo pomeriggio (contiene teobromina, lievemente stimolante).",
+            "en": "1-2 teaspoons (5-10 g) of natural bitter cacao or 15-20 g of 85%+ dark chocolate in the morning or early afternoon (it contains theobromine, mildly stimulating).",
+            "es": "1-2 cucharaditas (5-10 g) de cacao amargo natural o 15-20 g de chocolate negro 85%+ por la manana o primera tarde (contiene teobromina, levemente estimulante)."
+          },
+          "risks": {
+            "it": "Consumato la sera disturba il sonno per teobromina e caffeina; il cacao alcalinizzato o zuccherato perde gran parte dei flavanoli. In eccesso quotidiano espone ad ossalati e tracce di cadmio/piombo (variare le marche).",
+            "en": "Evening intake can disturb sleep because of theobromine and caffeine; alkalized or sugared cacao loses most flavanols. Daily excess exposes you to oxalates and traces of cadmium/lead (rotate brands).",
+            "es": "Tomarlo por la noche altera el sueno por teobromina y cafeina; el cacao alcalinizado o azucarado pierde gran parte de los flavanoles. El exceso diario expone a oxalatos y trazas de cadmio/plomo (variar marcas)."
+          }
+        },
+        {
+          "id": "h-pumpkin",
+          "image": "assets/img/cards/h-pumpkin.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Semi di zucca",
+            "en": "Pumpkin seeds",
+            "es": "Semillas de calabaza"
+          },
+          "blurb": {
+            "it": "Magnesio, zinco e triptofano in formato tascabile.",
+            "en": "Magnesium, zinc and tryptophan in a pocket serving.",
+            "es": "Magnesio, zinc y triptofano en formato de bolsillo."
+          },
+          "description": {
+            "it": "30 g di semi di zucca apportano circa 150 mg di magnesio e oltre 2 mg di zinco, minerali chiave per sistema nervoso, sintesi ormonale e risposta immunitaria.",
+            "en": "30 g of pumpkin seeds provide about 150 mg of magnesium and over 2 mg of zinc, key minerals for the nervous system, hormone synthesis and immune response.",
+            "es": "30 g de semillas de calabaza aportan unos 150 mg de magnesio y mas de 2 mg de zinc, minerales clave para el sistema nervioso, la sintesis hormonal y la respuesta inmune."
+          },
+          "usage": {
+            "it": "20-30 g (2 cucchiai) al giorno, al naturale o leggermente tostati, in insalate, yogurt o come snack.",
+            "en": "20-30 g (2 tablespoons) a day, plain or lightly toasted, in salads, yogurt or as a snack.",
+            "es": "20-30 g (2 cucharadas) al dia, al natural o ligeramente tostadas, en ensaladas, yogur o como snack."
+          },
+          "risks": {
+            "it": "Una dieta povera di magnesio e zinco favorisce crampi, stanchezza, sonno leggero e recupero lento. Le versioni molto salate o tostate in oli raffinati aggiungono sodio e grassi ossidati; in eccesso sono molto calorici.",
+            "en": "A diet low in magnesium and zinc favors cramps, fatigue, light sleep and slow recovery. Heavily salted versions or seeds roasted in refined oils add sodium and oxidized fats; excess is calorie dense.",
+            "es": "Una dieta pobre en magnesio y zinc favorece calambres, cansancio, sueno ligero y recuperacion lenta. Las versiones muy saladas o tostadas en aceites refinados anaden sodio y grasas oxidadas; en exceso son muy caloricas."
+          }
+        },
+        {
+          "id": "h-greentea",
+          "image": "assets/img/cards/h-greentea.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Te verde e matcha",
+            "en": "Green tea and matcha",
+            "es": "Te verde y matcha"
+          },
+          "blurb": {
+            "it": "Sinergia L-teanina + caffeina ed EGCG.",
+            "en": "L-theanine + caffeine synergy and EGCG.",
+            "es": "Sinergia L-teanina + cafeina y EGCG."
+          },
+          "description": {
+            "it": "La L-teanina promuove onde cerebrali Alpha e attenua il nervosismo della caffeina, migliorando attenzione sostenuta; le catechine (EGCG) offrono supporto antiossidante.",
+            "en": "L-theanine promotes Alpha brain waves and softens caffeine jitter, supporting sustained attention; catechins (EGCG) offer antioxidant support.",
+            "es": "La L-teanina favorece ondas cerebrales Alfa y atenua el nerviosismo de la cafeina, mejorando la atencion sostenida; las catequinas (EGCG) ofrecen apoyo antioxidante."
+          },
+          "usage": {
+            "it": "1-2 tazze al mattino. Infondere il te verde a 75-80 C (non acqua bollente) per 2-3 minuti; per il matcha 1-2 g in acqua a 75 C. Evitare dopo le 15:00.",
+            "en": "1-2 cups in the morning. Steep green tea at 75-80 C (not boiling water) for 2-3 minutes; for matcha, 1-2 g in water at 75 C. Avoid after 15:00.",
+            "es": "1-2 tazas por la manana. Infusionar el te verde a 75-80 C (no agua hirviendo) durante 2-3 minutos; para el matcha 1-2 g en agua a 75 C. Evitar despues de las 15:00."
+          },
+          "risks": {
+            "it": "Infonderlo in acqua bollente degrada parte delle catechine e lo rende amaro; berlo ai pasti riduce l'assorbimento del ferro non eme (tannini). Dopo le 15:00 compromette il sonno profondo; a stomaco vuoto puo dare nausea.",
+            "en": "Steeping in boiling water degrades some catechins and makes it bitter; drinking it with meals reduces non-heme iron absorption (tannins). After 15:00 it can impair deep sleep; on an empty stomach it may cause nausea.",
+            "es": "Infusionarlo en agua hirviendo degrada parte de las catequinas y lo vuelve amargo; beberlo en las comidas reduce la absorcion del hierro no hemo (taninos). Despues de las 15:00 compromete el sueno profundo; en ayunas puede dar nausea."
+          }
+        },
+        {
+          "id": "h-ginger-rosemary",
+          "image": "assets/img/cards/h-ginger-rosemary.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Zenzero fresco e rosmarino",
+            "en": "Fresh ginger and rosemary",
+            "es": "Jengibre fresco y romero"
+          },
+          "blurb": {
+            "it": "Gingeroli digestivi e acido carnosico neuroprotettivo.",
+            "en": "Digestive gingerols and neuroprotective carnosic acid.",
+            "es": "Gingeroles digestivos y acido carnosico neuroprotector."
+          },
+          "description": {
+            "it": "Lo zenzero fresco accelera lo svuotamento gastrico e riduce nausea e indolenzimento muscolare. Il rosmarino contiene acido carnosico e rosmarinico, studiati per azione antiossidante e supporto cognitivo.",
+            "en": "Fresh ginger speeds gastric emptying and eases nausea and muscle soreness. Rosemary contains carnosic and rosmarinic acids, studied for antioxidant action and cognitive support.",
+            "es": "El jengibre fresco acelera el vaciado gastrico y reduce nauseas y agujetas. El romero contiene acido carnosico y rosmarinico, estudiados por accion antioxidante y apoyo cognitivo."
+          },
+          "usage": {
+            "it": "Zenzero: 2-4 g di radice fresca grattugiata in infusione 10 min. Rosmarino: 1 cucchiaino di foglie essiccate o 1 rametto fresco in infuso (1 tazza al giorno) o a fine cottura.",
+            "en": "Ginger: 2-4 g of grated fresh root steeped 10 min. Rosemary: 1 teaspoon of dried leaves or 1 fresh sprig as tea (1 cup a day) or added at the end of cooking.",
+            "es": "Jengibre: 2-4 g de raiz fresca rallada en infusion 10 min. Romero: 1 cucharadita de hojas secas o 1 ramita fresca en infusion (1 taza al dia) o al final de la coccion."
+          },
+          "risks": {
+            "it": "Zenzero oltre 4-5 g al giorno puo causare bruciore di stomaco o interagire con anticoagulanti. Mai ingerire olio essenziale puro di rosmarino non alimentare: ad alte dosi puo essere irritante e neurotossico.",
+            "en": "Ginger above 4-5 g a day can cause stomach burning or interact with anticoagulants. Never swallow non-food-grade rosemary essential oil: at high doses it can be irritating and neurotoxic.",
+            "es": "El jengibre por encima de 4-5 g al dia puede causar ardor de estomago o interactuar con anticoagulantes. Nunca ingerir aceite esencial puro de romero no alimentario: a dosis altas puede ser irritante y neurotoxico."
           }
         }
       ]
     },
     {
-      "id": "morning",
+      "id": "protocols",
       "title": {
-        "it": "Rituali del mattino",
-        "en": "Morning Rituals",
-        "es": "Rituales de la mañana"
+        "it": "Protocolli fisiologici",
+        "en": "Physiological protocols",
+        "es": "Protocolos fisiologicos"
       },
       "intro": {
-        "it": "Il modo in cui inizi la giornata dà il tono a tutto ciò che segue. Piccoli gesti consapevoli, ripetuti con costanza, possono diventare un'ancora di armonia e una porta verso una presenza più piena.",
-        "en": "The way you begin your day sets the tone for everything that follows. Small mindful gestures, repeated with consistency, can become an anchor of harmony and a doorway to fuller presence.",
-        "es": "La manera en que comienzas el día marca el tono de todo lo que sigue. Pequeños gestos conscientes, repetidos con constancia, pueden convertirse en un ancla de armonía y una puerta hacia una presencia más plena."
+        "it": "Cinque pratiche brevi su luce, respiro, movimento, voce e orari dei pasti, con indicazioni concrete.",
+        "en": "Five short practices on light, breath, movement, voice and meal timing, with concrete instructions.",
+        "es": "Cinco practicas breves sobre luz, respiracion, movimiento, voz y horarios de comida, con indicaciones concretas."
       },
       "items": [
         {
-          "name": {
-            "it": "Luce del sole al mattino",
-            "en": "Morning Sunlight",
-            "es": "Luz del sol matutina"
+          "id": "h-sunlight",
+          "image": "assets/img/cards/h-sunlight.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Luce solare diretta al risveglio",
+            "en": "Direct morning sunlight",
+            "es": "Luz solar directa al despertar"
           },
-          "desc": {
-            "it": "Esporsi alla luce naturale poco dopo il risveglio è un rituale antico quanto l'uomo. Anche pochi minuti all'aperto aiutano a sintonizzare il corpo con il ritmo del giorno e a risvegliare dolcemente i sensi.",
-            "en": "Exposing yourself to natural light shortly after waking is a ritual as old as humankind. Even a few minutes outdoors help attune the body to the rhythm of the day and gently awaken the senses.",
-            "es": "Exponerse a la luz natural poco después de despertar es un ritual tan antiguo como la humanidad. Incluso unos pocos minutos al aire libre ayudan a sintonizar el cuerpo con el ritmo del día y a despertar suavemente los sentidos."
+          "blurb": {
+            "it": "Imposta l'orologio circadiano e la melatonina serale.",
+            "en": "Sets the circadian clock and evening melatonin.",
+            "es": "Ajusta el reloj circadiano y la melatonina nocturna."
           },
-          "long": {
-            "it": "Esporsi alla luce naturale poco dopo il risveglio è uno dei gesti più antichi e universali: per millenni la vita umana ha seguito il sorgere e il calare del sole. Sul piano fisico, la luce del mattino è più ricca di lunghezze d'onda nella zona del blu, e gli occhi la percepiscono come un segnale forte che il giorno è iniziato. Tradizionalmente questo momento all'aperto è stato vissuto come un modo per riallineare il proprio ritmo interiore con quello della natura. Per questo molti trovano utile dedicare pochi minuti, appena svegli, a stare vicino a una finestra o all'aperto, senza fretta: un piccolo rito che segna il confine tra la notte e la giornata che comincia, restituendo un senso di ordine e di presenza.",
-            "en": "Stepping into natural light soon after waking is one of the oldest and most universal habits: for thousands of years human life has followed the rising and setting of the sun. Physically, morning light is richer in the bluer wavelengths, and the eyes read it as a strong signal that the day has begun. Across many cultures this outdoor moment has been experienced as a way of realigning one's inner rhythm with the rhythm of nature. That is why many people find it helpful to spend a few unhurried minutes, right after waking, near a window or outside. It becomes a small ritual that marks the boundary between night and the day ahead, restoring a quiet sense of order and presence to the start of the morning.",
-            "es": "Exponerse a la luz natural poco después de despertar es uno de los hábitos más antiguos y universales: durante miles de años la vida humana ha seguido la salida y la puesta del sol. En el plano físico, la luz de la mañana es más rica en las longitudes de onda del azul, y los ojos la perciben como una señal intensa de que el día ha comenzado. En muchas culturas este momento al aire libre se ha vivido como una manera de volver a alinear el ritmo interior con el de la naturaleza. Por eso muchos encuentran útil dedicar unos pocos minutos, al despertar, cerca de una ventana o al aire libre, sin prisa: un pequeño rito que marca la frontera entre la noche y el día que comienza, devolviendo una serena sensación de orden y de presencia."
+          "description": {
+            "it": "La luce naturale colpisce le cellule ganglionari melanopsiniche della retina, sincronizza il nucleo soprachiasmatico, stimola il picco mattutino di cortisolo e programma il rilascio di melatonina circa 14-16 ore dopo.",
+            "en": "Natural light hits melanopsin retinal ganglion cells, syncs the suprachiasmatic nucleus, supports the morning cortisol peak, and schedules melatonin release about 14-16 hours later.",
+            "es": "La luz natural alcanza las celulas ganglionares con melanopsina de la retina, sincroniza el nucleo supraquiasmatico, estimula el pico matutino de cortisol y programa la melatonina unas 14-16 horas despues."
+          },
+          "usage": {
+            "it": "5-10 minuti all'aperto (15-20 min se nuvoloso) entro 30-60 minuti dal risveglio, senza occhiali da sole e senza guardare direttamente il sole. Dietro i vetri l'effetto e molto ridotto.",
+            "en": "5-10 minutes outdoors (15-20 min if cloudy) within 30-60 minutes of waking, without sunglasses and without staring at the sun. Behind glass the effect is much weaker.",
+            "es": "5-10 minutos al aire libre (15-20 min si esta nublado) en los 30-60 minutos tras despertar, sin gafas de sol y sin mirar el sol. Detras del cristal el efecto es mucho menor."
+          },
+          "risks": {
+            "it": "Ignorare la luce naturale al mattino mantiene l'orologio biologico sfasato: provoca sonnolenza diurna, picco di melatonina ritardato la sera e difficolta ad addormentarsi. Non fissare mai direttamente il disco solare (danno retinico).",
+            "en": "Skipping morning natural light keeps the body clock shifted: daytime sleepiness, delayed evening melatonin, and trouble falling asleep. Never stare at the solar disk (retinal injury).",
+            "es": "Ignorar la luz natural por la manana deja el reloj biologico desfasado: somnolencia diurna, melatonina retrasada por la noche y dificultad para dormir. Nunca fijar el disco solar (dano retiniano)."
           }
         },
         {
-          "name": {
-            "it": "Idratazione consapevole",
-            "en": "Mindful Hydration",
-            "es": "Hidratación consciente"
+          "id": "h-sigh",
+          "image": "assets/img/cards/h-sigh.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Sospiro ciclico fisiologico",
+            "en": "Cyclic physiological sigh",
+            "es": "Suspiro ciclico fisiologico"
           },
-          "desc": {
-            "it": "Dopo le ore di sonno, il corpo accoglie con gratitudine un bicchiere d'acqua. È un gesto semplice per ridare vitalità all'organismo e aprire la giornata con cura verso se stessi.",
-            "en": "After hours of sleep, the body gratefully welcomes a glass of water. It is a simple gesture to bring vitality back to the body and open the day with care toward oneself.",
-            "es": "Tras las horas de sueño, el cuerpo recibe con gratitud un vaso de agua. Es un gesto sencillo para devolver vitalidad al organismo y abrir el día con cuidado hacia uno mismo."
+          "blurb": {
+            "it": "Riduzione rapida dello stress autonomico.",
+            "en": "Rapid drop in autonomic stress.",
+            "es": "Reduccion rapida del estres autonomico."
           },
-          "long": {
-            "it": "Bere un bicchiere d'acqua appena svegli è un'abitudine semplice e diffusa in molte tradizioni del mattino. Durante le ore di sonno il corpo continua a respirare e a traspirare, e al risveglio si trova naturalmente con meno liquidi rispetto alla sera: per questo molti sentono il bisogno di reidratarsi prima di ogni altra cosa. Al di là del fatto fisiologico, ciò che rende speciale questo gesto è la consapevolezza con cui lo si compie. Tradizionalmente bere con lentezza, in silenzio, è stato vissuto come un modo per onorare il proprio corpo e dargli cura fin dal primo istante. Non si tratta di una cura miracolosa, ma di un atto di attenzione: ci si ferma, si percepisce l'acqua, e si comincia la giornata con un gesto chiaro e intenzionale anziché di corsa.",
-            "en": "Drinking a glass of water right after waking is a simple habit found in many morning traditions. Through the hours of sleep the body keeps breathing and gently perspiring, so on waking it naturally holds less fluid than the night before, which is why many people feel the need to rehydrate before anything else. Beyond the physical fact, what makes this gesture meaningful is the awareness it is done with. Drinking slowly and in silence has traditionally been experienced as a way of honouring the body and offering it care from the very first moment. It is not a miracle remedy but an act of attention: you pause, you notice the water, and you begin the day with one clear, intentional movement rather than a rushed one.",
-            "es": "Beber un vaso de agua nada más despertar es un hábito sencillo y presente en muchas tradiciones de la mañana. Durante las horas de sueño el cuerpo sigue respirando y transpirando, y al despertar se encuentra de forma natural con menos líquido que la noche anterior; por eso muchos sienten la necesidad de rehidratarse antes que nada. Más allá del hecho fisiológico, lo que hace especial este gesto es la conciencia con que se realiza. Beber despacio y en silencio se ha vivido tradicionalmente como una manera de honrar el propio cuerpo y darle cuidado desde el primer instante. No es un remedio milagroso, sino un acto de atención: uno se detiene, percibe el agua y comienza el día con un movimiento claro e intencional en lugar de hacerlo con prisa."
+          "description": {
+            "it": "Protocollo validato da uno studio controllato di Stanford (Balban et al., Cell Reports Medicine 2023): 5 minuti al giorno riducono frequenza respiratoria e ansia piu della meditazione passiva.",
+            "en": "A protocol tested in a Stanford controlled study (Balban et al., Cell Reports Medicine 2023): 5 minutes a day lowered breathing rate and anxiety more than passive meditation.",
+            "es": "Protocolo validado en un estudio controlado de Stanford (Balban et al., Cell Reports Medicine 2023): 5 minutos al dia reducen la frecuencia respiratoria y la ansiedad mas que la meditacion pasiva."
+          },
+          "usage": {
+            "it": "Doppia inspirazione dal naso (una lunga + una breve per riaprire gli alveoli), poi espirazione lenta e completa dalla bocca. Ripetere per 3-5 minuti nei momenti di tensione.",
+            "en": "Double inhale through the nose (one long + one short to reopen alveoli), then a slow full exhale through the mouth. Repeat for 3-5 minutes in tense moments.",
+            "es": "Doble inhalacion por la nariz (una larga + una breve para reabrir alveolos), luego exhalacion lenta y completa por la boca. Repetir 3-5 minutos en momentos de tension."
+          },
+          "risks": {
+            "it": "Restare in respirazione toracica rapida e superficiale mantiene attivo il sistema simpatico (cortisolo alto, battito accelerato, tensione muscolare). Forzare troppo il ritmo puo causare lieve capogiro da iperventilazione: mantenere l'espirazione calma.",
+            "en": "Staying in fast shallow chest breathing keeps the sympathetic system active (high cortisol, faster pulse, muscle tension). Forcing the pace can cause mild dizziness from hyperventilation: keep the exhale calm.",
+            "es": "Seguir con respiracion toracica rapida y superficial mantiene activo el sistema simpatico (cortisol alto, pulso acelerado, tension muscular). Forzar demasiado el ritmo puede causar mareo leve por hiperventilacion: mantener la exhalacion calmada."
           }
         },
         {
-          "name": {
-            "it": "Respirazione profonda",
-            "en": "Deep Breathing",
-            "es": "Respiración profunda"
+          "id": "h-walk",
+          "image": "assets/img/cards/h-walk.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Camminata post-prandiale breve",
+            "en": "Short post-meal walk",
+            "es": "Caminata breve despues de comer"
           },
-          "desc": {
-            "it": "Qualche minuto di respiro lento e consapevole crea uno spazio di calma prima ancora che la giornata cominci. Inspirare ed espirare con attenzione è da sempre la più immediata via di ritorno al presente.",
-            "en": "A few minutes of slow, conscious breathing create a space of calm before the day even begins. Inhaling and exhaling with attention has always been the most immediate path back to the present.",
-            "es": "Unos minutos de respiración lenta y consciente crean un espacio de calma antes incluso de que comience el día. Inhalar y exhalar con atención ha sido siempre el camino más inmediato de regreso al presente."
+          "blurb": {
+            "it": "Smorza il picco glicemico senza farmaci.",
+            "en": "Blunts the glucose spike without drugs.",
+            "es": "Atenua el pico glucemico sin farmacos."
           },
-          "long": {
-            "it": "Dedicare pochi minuti al respiro lento appena svegli è una pratica presente in molte culture, dove il respiro è stato a lungo considerato un ponte tra il corpo e la mente. Sul piano fisico, quando si rallenta volontariamente il respiro e si allunga l'espirazione, il corpo tende a passare da uno stato di allerta a uno stato di maggiore calma: è un meccanismo naturale che molti trovano utile per ritrovare equilibrio. Tradizionalmente respirare con attenzione è stato vissuto come un modo per tornare al presente, lasciando andare i pensieri che già affollano la mente al risveglio. Il come è semplice: ci si siede comodi, si inspira senza forzare e si espira con lentezza, ripetendo per qualche minuto. Non è una tecnica complicata, ma un piccolo spazio di quiete che precede e prepara la giornata.",
-            "en": "Spending a few minutes on slow breathing soon after waking is a practice found in many cultures, where the breath has long been seen as a bridge between body and mind. Physically, when you voluntarily slow the breath and lengthen the exhale, the body tends to shift from a state of alertness toward greater calm: a natural mechanism many find helpful for finding balance. Breathing with attention has traditionally been experienced as a way of returning to the present, letting go of the thoughts that already crowd the mind on waking. The how is simple: you sit comfortably, breathe in without forcing, and breathe out slowly, repeating for a few minutes. It is not a complicated technique but a small space of quiet that precedes and prepares the day.",
-            "es": "Dedicar unos minutos a la respiración lenta nada más despertar es una práctica presente en muchas culturas, donde la respiración se ha considerado durante mucho tiempo un puente entre el cuerpo y la mente. En el plano físico, cuando se ralentiza voluntariamente la respiración y se alarga la exhalación, el cuerpo tiende a pasar de un estado de alerta a uno de mayor calma: un mecanismo natural que muchos encuentran útil para recuperar el equilibrio. Respirar con atención se ha vivido tradicionalmente como una manera de volver al presente, soltando los pensamientos que ya llenan la mente al despertar. El cómo es sencillo: uno se sienta cómodo, inhala sin forzar y exhala despacio, repitiendo durante unos minutos. No es una técnica complicada, sino un pequeño espacio de quietud que precede y prepara el día."
+          "description": {
+            "it": "La contrazione muscolare dopo il pasto attiva il trasporto del glucosio (GLUT4) indipendente dall'insulina, attenuando il picco glicemico e la sonnolenza post-pranzo.",
+            "en": "Muscle contraction after a meal activates insulin-independent glucose transport (GLUT4), easing the glucose spike and post-lunch sleepiness.",
+            "es": "La contraccion muscular despues de comer activa el transporte de glucosa (GLUT4) independiente de la insulina, atenuando el pico glucemico y la somnolencia posterior."
+          },
+          "usage": {
+            "it": "10-15 minuti di camminata leggera entro 15-30 minuti dalla fine del pasto principale.",
+            "en": "10-15 minutes of easy walking within 15-30 minutes after the main meal.",
+            "es": "10-15 minutos de caminata suave en los 15-30 minutos tras terminar la comida principal."
+          },
+          "risks": {
+            "it": "Restare seduti o sdraiati subito dopo pasti ricchi di carboidrati amplifica picco glicemico, sonnolenza pomeridiana, reflusso e nel lungo periodo peggiora la sensibilita insulinica. Evitare sforzi intensi subito dopo mangiato (disturbi digestivi).",
+            "en": "Sitting or lying down right after carbohydrate-heavy meals amplifies the glucose spike, afternoon sleepiness and reflux, and over time worsens insulin sensitivity. Avoid intense effort right after eating (digestive discomfort).",
+            "es": "Quedarse sentado o tumbado justo despues de comidas ricas en carbohidratos amplifica el pico glucemico, la somnolencia de tarde, el reflujo y a largo plazo empeora la sensibilidad a la insulina. Evitar esfuerzos intensos justo despues de comer (molestias digestivas)."
           }
         },
         {
-          "name": {
-            "it": "Movimento dolce",
-            "en": "Gentle Movement",
-            "es": "Movimiento suave"
+          "id": "h-humming",
+          "image": "assets/img/cards/h-humming.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Humming nasale (vibrazione vocale)",
+            "en": "Nasal humming (vocal vibration)",
+            "es": "Zumbido nasal (vibracion vocal)"
           },
-          "desc": {
-            "it": "Stiramenti delicati, qualche posizione di yoga o una breve passeggiata risvegliano il corpo senza forzarlo. Il movimento lento del mattino è un dialogo affettuoso con la propria energia.",
-            "en": "Gentle stretches, a few yoga poses, or a short walk awaken the body without forcing it. Slow morning movement is an affectionate dialogue with one's own energy.",
-            "es": "Estiramientos suaves, algunas posturas de yoga o un breve paseo despiertan el cuerpo sin forzarlo. El movimiento lento de la mañana es un diálogo afectuoso con la propia energía."
+          "blurb": {
+            "it": "Aumenta l'ossido nitrico nei seni paranasali.",
+            "en": "Raises nitric oxide in the paranasal sinuses.",
+            "es": "Aumenta el oxido nitrico en los senos paranasales."
           },
-          "long": {
-            "it": "Muovere il corpo con dolcezza appena svegli, con qualche allungamento, posizioni calme o una breve camminata, è un'abitudine antica e presente in molte tradizioni del mattino. Dopo le ore di immobilità del sonno, i muscoli e le articolazioni tendono a essere meno reattivi, e un movimento lento e graduale è spesso apprezzato per ritrovare scioltezza senza forzare. La chiave, secondo questi usi, è proprio la gentilezza: non si cerca lo sforzo o la prestazione, ma un risveglio progressivo del corpo, ascoltandolo. Il perché è semplice e umano: il corpo passa dal riposo all'attività, e accompagnarlo con cura rende quel passaggio più armonioso. Bastano pochi minuti, in casa o all'aperto, per sentire il corpo svegliarsi a poco a poco, riportando attenzione e presenza nel modo in cui si comincia la giornata.",
-            "en": "Moving the body gently right after waking, with a few stretches, calm postures, or a short walk, is an old habit found in many morning traditions. After the hours of stillness in sleep, muscles and joints tend to be less responsive, and slow, gradual movement is often valued as a way to find ease without forcing anything. The key, according to these customs, is gentleness itself: you are not seeking effort or performance but a progressive awakening of the body, listening to it as you go. The why is simple and human: the body moves from rest into activity, and accompanying it with care makes that shift more harmonious. A few minutes, indoors or outside, are enough to feel the body wake little by little, bringing attention and presence to how the day begins.",
-            "es": "Mover el cuerpo con suavidad nada más despertar, con algunos estiramientos, posturas tranquilas o un breve paseo, es un hábito antiguo y presente en muchas tradiciones de la mañana. Tras las horas de inmovilidad del sueño, los músculos y las articulaciones tienden a estar menos receptivos, y un movimiento lento y gradual suele apreciarse como manera de recuperar soltura sin forzar. La clave, según estos usos, es precisamente la suavidad: no se busca el esfuerzo ni el rendimiento, sino un despertar progresivo del cuerpo, escuchándolo. El porqué es sencillo y humano: el cuerpo pasa del reposo a la actividad, y acompañarlo con cuidado hace que ese tránsito sea más armonioso. Bastan unos minutos, en casa o al aire libre, para sentir el cuerpo despertar poco a poco, devolviendo atención y presencia al modo en que comienza el día."
+          "description": {
+            "it": "Lo studio di Weitzberg & Lundberg (AJRCCM, 2002) ha misurato un aumento fino a 15 volte dell'ossido nitrico nasale durante l'espirazione con suono continuo a bocca chiusa, favorendo ventilazione sinusale e calma vagale.",
+            "en": "Weitzberg & Lundberg (AJRCCM, 2002) measured up to a 15-fold rise in nasal nitric oxide during closed-mouth humming exhalation, supporting sinus ventilation and vagal calm.",
+            "es": "El estudio de Weitzberg y Lundberg (AJRCCM, 2002) midio un aumento de hasta 15 veces del oxido nitrico nasal durante la exhalacion con sonido continuo y boca cerrada, favoreciendo la ventilacion sinusal y la calma vagal."
+          },
+          "usage": {
+            "it": "Inspirare lentamente dal naso ed espirare producendo un suono continuo grave (mmm) per 6-8 secondi. 5-10 cicli al giorno.",
+            "en": "Inhale slowly through the nose and exhale with a continuous low hum (mmm) for 6-8 seconds. 5-10 cycles a day.",
+            "es": "Inhalar despacio por la nariz y exhalar con un sonido grave continuo (mmm) durante 6-8 segundos. 5-10 ciclos al dia."
+          },
+          "risks": {
+            "it": "La respirazione cronica dalla bocca bypassa la produzione nasale di ossido nitrico, secca le vie aeree e favorisce congestione e sonno disturbato. Evitare sforzi vocali eccessivi in caso di infiammazione acuta delle corde vocali.",
+            "en": "Chronic mouth breathing bypasses nasal nitric oxide, dries the airways, and favors congestion and disturbed sleep. Avoid heavy vocal strain during acute vocal cord inflammation.",
+            "es": "La respiracion cronica por la boca evita la produccion nasal de oxido nitrico, reseca las vias aereas y favorece congestion y sueno alterado. Evitar esfuerzos vocales excesivos si hay inflamacion aguda de las cuerdas vocales."
           }
         },
         {
-          "name": {
-            "it": "Gratitudine e intenzione",
-            "en": "Gratitude and Intention",
-            "es": "Gratitud e intención"
+          "id": "h-tre",
+          "image": "assets/img/cards/h-tre.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Finestra alimentare circadiana",
+            "en": "Circadian eating window",
+            "es": "Ventana alimentaria circadiana"
           },
-          "desc": {
-            "it": "Dedicare un istante a riconoscere ciò per cui sei grato e a definire un'intenzione per la giornata orienta la mente verso ciò che conta. È un piccolo rito interiore che colora di senso le ore che verranno.",
-            "en": "Taking a moment to acknowledge what you are grateful for and to set an intention for the day orients the mind toward what matters. It is a small inner rite that lends meaning to the hours ahead.",
-            "es": "Dedicar un instante a reconocer aquello por lo que estás agradecido y a definir una intención para el día orienta la mente hacia lo que importa. Es un pequeño rito interior que da sentido a las horas que vendrán."
+          "blurb": {
+            "it": "Allinea digestione e sensibilita insulinica.",
+            "en": "Aligns digestion and insulin sensitivity.",
+            "es": "Alinea digestion y sensibilidad a la insulina."
           },
-          "long": {
-            "it": "Iniziare la giornata riconoscendo ciò per cui si prova gratitudine e definendo una intenzione è un piccolo rito interiore presente in molte tradizioni. Il gesto unisce due movimenti dell'animo: da una parte volgere lo sguardo a ciò che già c'è di buono nella propria vita, dall'altra dare una direzione alla giornata che comincia. Tradizionalmente questo momento è stato vissuto come un modo per orientare l'attenzione, poiché ciò a cui diamo valore tende a modellare il modo in cui viviamo le ore seguenti. Il come è semplice e libero: si possono nominare in silenzio una o due cose per cui si è grati, e poi scegliere una parola o un proposito che faccia da bussola. Molti trovano che questo breve raccoglimento, prima di immergersi nelle attività, restituisca chiarezza e un senso di intenzione consapevole.",
-            "en": "Beginning the day by acknowledging what you are grateful for and setting an intention is a small inner ritual found in many traditions. The gesture joins two movements of the heart: turning your gaze toward the good that is already present in your life, and giving a direction to the day ahead. This moment has traditionally been experienced as a way of orienting attention, since what we value tends to shape how we live the hours that follow. The how is simple and free: you might silently name one or two things you are grateful for, then choose a word or a purpose to act as a compass. Many people find that this brief gathering of the mind, before diving into activity, restores clarity and a sense of conscious intention to the whole morning.",
-            "es": "Comenzar el día reconociendo aquello por lo que se siente gratitud y definiendo una intención es un pequeño rito interior presente en muchas tradiciones. El gesto une dos movimientos del ánimo: por un lado dirigir la mirada hacia lo bueno que ya hay en la propia vida, y por otro dar una dirección al día que comienza. Tradicionalmente este momento se ha vivido como una manera de orientar la atención, ya que aquello a lo que damos valor tiende a moldear el modo en que vivimos las horas siguientes. El cómo es sencillo y libre: se pueden nombrar en silencio una o dos cosas por las que se está agradecido, y luego elegir una palabra o un propósito que sirva de brújula. Muchos encuentran que este breve recogimiento, antes de sumergirse en las tareas, devuelve claridad y un sentido de intención consciente."
+          "description": {
+            "it": "La sensibilita insulinica e massima al mattino e cala la sera (ricerche di Satchin Panda). Concentrare i pasti nelle ore diurne migliora glicemia basale e qualita del sonno.",
+            "en": "Insulin sensitivity peaks in the morning and falls in the evening (research by Satchin Panda). Concentrating meals in daylight hours improves fasting glucose and sleep quality.",
+            "es": "La sensibilidad a la insulina es maxima por la manana y baja por la noche (investigaciones de Satchin Panda). Concentrar las comidas en horas diurnas mejora la glucemia basal y la calidad del sueno."
+          },
+          "usage": {
+            "it": "Mangiare entro una finestra di 10-12 ore (es. 08:00-19:00) e chiudere la cena almeno 2-3 ore prima di coricarsi.",
+            "en": "Eat within a 10-12 hour window (for example 08:00-19:00) and finish dinner at least 2-3 hours before bed.",
+            "es": "Comer en una ventana de 10-12 horas (p. ej. 08:00-19:00) y terminar la cena al menos 2-3 horas antes de acostarse."
+          },
+          "risks": {
+            "it": "Mangiare tardi la sera (quando la melatonina e gia in salita) peggiora la risposta glicemica, favorisce reflusso, alza la temperatura corporea notturna e frammenta il sonno. Non indicato senza supervisione medica in gravidanza, sottopeso o diabete in terapia.",
+            "en": "Eating late at night (when melatonin is already rising) worsens glucose response, favors reflux, raises night body temperature and fragments sleep. Not advised without medical supervision in pregnancy, underweight, or treated diabetes.",
+            "es": "Comer tarde por la noche (cuando la melatonina ya sube) empeora la respuesta glucemica, favorece el reflujo, eleva la temperatura nocturna y fragmenta el sueno. No indicado sin supervision medica en embarazo, bajo peso o diabetes en tratamiento."
           }
         }
       ]
     },
     {
-      "id": "avoid",
+      "id": "reduce",
       "title": {
-        "it": "Da limitare con consapevolezza",
-        "en": "To Limit Mindfully",
-        "es": "Para limitar con conciencia"
+        "it": "Da ridurre con criterio",
+        "en": "Reduce with care",
+        "es": "Reducir con criterio"
       },
       "intro": {
-        "it": "Non si tratta di proibizioni, ma di scelte più consapevoli. Ridurre alcune abitudini permette al corpo di ritrovare leggerezza ed equilibrio, lasciando spazio a ciò che davvero nutre.",
-        "en": "This is not about prohibitions, but about more conscious choices. Easing certain habits allows the body to rediscover lightness and balance, making room for what truly nourishes.",
-        "es": "No se trata de prohibiciones, sino de elecciones más conscientes. Reducir ciertos hábitos permite al cuerpo reencontrar ligereza y equilibrio, dejando espacio a lo que de verdad nutre."
+        "it": "Cinque voci concrete da limitare, con il costo pratico se restano invariate.",
+        "en": "Five concrete items to limit, with the practical cost if they stay unchanged.",
+        "es": "Cinco puntos concretos a limitar, con el coste practico si se dejan igual."
       },
       "items": [
         {
-          "name": {
-            "it": "Zuccheri raffinati",
-            "en": "Refined Sugars",
-            "es": "Azúcares refinados"
+          "id": "h-sugar",
+          "image": "assets/img/cards/h-sugar.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Zuccheri liquidi e picchi isolati",
+            "en": "Liquid sugars and isolated spikes",
+            "es": "Azucares liquidos y picos aislados"
           },
-          "desc": {
-            "it": "I picchi e i cali rapidi che seguono il consumo di zuccheri raffinati possono lasciare una sensazione di stanchezza e irrequietezza. Limitandoli, molti ritrovano un'energia più stabile e una maggiore lucidità.",
-            "en": "The rapid spikes and dips that follow refined sugar can leave a feeling of fatigue and restlessness. By limiting them, many rediscover steadier energy and greater clarity.",
-            "es": "Los picos y caídas rápidas que siguen al consumo de azúcares refinados pueden dejar una sensación de cansancio e inquietud. Al limitarlos, muchos reencuentran una energía más estable y mayor lucidez."
+          "blurb": {
+            "it": "Assorbimento rapido senza fibra protettiva.",
+            "en": "Fast absorption with no protective fiber.",
+            "es": "Absorcion rapida sin fibra protectora."
           },
-          "long": {
-            "it": "Gli zuccheri raffinati sono carboidrati estratti e isolati dalla loro matrice naturale, privati delle fibre e dei minerali che originariamente li accompagnavano. Il perché del consiglio sta nella loro velocità: vengono assorbiti molto rapidamente, e questo, secondo l'esperienza comune, tende a produrre quei picchi e cali repentini di energia che molti percepiscono come irrequietezza seguita da stanchezza. Il come è semplice: una sostanza così concentrata e priva di rallentamenti naturali arriva al corpo quasi istantaneamente. Il cosa, sul piano pratico, è scegliere fonti più integre e accompagnate dalla loro fibra originaria, come la frutta intera o i dolcificanti tradizionali poco lavorati. Limitarli con consapevolezza, senza demonizzarli, è il gesto che molti trovano utile per sostenere una sensazione di energia più costante e una mente più lucida durante la giornata.",
-            "en": "Refined sugars are carbohydrates extracted and isolated from their natural matrix, stripped of the fibre and minerals that once accompanied them. The reason for the suggestion lies in their speed: they are absorbed very quickly, and this, according to common experience, tends to produce those sudden rises and falls in energy that many perceive as restlessness followed by fatigue. The how is straightforward: a substance this concentrated, with no natural slowing factors, reaches the body almost instantly. The what, in practical terms, is to choose more intact sources accompanied by their original fibre, such as whole fruit or traditional minimally processed sweeteners. Limiting them with awareness, without demonising them, is the gesture many find helpful for supporting a steadier sense of energy and a clearer mind throughout the day.",
-            "es": "Los azúcares refinados son carbohidratos extraídos y aislados de su matriz natural, despojados de la fibra y los minerales que originalmente los acompañaban. El porqué del consejo está en su velocidad: se absorben muy rápidamente y esto, según la experiencia común, tiende a producir esos picos y caídas repentinas de energía que muchos perciben como inquietud seguida de cansancio. El cómo es sencillo: una sustancia tan concentrada y sin frenos naturales llega al cuerpo casi al instante. El qué, en términos prácticos, es elegir fuentes más íntegras acompañadas de su fibra original, como la fruta entera o los endulzantes tradicionales poco procesados. Limitarlos con consciencia, sin demonizarlos, es el gesto que muchos encuentran útil para sostener una sensación de energía más constante y una mente más lúcida a lo largo del día."
+          "description": {
+            "it": "Bibite zuccherate e succhi filtrati provocano rialzi glicemici e insulinici bruschi seguiti da ipoglicemia reattiva e calo cognitivo.",
+            "en": "Sugary drinks and filtered juices cause sharp glucose and insulin rises followed by reactive hypoglycemia and a cognitive dip.",
+            "es": "Las bebidas azucaradas y los zumos filtrados provocan subidas bruscas de glucosa e insulina seguidas de hipoglucemia reactiva y bajon cognitivo."
+          },
+          "usage": {
+            "it": "Sostituire con acqua, te non zuccherato o frutta intera. Se si consuma un dolce, inserirlo a fine pasto dopo fibre e proteine.",
+            "en": "Replace with water, unsweetened tea or whole fruit. If you eat a sweet, have it at the end of a meal after fiber and protein.",
+            "es": "Sustituir por agua, te sin azucar o fruta entera. Si se toma un dulce, dejarlo para el final de la comida despues de fibra y proteina."
+          },
+          "risks": {
+            "it": "Se non li riduci: picchi glicemici ripetuti, fame di rimbalzo, calo di concentrazione, accumulo di grasso viscerale ed epatico e aumento del rischio di insulino-resistenza nel lungo periodo.",
+            "en": "If you do not reduce them: repeated glucose spikes, rebound hunger, poorer focus, visceral and liver fat buildup, and higher long-term insulin resistance risk.",
+            "es": "Si no se reducen: picos glucemicos repetidos, hambre de rebote, menor concentracion, acumulacion de grasa visceral y hepatica y mayor riesgo de resistencia a la insulina a largo plazo."
           }
         },
         {
-          "name": {
-            "it": "Oli di semi industriali",
-            "en": "Industrial Seed Oils",
-            "es": "Aceites de semillas industriales"
-          },
-          "desc": {
-            "it": "Spesso molto raffinati e presenti in tanti prodotti confezionati, questi oli sono lontani dalla naturalezza dei grassi tradizionali. Preferire fonti come l'olio extravergine d'oliva è un ritorno a una scelta più semplice e autentica.",
-            "en": "Often heavily refined and present in many packaged products, these oils are far from the naturalness of traditional fats. Favoring sources like extra-virgin olive oil is a return to a simpler, more authentic choice.",
-            "es": "A menudo muy refinados y presentes en numerosos productos envasados, estos aceites se alejan de la naturalidad de las grasas tradicionales. Preferir fuentes como el aceite de oliva virgen extra es un regreso a una elección más sencilla y auténtica."
-          },
-          "long": {
-            "it": "Gli oli di semi industriali si ottengono da semi attraverso processi spinti di estrazione e raffinazione, spesso con calore elevato, solventi e passaggi di deodorazione. Il perché dell'attenzione è proprio qui: sono grassi molto lavorati e lontani dalla loro forma originaria, presenti in gran parte dei prodotti confezionati, dove servono per costare poco e durare a lungo. Il come riguarda la loro fragilità: si tratta di grassi delicati che il trattamento e la conservazione possono alterare, e che proprio per questo molti preferiscono evitare in quantità elevate. Il cosa, sul piano concreto, è tornare a grassi tradizionali e poco trasformati, come l'olio extravergine d'oliva, il burro o lo strutto usati da secoli nelle cucine mediterranee e contadine. Leggere gli ingredienti e riconoscere la provenienza è il primo gesto di consapevolezza.",
-            "en": "Industrial seed oils are obtained from seeds through intensive extraction and refining processes, often involving high heat, solvents and deodorising steps. The reason for caution lies precisely here: they are heavily processed fats, far from their original form, present in much of packaged food, where they serve to keep costs low and shelf life long. The how concerns their fragility: these are delicate fats that processing and storage can alter, which is exactly why many prefer to avoid large amounts of them. The what, in practical terms, is to return to traditional, minimally transformed fats, such as extra virgin olive oil, butter or lard used for centuries in Mediterranean and rural kitchens. Reading the ingredients and recognising where a fat comes from is the first gesture of awareness.",
-            "es": "Los aceites de semillas industriales se obtienen de semillas mediante procesos intensos de extracción y refinado, a menudo con calor elevado, disolventes y pasos de desodorización. El porqué de la atención está justamente aquí: son grasas muy procesadas y alejadas de su forma original, presentes en gran parte de los productos envasados, donde sirven para abaratar y prolongar la conservación. El cómo tiene que ver con su fragilidad: son grasas delicadas que el tratamiento y el almacenamiento pueden alterar, y por eso mismo muchos prefieren evitar en grandes cantidades. El qué, en lo concreto, es volver a grasas tradicionales y poco transformadas, como el aceite de oliva virgen extra, la mantequilla o la manteca usados durante siglos en las cocinas mediterráneas y campesinas. Leer los ingredientes y reconocer la procedencia es el primer gesto de consciencia."
-          }
-        },
-        {
-          "name": {
-            "it": "Eccesso di alcol",
-            "en": "Excess Alcohol",
-            "es": "Exceso de alcohol"
-          },
-          "desc": {
-            "it": "Pur essendo presente in molte tradizioni conviviali, in eccesso l'alcol può disturbare il sonno e appannare la chiarezza interiore. Moderarlo aiuta a mantenere un riposo più profondo e una mente più limpida.",
-            "en": "Though present in many convivial traditions, alcohol in excess can disturb sleep and cloud inner clarity. Moderating it helps preserve deeper rest and a more lucid mind.",
-            "es": "Aunque presente en muchas tradiciones de convivencia, el alcohol en exceso puede alterar el sueño y enturbiar la claridad interior. Moderarlo ayuda a mantener un descanso más profundo y una mente más nítida."
-          },
-          "long": {
-            "it": "L'alcol accompagna da millenni le tradizioni conviviali di molte culture, legato a riti, feste e momenti di condivisione. Il perché del consiglio non riguarda la presenza in sé, ma l'eccesso: assunto in grandi quantità, secondo l'esperienza diffusa, tende a disturbare la qualità del riposo e la chiarezza mentale del giorno dopo. Il come si lega al fatto che, pur dando inizialmente una sensazione di rilassamento, l'alcol frammenta il sonno profondo, quello in cui il corpo recupera davvero, lasciando spesso un risveglio meno limpido. Il cosa, sul piano pratico, è la moderazione consapevole: scegliere occasioni precise, ascoltare i propri limiti e dare spazio a giornate senza, così da preservare energia e lucidità. Onorare la dimensione conviviale senza farne un'abitudine quotidiana è l'equilibrio che molti trovano più sostenibile nel tempo.",
-            "en": "Alcohol has accompanied the convivial traditions of many cultures for millennia, tied to rites, celebrations and moments of sharing. The reason for the suggestion is not about its presence as such, but about excess: taken in large quantities, according to widespread experience, it tends to disturb the quality of rest and the mental clarity of the following day. The how is connected to the fact that, although it initially brings a feeling of relaxation, alcohol fragments deep sleep, the kind in which the body truly recovers, often leaving a less clear awakening. The what, in practical terms, is conscious moderation: choosing specific occasions, listening to one's own limits and making room for days without, so as to preserve energy and lucidity. Honouring the convivial dimension without turning it into a daily habit is the balance many find more sustainable over time.",
-            "es": "El alcohol acompaña desde hace milenios las tradiciones de convivencia de muchas culturas, ligado a ritos, fiestas y momentos de encuentro. El porqué del consejo no tiene que ver con su presencia en sí, sino con el exceso: tomado en grandes cantidades, según la experiencia extendida, tiende a perturbar la calidad del descanso y la claridad mental del día siguiente. El cómo se relaciona con el hecho de que, aunque al principio dé una sensación de relajación, el alcohol fragmenta el sueño profundo, aquel en el que el cuerpo realmente se recupera, dejando a menudo un despertar menos nítido. El qué, en lo práctico, es la moderación consciente: elegir ocasiones concretas, escuchar los propios límites y dar espacio a días sin él, para preservar energía y lucidez. Honrar la dimensión de convivencia sin convertirla en un hábito diario es el equilibrio que muchos encuentran más sostenible con el tiempo."
-          }
-        },
-        {
-          "name": {
+          "id": "h-upf",
+          "image": "assets/img/cards/h-upf.svg",
+          "evidence": "clinical",
+          "title": {
             "it": "Cibi ultra-processati",
-            "en": "Ultra-Processed Foods",
+            "en": "Ultra-processed foods",
             "es": "Alimentos ultraprocesados"
           },
-          "desc": {
-            "it": "Lontani dalla loro forma originaria e ricchi di additivi, questi alimenti offrono poco al corpo oltre alla comodità. Tornare a cibi semplici e riconoscibili è un modo per onorare ciò che la natura offre.",
-            "en": "Far from their original form and rich in additives, these foods offer little to the body beyond convenience. Returning to simple, recognizable foods is a way to honor what nature provides.",
-            "es": "Alejados de su forma original y ricos en aditivos, estos alimentos ofrecen poco al cuerpo más allá de la comodidad. Volver a alimentos sencillos y reconocibles es una manera de honrar lo que la naturaleza ofrece."
+          "blurb": {
+            "it": "Matrice alimentare distrutta ed eccesso calorico passivo.",
+            "en": "Broken food matrix and passive calorie excess.",
+            "es": "Matriz alimentaria destruida y exceso calorico pasivo."
           },
-          "long": {
-            "it": "I cibi ultra-processati sono prodotti che hanno attraversato molte lavorazioni industriali, allontanandosi dalla forma originaria dell'alimento di partenza. Il perché dell'attenzione sta proprio in questa distanza: spesso contengono lunghe liste di additivi, aromi, addensanti e ingredienti difficili da riconoscere, pensati più per la conservazione e la palatabilità che per la nutrizione. Il come riguarda il modo in cui sono costruiti: ingredienti isolati e ricombinati, in cui la materia prima originaria diventa quasi irriconoscibile. Il cosa, sul piano concreto, è tornare a cibi semplici e identificabili, dove guardando il piatto si capisce da dove proviene ciò che si sta mangiando. Molti trovano utile la regola di scegliere alimenti con pochi ingredienti, tutti nominabili. Non si tratta di rigidità, ma di riportare consapevolezza e riconoscibilità nella scelta quotidiana del cibo.",
-            "en": "Ultra-processed foods are products that have gone through many industrial transformations, moving far from the original form of the starting ingredient. The reason for caution lies precisely in this distance: they often contain long lists of additives, flavourings, thickeners and ingredients that are hard to recognise, designed more for preservation and palatability than for nourishment. The how concerns the way they are built: isolated ingredients recombined, in which the original raw material becomes almost unrecognisable. The what, in practical terms, is to return to simple, identifiable foods, where looking at the plate tells you where what you are eating comes from. Many find it useful to follow the rule of choosing foods with few ingredients, all of them nameable. This is not about rigidity, but about bringing awareness and recognisability back into the daily choice of food.",
-            "es": "Los alimentos ultraprocesados son productos que han atravesado muchas transformaciones industriales, alejándose de la forma original del alimento de partida. El porqué de la atención está justamente en esa distancia: suelen contener largas listas de aditivos, aromas, espesantes e ingredientes difíciles de reconocer, pensados más para la conservación y la palatabilidad que para la nutrición. El cómo tiene que ver con la manera en que están construidos: ingredientes aislados y recombinados, en los que la materia prima original se vuelve casi irreconocible. El qué, en lo concreto, es volver a alimentos simples e identificables, donde al mirar el plato se entiende de dónde proviene lo que se está comiendo. Muchos encuentran útil la regla de elegir alimentos con pocos ingredientes, todos nombrables. No se trata de rigidez, sino de devolver consciencia y reconocimiento a la elección diaria de la comida."
+          "description": {
+            "it": "Snack confezionati e piatti pronti industriali combinano farine raffinate, oli, emulsionanti e aromi che alterano i segnali di sazieta e riducono la diversita microbica.",
+            "en": "Packaged snacks and industrial ready meals combine refined flours, oils, emulsifiers and flavors that blunt satiety signals and reduce microbial diversity.",
+            "es": "Los snacks envasados y los platos preparados industriales combinan harinas refinadas, aceites, emulsionantes y aromas que alteran las senales de saciedad y reducen la diversidad microbiana."
+          },
+          "usage": {
+            "it": "Regola pratica: limitare prodotti con piu di 5 ingredienti o con additivi che non terresti nella dispensa di casa.",
+            "en": "Practical rule: limit products with more than 5 ingredients or with additives you would not keep in a home pantry.",
+            "es": "Regla practica: limitar productos con mas de 5 ingredientes o con aditivos que no tendrias en la despensa de casa."
+          },
+          "risks": {
+            "it": "Se non li riduci: iperalimentazione involontaria (circa +500 kcal al giorno negli studi controllati NIH di Kevin Hall), perdita di diversita del microbioma, infiammazione di basso grado e maggiore rischio cardiometabolico.",
+            "en": "If you do not reduce them: involuntary overeating (about +500 kcal a day in Kevin Hall's NIH controlled trials), loss of microbiome diversity, low-grade inflammation and higher cardiometabolic risk.",
+            "es": "Si no se reducen: sobrealimentacion involuntaria (unas +500 kcal al dia en los ensayos controlados NIH de Kevin Hall), perdida de diversidad del microbioma, inflamacion de bajo grado y mayor riesgo cardiometabolico."
           }
         },
         {
-          "name": {
-            "it": "Caffeina serale",
-            "en": "Evening Caffeine",
-            "es": "Cafeína por la noche"
+          "id": "h-caffeine",
+          "image": "assets/img/cards/h-caffeine.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Caffeina nel tardo pomeriggio",
+            "en": "Late-afternoon caffeine",
+            "es": "Cafeina a ultima hora de la tarde"
           },
-          "desc": {
-            "it": "Assunta nelle ore serali, la caffeina può ostacolare il naturale scivolare verso il sonno. Spostarla alle prime ore della giornata permette al corpo di accogliere la sera con maggiore quiete.",
-            "en": "Consumed in the evening hours, caffeine can hinder the natural drift toward sleep. Shifting it to the early part of the day allows the body to welcome the night with greater calm.",
-            "es": "Consumida en las horas de la tarde y la noche, la cafeína puede dificultar el deslizamiento natural hacia el sueño. Trasladarla a las primeras horas del día permite al cuerpo recibir la noche con mayor quietud."
+          "blurb": {
+            "it": "Emivita di 5-7 ore: riduce il sonno profondo.",
+            "en": "Half-life of 5-7 hours: it cuts deep sleep.",
+            "es": "Semivida de 5-7 horas: reduce el sueno profundo."
           },
-          "long": {
-            "it": "La caffeina è una sostanza naturalmente presente in diverse piante, da secoli apprezzata in molte culture per la sensazione di prontezza e vigilanza che accompagna. Il perché dell'attenzione alla sera sta nel suo effetto sul ritmo del corpo: agisce contrastando i segnali fisiologici che inducono il sonno, e per questo, assunta nelle ore serali, molti trovano che renda più difficile addormentarsi e dormire in modo profondo. Il come riguarda la sua persistenza: il corpo impiega diverse ore a smaltirla, così una tazza tardiva può restare attiva proprio quando si vorrebbe riposare. Il cosa, sul piano pratico, è spostare le bevande contenenti caffeina alla prima parte della giornata, lasciando le ore serali a infusi più leggeri o ad acqua. Ascoltare la propria sensibilità individuale, che varia molto da persona a persona, è il gesto di consapevolezza più semplice.",
-            "en": "Caffeine is a substance naturally present in several plants, appreciated for centuries in many cultures for the sense of alertness and wakefulness it brings. The reason for caution in the evening lies in its effect on the body's rhythm: it works by counteracting the physiological signals that invite sleep, and for this reason, taken in the evening hours, many find that it makes falling asleep and sleeping deeply more difficult. The how concerns its persistence: the body takes several hours to clear it, so a late cup can stay active just when one would like to rest. The what, in practical terms, is to move caffeinated drinks to the first part of the day, leaving the evening hours for lighter infusions or water. Listening to one's own individual sensitivity, which varies greatly from person to person, is the simplest gesture of awareness.",
-            "es": "La cafeína es una sustancia naturalmente presente en varias plantas, apreciada desde hace siglos en muchas culturas por la sensación de prontitud y vigilia que la acompaña. El porqué de la atención por la noche está en su efecto sobre el ritmo del cuerpo: actúa contrarrestando las señales fisiológicas que inducen al sueño, y por eso, tomada en las horas vespertinas, muchos encuentran que dificulta conciliar el sueño y dormir de forma profunda. El cómo tiene que ver con su persistencia: el cuerpo tarda varias horas en eliminarla, así que una taza tardía puede seguir activa justo cuando se quiere descansar. El qué, en lo práctico, es trasladar las bebidas con cafeína a la primera parte del día, dejando las horas de la tarde-noche para infusiones más ligeras o agua. Escuchar la propia sensibilidad individual, que varía mucho de persona a persona, es el gesto de consciencia más sencillo."
+          "description": {
+            "it": "La caffeina blocca i recettori dell'adenosina: anche se riesci ad addormentarti, riduce la quota di sonno profondo ad onde lente.",
+            "en": "Caffeine blocks adenosine receptors: even if you fall asleep, it reduces the share of slow-wave deep sleep.",
+            "es": "La cafeina bloquea los receptores de adenosina: aunque consigas dormirte, reduce la proporcion de sueno profundo de ondas lentas."
+          },
+          "usage": {
+            "it": "Fissare uno stop netto 8-10 ore prima dell'orario di sonno (es. ultimo caffe entro le 14:00).",
+            "en": "Set a hard stop 8-10 hours before bedtime (for example last coffee by 14:00).",
+            "es": "Fijar un corte claro 8-10 horas antes de dormir (p. ej. ultimo cafe antes de las 14:00)."
+          },
+          "risks": {
+            "it": "Se non la riduci la sera: sonno piu leggero e frammentato, recupero fisico e mnemonico incompleto, risveglio stanco che innesca un circolo vizioso di piu caffeina il giorno seguente (oltre ad aumento di ansia e battito).",
+            "en": "If you do not cut it later in the day: lighter, more fragmented sleep, incomplete physical and memory recovery, and a tired wake-up that drives more caffeine the next day (plus higher anxiety and pulse).",
+            "es": "Si no se reduce por la tarde: sueno mas ligero y fragmentado, recuperacion fisica y de memoria incompleta, y un despertar cansado que empuja a mas cafeina al dia siguiente (ademas de mas ansiedad y pulso)."
+          }
+        },
+        {
+          "id": "h-alcohol",
+          "image": "assets/img/cards/h-alcohol.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Alcol nelle ore serali",
+            "en": "Evening alcohol",
+            "es": "Alcohol en horas nocturnas"
+          },
+          "blurb": {
+            "it": "Sedativo iniziale, poi frammenta la fase REM.",
+            "en": "Initial sedative, then it fragments REM.",
+            "es": "Sedante inicial, luego fragmenta la fase REM."
+          },
+          "description": {
+            "it": "L'alcol accelera l'addormentamento ma aumenta la frequenza cardiaca notturna, provoca micro-risvegli e sopprime il sonno REM nella seconda meta della notte.",
+            "en": "Alcohol speeds sleep onset but raises night heart rate, causes micro-awakenings, and suppresses REM sleep in the second half of the night.",
+            "es": "El alcohol acelera el inicio del sueno pero aumenta la frecuencia cardiaca nocturna, provoca microdespertares y suprime el sueno REM en la segunda mitad de la noche."
+          },
+          "usage": {
+            "it": "Evitare alcolici nelle 3-4 ore prima di dormire e limitare a consumi occasionali.",
+            "en": "Avoid alcohol in the 3-4 hours before sleep and keep intake occasional.",
+            "es": "Evitar alcohol en las 3-4 horas antes de dormir y limitar el consumo a ocasiones."
+          },
+          "risks": {
+            "it": "Se non lo riduci la sera: soppressione del sonno REM (consolidamento emotivo e memoria), peggioramento di russamento e apnee notturne, disidratazione, battito alto e calo netto di HRV il giorno dopo.",
+            "en": "If you do not reduce evening intake: REM suppression (emotional and memory consolidation), worse snoring and night apnea, dehydration, high pulse and a clear next-day HRV drop.",
+            "es": "Si no se reduce por la noche: supresion del sueno REM (consolidacion emocional y memoria), empeoramiento de ronquidos y apneas, deshidratacion, pulso alto y clara bajada de HRV al dia siguiente."
+          }
+        },
+        {
+          "id": "h-oils",
+          "image": "assets/img/cards/h-oils.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Oli raffinati surriscaldati",
+            "en": "Overheated refined oils",
+            "es": "Aceites refinados sobrecalentados"
+          },
+          "blurb": {
+            "it": "Ossidazione lipidica ad alte temperature.",
+            "en": "Lipid oxidation at high heat.",
+            "es": "Oxidacion lipidica a altas temperaturas."
+          },
+          "description": {
+            "it": "Friggere ripetutamente con oli ricchi di polinsaturi instabili genera composti di ossidazione lipidica (aldeidi).",
+            "en": "Repeated frying with unstable polyunsaturated oils generates lipid oxidation compounds (aldehydes).",
+            "es": "Freir repetidamente con aceites ricos en poliinsaturados inestables genera compuestos de oxidacion lipidica (aldehidos)."
+          },
+          "usage": {
+            "it": "Usare olio EVO o burro chiarificato/ghee per cotture brevi e medie; evitare oli riutilizzati o fumo in padella.",
+            "en": "Use EVOO or clarified butter/ghee for short and medium cooking; avoid reused oils or a smoking pan.",
+            "es": "Usar AOVE o mantequilla clarificada/ghee para cocciones cortas y medias; evitar aceites reutilizados o sarten humeante."
+          },
+          "risks": {
+            "it": "Se non li eviti: assunzione regolare di grassi ossidati e aldeidi tossiche che aumentano stress ossidativo, irritazione gastrica e carico infiammatorio vascolare.",
+            "en": "If you do not avoid them: regular intake of oxidized fats and toxic aldehydes that raise oxidative stress, gastric irritation and vascular inflammatory load.",
+            "es": "Si no se evitan: ingesta regular de grasas oxidadas y aldehidos toxicos que aumentan el estres oxidativo, la irritacion gastrica y la carga inflamatoria vascular."
           }
         }
       ]

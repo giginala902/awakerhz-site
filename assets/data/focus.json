@@ -1,116 +1,158 @@
 {
   "intro": {
-    "it": "Concentrarsi è un'abilità che si allena. Con piccole abitudini, un ambiente curato e un sottofondo sonoro discreto puoi creare le condizioni giuste per il lavoro profondo.",
-    "en": "Focus is a skill you can train. With small habits, a tidy environment and a discreet sound backdrop, you can set up the right conditions for deep work.",
-    "es": "La concentración es una habilidad que se entrena. Con pequeños hábitos, un entorno cuidado y un fondo sonoro discreto puedes crear las condiciones adecuadas para el trabajo profundo."
+    "it": "Cinque protocolli per il focus profondo: cicli da 90 minuti, residuo attentivo, L-teanina, visione panoramica e audio senza parole.",
+    "en": "Five protocols for deep focus: 90-minute cycles, attention residue, L-theanine, panoramic vision, and lyric-free audio.",
+    "es": "Cinco protocolos para el enfoque profundo: ciclos de 90 minutos, residuo atencional, L-teanina, vision panoramica y audio sin letra."
   },
   "topics": [
     {
-      "icon": "wave",
+      "id": "sf-ultradian",
+      "image": "assets/img/cards/sf-ultradian.svg",
+      "evidence": "clinical",
       "title": {
-        "it": "Onde per il focus",
-        "en": "Waves for focus",
-        "es": "Ondas para el enfoque"
+        "it": "Cicli ultradiani da 90 minuti",
+        "en": "90-minute ultradian cycles",
+        "es": "Ciclos ultradianos de 90 minutos"
       },
       "blurb": {
-        "it": "Alpha ~8-12 Hz · Beta ~13-30 Hz · Gamma ~40 Hz",
-        "en": "Alpha ~8-12 Hz · Beta ~13-30 Hz · Gamma ~40 Hz",
-        "es": "Alfa ~8-12 Hz · Beta ~13-30 Hz · Gamma ~40 Hz"
+        "it": "Lavorare secondo la curva biologica dell'attenzione.",
+        "en": "Work with the biological attention curve.",
+        "es": "Trabajar segun la curva biologica de la atencion."
       },
-      "long": {
-        "it": "Le bande di onde cerebrali sono spesso associate a stati diversi: alpha (~8-12 Hz) a una calma vigile, beta (~13-30 Hz) alla vigilanza attiva e gamma (~40 Hz) a momenti di attenzione intensa. Molti usano queste frequenze come sottofondo mentre studiano o lavorano. Provale e tieni quella che senti più adatta al tuo compito.",
-        "en": "Brainwave bands are often associated with different states: alpha (~8-12 Hz) with calm alertness, beta (~13-30 Hz) with active wakefulness, and gamma (~40 Hz) with moments of intense attention. Many people use these frequencies as a backdrop while studying or working. Try them and keep the one that feels best suited to your task.",
-        "es": "Las bandas de ondas cerebrales suelen asociarse a estados distintos: alfa (~8-12 Hz) a una calma atenta, beta (~13-30 Hz) a la vigilia activa y gamma (~40 Hz) a momentos de atención intensa. Mucha gente usa estas frecuencias como fondo mientras estudia o trabaja. Pruébalas y quédate con la que sientas más adecuada para tu tarea."
+      "description": {
+        "it": "L'allerta cognitiva segue oscillazioni fisiologiche di circa 90 minuti seguite da 15-20 minuti di calo naturale. Forzare oltre riduce precisione e creativita.",
+        "en": "Cognitive alertness follows physiological swings of about 90 minutes, then 15-20 minutes of natural dip. Pushing past that lowers accuracy and creativity.",
+        "es": "La alerta cognitiva sigue oscilaciones fisiologicas de unos 90 minutos seguidas de 15-20 minutos de bajada natural. Forzar mas alla reduce precision y creatividad."
+      },
+      "usage": {
+        "it": "1 blocco profondo da 60-90 minuti su un solo obiettivo, seguito da 15 minuti di pausa reale senza schermo (camminata, acqua, sguardo lontano).",
+        "en": "1 deep block of 60-90 minutes on a single goal, then 15 minutes of real screen-free pause (walk, water, distant gaze).",
+        "es": "1 bloque profundo de 60-90 minutos sobre un solo objetivo, seguido de 15 minutos de pausa real sin pantalla (caminar, agua, mirada lejana)."
+      },
+      "risks": {
+        "it": "Lavorare per ore di fila senza pause reali satura l'attenzione sostenuta, moltiplica gli errori, induce fatica mentale precoce e spinge verso caffeina e scrolling compulsivo.",
+        "en": "Working for hours without real pauses saturates sustained attention, multiplies errors, brings early mental fatigue, and pushes toward caffeine and compulsive scrolling.",
+        "es": "Trabajar horas seguidas sin pausas reales satura la atencion sostenida, multiplica errores, induce fatiga mental temprana y empuja hacia cafeina y scrolling compulsivo."
       }
     },
     {
-      "icon": "atom",
+      "id": "sf-residue",
+      "image": "assets/img/cards/sf-residue.svg",
+      "evidence": "clinical",
       "title": {
-        "it": "Una cosa alla volta",
-        "en": "One thing at a time",
-        "es": "Una cosa a la vez"
+        "it": "Ridurre l'attention residue",
+        "en": "Reduce attention residue",
+        "es": "Reducir el residuo atencional"
       },
       "blurb": {
-        "it": "Mono-tasking · blocchi di lavoro profondo · un obiettivo chiaro",
-        "en": "Mono-tasking · deep work blocks · one clear goal",
-        "es": "Mono-tarea · bloques de trabajo profundo · un objetivo claro"
+        "it": "Ogni cambio contesto costa 15-25 minuti di lucidita.",
+        "en": "Each context switch costs 15-25 minutes of clarity.",
+        "es": "Cada cambio de contexto cuesta 15-25 minutos de lucidez."
       },
-      "long": {
-        "it": "Il cervello lavora meglio su un compito alla volta: passare di continuo da un'attività all'altra fa perdere tempo e qualità. Scegli un solo obiettivo per la sessione, chiudi le altre schede e dedicagli un blocco di lavoro profondo senza interruzioni. Definire prima cosa significa \"fatto\" ti aiuta a restare sul binario.",
-        "en": "The brain works best on one task at a time: constantly switching between activities costs time and quality. Pick a single goal for the session, close other tabs, and give it a block of uninterrupted deep work. Defining what \"done\" looks like beforehand helps you stay on track.",
-        "es": "El cerebro funciona mejor con una tarea a la vez: cambiar constantemente de actividad cuesta tiempo y calidad. Elige un solo objetivo para la sesión, cierra las demás pestañas y dedícale un bloque de trabajo profundo sin interrupciones. Definir antes qué significa \"terminado\" te ayuda a mantener el rumbo."
+      "description": {
+        "it": "Le ricerche di Sophie Leroy dimostrano che passare da un compito incompiuto all'altro lascia un residuo attentivo che abbassa la performance cognitiva sul nuovo task.",
+        "en": "Sophie Leroy's research shows that switching away from an unfinished task leaves attention residue that lowers cognitive performance on the new task.",
+        "es": "Las investigaciones de Sophie Leroy muestran que pasar de una tarea incompleta a otra deja un residuo atencional que baja el rendimiento cognitivo en la nueva tarea."
+      },
+      "usage": {
+        "it": "Prima di cambiare attivita, scrivere in 2 righe il prossimo micro-passo del compito che si chiude: il cervello rilascia il carico di memoria di lavoro.",
+        "en": "Before switching, write in 2 lines the next micro-step of the task you are closing: the brain releases working-memory load.",
+        "es": "Antes de cambiar de actividad, escribir en 2 lineas el siguiente micropaso de la tarea que se cierra: el cerebro libera carga de memoria de trabajo."
+      },
+      "risks": {
+        "it": "Se non lo riduci (multitasking continuo, chat e email sempre aperte): calo misurabile di QI operativo sul compito, lavoro superficiale, sensazione di essere occupati tutto il giorno concludendo poco e stress serale elevato.",
+        "en": "If you do not reduce it (constant multitasking, chat and email always open): a measurable drop in on-task mental horsepower, shallow work, a feeling of being busy all day while finishing little, and high evening stress.",
+        "es": "Si no se reduce (multitarea continua, chat y correo siempre abiertos): bajada medible de capacidad mental en la tarea, trabajo superficial, sensacion de estar ocupado todo el dia concluyendo poco y estres nocturno elevado."
       }
     },
     {
-      "icon": "star",
+      "id": "sf-theanine",
+      "image": "assets/img/cards/sf-theanine.svg",
+      "evidence": "clinical",
       "title": {
-        "it": "Pomodoro e blocchi",
-        "en": "Pomodoro and blocks",
-        "es": "Pomodoro y bloques"
+        "it": "Sinergia L-teanina + caffeina (2:1)",
+        "en": "L-theanine + caffeine synergy (2:1)",
+        "es": "Sinergia L-teanina + cafeina (2:1)"
       },
       "blurb": {
-        "it": "25 minuti di lavoro · 5 di pausa · agenda a blocchi",
-        "en": "25 min work · 5 min break · time-blocked agenda",
-        "es": "25 min de trabajo · 5 de pausa · agenda por bloques"
+        "it": "Attenzione sostenuta senza nervosismo.",
+        "en": "Sustained attention without jitter.",
+        "es": "Atencion sostenida sin nerviosismo."
       },
-      "long": {
-        "it": "Il metodo pomodoro alterna circa 25 minuti di lavoro a 5 di pausa, con una pausa più lunga ogni quattro cicli: dà un ritmo chiaro e rende meno faticoso iniziare. Il time-blocking aggiunge struttura assegnando a ogni attività una fascia precisa nell'agenda. Prova a far partire un brano in sottofondo all'inizio di ogni blocco per segnalare alla mente che è ora di concentrarsi.",
-        "en": "The pomodoro method alternates about 25 minutes of work with 5 of rest, plus a longer break every four cycles: it gives a clear rhythm and makes getting started easier. Time-blocking adds structure by assigning each task a specific slot in your calendar. Try starting a track in the background at the beginning of each block to signal to your mind that it's time to focus.",
-        "es": "El método pomodoro alterna unos 25 minutos de trabajo con 5 de pausa, más un descanso más largo cada cuatro ciclos: aporta un ritmo claro y hace más fácil empezar. El time-blocking añade estructura asignando a cada tarea una franja concreta en la agenda. Prueba a poner una pista de fondo al inicio de cada bloque para indicarle a tu mente que es hora de concentrarse."
+      "description": {
+        "it": "Studi controllati mostrano che combinare L-teanina e caffeina (naturalmente presenti nel te verde/matcha) migliora velocita di elaborazione e accuratezza riducendo il jitter da caffe.",
+        "en": "Controlled studies show that combining L-theanine and caffeine (naturally present in green tea/matcha) improves processing speed and accuracy while reducing coffee jitter.",
+        "es": "Estudios controlados muestran que combinar L-teanina y cafeina (presentes de forma natural en te verde/matcha) mejora velocidad de procesamiento y precision, reduciendo el nerviosismo del cafe."
+      },
+      "usage": {
+        "it": "1 tazza di matcha (1,5-2 g) o 1 caffe abbinato a te verde leggero nella prima finestra di lavoro mattutino.",
+        "en": "1 cup of matcha (1.5-2 g) or 1 coffee paired with light green tea in the first morning work window.",
+        "es": "1 taza de matcha (1,5-2 g) o 1 cafe combinado con te verde suave en la primera ventana de trabajo matutino."
+      },
+      "risks": {
+        "it": "Alte dosi di sola caffeina a stomaco vuoto causano tachicardia, agitazione, pensiero frammentato e crash energetico; usare caffeina nel pomeriggio danneggia il sonno notturno.",
+        "en": "High doses of caffeine alone on an empty stomach cause tachycardia, agitation, fragmented thinking and an energy crash; afternoon caffeine harms night sleep.",
+        "es": "Dosis altas de cafeina sola en ayunas causan taquicardia, agitacion, pensamiento fragmentado y bajon energetico; la cafeina por la tarde dana el sueno nocturno."
       }
     },
     {
-      "icon": "key",
+      "id": "sf-panoramic",
+      "image": "assets/img/cards/sf-panoramic.svg",
+      "evidence": "clinical",
       "title": {
-        "it": "Via le distrazioni",
-        "en": "Cut the distractions",
-        "es": "Fuera las distracciones"
+        "it": "Visione panoramica e regola 20-20-20",
+        "en": "Panoramic vision and the 20-20-20 rule",
+        "es": "Vision panoramica y regla 20-20-20"
       },
       "blurb": {
-        "it": "Telefono in altra stanza · notifiche off · scrivania pulita",
-        "en": "Phone in another room · notifications off · clear desk",
-        "es": "Móvil en otra sala · notificaciones off · escritorio despejado"
+        "it": "Decompressione oculare e rilascio autonomico.",
+        "en": "Eye decompression and autonomic release.",
+        "es": "Descompresion ocular y liberacion autonomica."
       },
-      "long": {
-        "it": "Ogni notifica spezza il filo e ci vuole tempo per riprenderlo. Metti il telefono fuori dalla vista o in un'altra stanza, silenzia le notifiche e tieni aperte solo le schede che ti servono. Una scrivania ordinata e qualche regola semplice (niente social durante i blocchi) riducono gli inviti a distrarti prima ancora che arrivino.",
-        "en": "Every notification breaks your train of thought, and it takes time to pick it back up. Put your phone out of sight or in another room, silence notifications, and keep open only the tabs you actually need. A tidy desk and a few simple rules (no social media during blocks) reduce the temptations to drift before they even appear.",
-        "es": "Cada notificación corta el hilo y recuperarlo lleva tiempo. Deja el móvil fuera de la vista o en otra sala, silencia las notificaciones y mantén abiertas solo las pestañas que necesitas. Un escritorio ordenado y unas reglas sencillas (nada de redes durante los bloques) reducen las tentaciones de distraerte antes incluso de que aparezcan."
+      "description": {
+        "it": "Fissare uno schermo vicino mantiene attivi i muscoli ciliari e il sistema di vigilanza focale. Allargare lo sguardo all'orizzonte rilassa l'accomodazione oculare e abbassa lo stato di allerta.",
+        "en": "Staring at a near screen keeps ciliary muscles and the focal vigilance system active. Widening gaze to the horizon relaxes accommodation and lowers alertness.",
+        "es": "Fijar una pantalla cercana mantiene activos los musculos ciliares y el sistema de vigilancia focal. Abrir la mirada al horizonte relaja la acomodacion ocular y baja el estado de alerta."
+      },
+      "usage": {
+        "it": "Ogni 20 minuti guardare un punto a oltre 6 metri per 20 secondi, aprendo la visione periferica.",
+        "en": "Every 20 minutes, look at a point more than 6 meters away for 20 seconds, opening peripheral vision.",
+        "es": "Cada 20 minutos, mirar un punto a mas de 6 metros durante 20 segundos, abriendo la vision periferica."
+      },
+      "risks": {
+        "it": "Fissare schermi a distanza ravvicinata per ore senza pause provoca astenopia (affaticamento oculare), secchezza degli occhi, mal di testa frontale e tensione cervicale.",
+        "en": "Staring at close screens for hours without pauses causes asthenopia (eye strain), dry eyes, frontal headache and neck tension.",
+        "es": "Fijar pantallas cercanas durante horas sin pausas provoca astenopia (fatiga ocular), sequedad de ojos, dolor de cabeza frontal y tension cervical."
       }
     },
     {
-      "icon": "spiral",
+      "id": "sf-audio",
+      "image": "assets/img/cards/sf-audio.svg",
+      "evidence": "clinical",
       "title": {
-        "it": "Ascolto in sottofondo",
-        "en": "Listening in the background",
-        "es": "Escuchar de fondo"
+        "it": "Audio strumentale ripetitivo o rumore marrone",
+        "en": "Repetitive instrumental audio or brown noise",
+        "es": "Audio instrumental repetitivo o ruido marron"
       },
       "blurb": {
-        "it": "Volume basso · senza testo · loop continuo",
-        "en": "Low volume · no lyrics · continuous loop",
-        "es": "Volumen bajo · sin letra · en bucle continuo"
+        "it": "Le parole competono con la memoria verbale di lavoro.",
+        "en": "Words compete with verbal working memory.",
+        "es": "Las palabras compiten con la memoria verbal de trabajo."
       },
-      "long": {
-        "it": "Per accompagnare lo studio o il lavoro tieni il volume basso, tanto da percepire il suono senza che diventi protagonista. Le tracce senza parole e in loop continuo aiutano a non spostare l'attenzione sul brano. Pensa alla musica come a uno sfondo che maschera i rumori e ti accompagna, non come a qualcosa da ascoltare attivamente.",
-        "en": "To accompany studying or work, keep the volume low, just enough to sense the sound without it taking center stage. Tracks without lyrics, on a continuous loop, help you avoid shifting attention onto the song itself. Think of the music as a backdrop that masks noise and keeps you company, not as something to listen to actively.",
-        "es": "Para acompañar el estudio o el trabajo, mantén el volumen bajo, lo justo para percibir el sonido sin que se convierta en protagonista. Las pistas sin letra y en bucle continuo ayudan a no desviar la atención hacia la canción. Piensa en la música como un fondo que enmascara el ruido y te acompaña, no como algo que escuchar activamente."
-      }
-    },
-    {
-      "icon": "eye",
-      "title": {
-        "it": "Pause che ricaricano",
-        "en": "Breaks that recharge",
-        "es": "Pausas que recargan"
+      "description": {
+        "it": "Musica con testo attiva le aree linguistiche e degrada lettura e scrittura. Tracce strumentali prevedibili o rumore marrone stabilizzano lo sfondo uditivo.",
+        "en": "Music with lyrics activates language areas and degrades reading and writing. Predictable instrumental tracks or brown noise stabilize the auditory background.",
+        "es": "La musica con letra activa areas linguisticas y degrada lectura y escritura. Pistas instrumentales previsibles o ruido marron estabilizan el fondo auditivo."
       },
-      "blurb": {
-        "it": "Alzati e muoviti · occhi lontano dallo schermo · respiro lento",
-        "en": "Stand and move · eyes off the screen · slow breathing",
-        "es": "Levántate y muévete · ojos fuera de la pantalla · respiración lenta"
+      "usage": {
+        "it": "Usare una singola traccia strumentale/ambient o rumore marrone a 50-55 dB durante scrittura o analisi.",
+        "en": "Use a single instrumental/ambient track or brown noise at 50-55 dB while writing or analyzing.",
+        "es": "Usar una sola pista instrumental/ambient o ruido marron a 50-55 dB durante escritura o analisis."
       },
-      "long": {
-        "it": "L'attenzione si consuma e va ricaricata: una pausa breve ma vera vale più di mille micro-interruzioni. Alzati, muoviti, distogli gli occhi dallo schermo e guarda lontano, bevi un sorso d'acqua e fai qualche respiro lento. Evita di riempire la pausa con altri schermi, così la mente torna al lavoro davvero riposata.",
-        "en": "Attention gets depleted and needs recharging: one short but genuine break is worth more than a thousand micro-interruptions. Stand up, move, take your eyes off the screen and look into the distance, sip some water and take a few slow breaths. Avoid filling the break with more screens, so your mind comes back to work truly rested.",
-        "es": "La atención se agota y hay que recargarla: una pausa breve pero real vale más que mil microinterrupciones. Levántate, muévete, aparta los ojos de la pantalla y mira a lo lejos, bebe un sorbo de agua y haz unas cuantas respiraciones lentas. Evita llenar la pausa con más pantallas, así tu mente vuelve al trabajo de verdad descansada."
+      "risks": {
+        "it": "Studiare o scrivere con musica cantata, podcast o TV in sottofondo rallenta la comprensione, aumenta gli errori verbali e affatica la memoria di lavoro. Volumi alti in cuffia danneggiano l'udito.",
+        "en": "Studying or writing with sung music, podcasts or TV in the background slows comprehension, increases verbal errors and fatigues working memory. Loud headphones harm hearing.",
+        "es": "Estudiar o escribir con musica cantada, podcasts o TV de fondo ralentiza la comprension, aumenta errores verbales y fatiga la memoria de trabajo. Volumenes altos en auriculares danan el oido."
       }
     }
   ]

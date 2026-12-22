@@ -1,44 +1,380 @@
 {
   "sections": [
     {
-      "id": "originals",
+      "id": "sleep",
       "title": {
-        "it": "Le Opere di AwakerHz",
-        "en": "AwakerHz Originals",
-        "es": "Las Obras de AwakerHz"
+        "it": "Sonno e ritmi circadiani",
+        "en": "Sleep and circadian rhythms",
+        "es": "Sueno y ritmos circadianos"
       },
       "intro": {
-        "it": "I miei contenuti originali, dove l'antica sapienza incontra la scienza del suono. Pagine pensate per accompagnarti nel viaggio dalla frequenza alla consapevolezza.",
-        "en": "My own original works, where ancient wisdom meets the science of sound. Pages crafted to guide you on the journey from frequency to awareness.",
-        "es": "Mis obras originales, donde la sabiduría antigua se encuentra con la ciencia del sonido. Páginas pensadas para acompañarte en el viaje de la frecuencia a la consciencia."
+        "it": "Titoli verificati, con autore e anno. Il link Amazon e una ricerca pronta da sostituire con un affiliato.",
+        "en": "Verified titles, with author and year. The Amazon link is a search ready to swap for an affiliate URL.",
+        "es": "Titulos verificados, con autor y ano. El enlace de Amazon es una busqueda lista para sustituir por un afiliado."
       },
       "books": [
         {
-          "title": "Coming Soon",
-          "author": "AwakerHz",
-          "why": {
-            "it": "Una guida pratica alle frequenze di guarigione: come ascoltarle, perché funzionano e in che modo intrecciare suono e respiro nella vita di ogni giorno.",
-            "en": "A practical guide to healing frequencies: how to listen, why they work, and how to weave sound and breath into everyday life.",
-            "es": "Una guía práctica de las frecuencias de sanación: cómo escucharlas, por qué funcionan y cómo entrelazar sonido y respiración en la vida diaria."
-          }
+          "id": "b-walker",
+          "image": "assets/img/cards/b-walker.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Why We Sleep",
+            "en": "Why We Sleep",
+            "es": "Why We Sleep"
+          },
+          "blurb": {
+            "it": "Matthew Walker (2017)",
+            "en": "Matthew Walker (2017)",
+            "es": "Matthew Walker (2017)"
+          },
+          "description": {
+            "it": "Sintesi accessibile di vent'anni di neuroscienze del sonno: architettura REM/NREM, memoria, metabolismo, caffeina e impatto della luce artificiale.",
+            "en": "An accessible synthesis of twenty years of sleep neuroscience: REM/NREM architecture, memory, metabolism, caffeine and the impact of artificial light.",
+            "es": "Sintesis accesible de veinte anos de neurociencia del sueno: arquitectura REM/NREM, memoria, metabolismo, cafeina e impacto de la luz artificial."
+          },
+          "usage": {
+            "it": "Scheda libro collegata a sleep-focus.html, pronta per un link affiliato Amazon US/IT/UK.",
+            "en": "Book card linked to sleep-focus.html, ready for an Amazon US/IT/UK affiliate link.",
+            "es": "Ficha de libro vinculada a sleep-focus.html, lista para un enlace de afiliado Amazon US/IT/UK."
+          },
+          "risks": {
+            "it": "Senza basi solide sul sonno si continua a normalizzare la privazione cronica (sotto 6-7 ore), che peggiora memoria, umore, metabolismo e difese immunitarie. Nota critica: alcuni dettagli statistici del libro sono stati discussi, ma i principi pratici restano solidi.",
+            "en": "Without solid sleep basics, chronic deprivation (under 6-7 hours) stays normalized and worsens memory, mood, metabolism and immune defenses. Critical note: some statistical details in the book have been debated, but the practical principles remain solid.",
+            "es": "Sin bases solidas sobre el sueno se sigue normalizando la privacion cronica (menos de 6-7 horas), que empeora memoria, animo, metabolismo y defensas. Nota critica: algunos detalles estadisticos del libro se han debatido, pero los principios practicos siguen siendo solidos."
+          },
+          "author": "Matthew Walker (2017)",
+          "amazon": "https://www.amazon.com/s?k=Why+We+Sleep+Matthew+Walker"
         },
         {
-          "title": "Coming Soon",
-          "author": "AwakerHz",
-          "why": {
-            "it": "Un viaggio illustrato tra le Solfeggio e la geometria del cosmo, per riscoprire l'armonia nascosta che lega numeri, vibrazioni e coscienza.",
-            "en": "An illustrated journey through the Solfeggio tones and the geometry of the cosmos, rediscovering the hidden harmony that binds numbers, vibration, and consciousness.",
-            "es": "Un viaje ilustrado entre las frecuencias Solfeggio y la geometría del cosmos, para redescubrir la armonía oculta que une números, vibración y consciencia."
-          }
+          "id": "b-panda",
+          "image": "assets/img/cards/b-panda.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "The Circadian Code",
+            "en": "The Circadian Code",
+            "es": "The Circadian Code"
+          },
+          "blurb": {
+            "it": "Satchin Panda (2018)",
+            "en": "Satchin Panda (2018)",
+            "es": "Satchin Panda (2018)"
+          },
+          "description": {
+            "it": "Manuale pratico del ricercatore del Salk Institute su luce, orologi cellulari e finestra alimentare circadiana (time-restricted eating).",
+            "en": "A practical handbook by the Salk Institute researcher on light, cellular clocks and the circadian eating window (time-restricted eating).",
+            "es": "Manual practico del investigador del Salk Institute sobre luz, relojes celulares y ventana alimentaria circadiana (alimentacion con horario restringido)."
+          },
+          "usage": {
+            "it": "Collegare alle schede Luce mattutina e Finestra alimentare su health.html.",
+            "en": "Link to the Morning light and Eating window cards on health.html.",
+            "es": "Vincular a las fichas Luz matutina y Ventana alimentaria en health.html."
+          },
+          "risks": {
+            "it": "Ignorare il timing biologico (luce e pasti) vanifica spesso diete e integratori: mangiare e illuminare casa a orari caotici mantiene gli organi fuori fase circadiana.",
+            "en": "Ignoring biological timing (light and meals) often undoes diets and supplements: eating and lighting the home at chaotic hours keeps organs out of circadian phase.",
+            "es": "Ignorar el timing biologico (luz y comidas) suele anular dietas y suplementos: comer e iluminar la casa a horas caoticas mantiene los organos fuera de fase circadiana."
+          },
+          "author": "Satchin Panda (2018)",
+          "amazon": "https://www.amazon.com/s?k=The+Circadian+Code+Satchin+Panda"
+        }
+      ]
+    },
+    {
+      "id": "breath",
+      "title": {
+        "it": "Respiro e fisiologia",
+        "en": "Breath and physiology",
+        "es": "Respiracion y fisiologia"
+      },
+      "intro": {
+        "it": "Titoli verificati, con autore e anno. Il link Amazon e una ricerca pronta da sostituire con un affiliato.",
+        "en": "Verified titles, with author and year. The Amazon link is a search ready to swap for an affiliate URL.",
+        "es": "Titulos verificados, con autor y ano. El enlace de Amazon es una busqueda lista para sustituir por un afiliado."
+      },
+      "books": [
+        {
+          "id": "b-nestor",
+          "image": "assets/img/cards/b-nestor.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Breath: The New Science of a Lost Art",
+            "en": "Breath: The New Science of a Lost Art",
+            "es": "Breath: The New Science of a Lost Art"
+          },
+          "blurb": {
+            "it": "James Nestor (2020)",
+            "en": "James Nestor (2020)",
+            "es": "James Nestor (2020)"
+          },
+          "description": {
+            "it": "Inchiesta giornalistica e scientifica su respirazione nasale, ossido nitrico, tolleranza alla CO2 e tecniche respiratorie antiche misurate in laboratorio.",
+            "en": "A journalistic and scientific inquiry into nasal breathing, nitric oxide, CO2 tolerance and ancient breathing techniques measured in the lab.",
+            "es": "Investigacion periodistica y cientifica sobre respiracion nasal, oxido nitrico, tolerancia al CO2 y tecnicas respiratorias antiguas medidas en laboratorio."
+          },
+          "usage": {
+            "it": "Collegare alle schede Sospiro ciclico e Humming nasale su health.html.",
+            "en": "Link to the Cyclic sigh and Nasal humming cards on health.html.",
+            "es": "Vincular a las fichas Suspiro ciclico y Zumbido nasal en health.html."
+          },
+          "risks": {
+            "it": "Trascurare la meccanica respiratoria lascia intatte abitudini dannose come respirazione orale notturna, russamento e iperventilazione cronica da stress. Evitare pratiche estreme di ritenzione senza guida.",
+            "en": "Neglecting breathing mechanics leaves harmful habits in place, such as night mouth breathing, snoring and chronic stress hyperventilation. Avoid extreme breath-hold practices without guidance.",
+            "es": "Descuidar la mecanica respiratoria deja intactos habitos daninos como respiracion oral nocturna, ronquidos e hiperventilacion cronica por estres. Evitar practicas extremas de retencion sin guia."
+          },
+          "author": "James Nestor (2020)",
+          "amazon": "https://www.amazon.com/s?k=Breath+The+New+Science+of+a+Lost+Art+James+Nestor"
+        }
+      ]
+    },
+    {
+      "id": "nutrition",
+      "title": {
+        "it": "Nutrizione e microbioma",
+        "en": "Nutrition and microbiome",
+        "es": "Nutricion y microbioma"
+      },
+      "intro": {
+        "it": "Titoli verificati, con autore e anno. Il link Amazon e una ricerca pronta da sostituire con un affiliato.",
+        "en": "Verified titles, with author and year. The Amazon link is a search ready to swap for an affiliate URL.",
+        "es": "Titulos verificados, con autor y ano. El enlace de Amazon es una busqueda lista para sustituir por un afiliado."
+      },
+      "books": [
+        {
+          "id": "b-bulsiewicz",
+          "image": "assets/img/cards/b-bulsiewicz.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Fiber Fueled",
+            "en": "Fiber Fueled",
+            "es": "Fiber Fueled"
+          },
+          "blurb": {
+            "it": "Will Bulsiewicz (2020)",
+            "en": "Will Bulsiewicz (2020)",
+            "es": "Will Bulsiewicz (2020)"
+          },
+          "description": {
+            "it": "Guida basata su studi clinici di un gastroenterologo su fibre prebiotiche, acidi grassi a catena corta (butirrato) e varieta vegetale da supermercato.",
+            "en": "A gastroenterologist's clinically grounded guide to prebiotic fiber, short-chain fatty acids (butyrate) and supermarket plant variety.",
+            "es": "Guia basada en estudios clinicos de un gastroenterologo sobre fibra prebiotica, acidos grasos de cadena corta (butirato) y variedad vegetal de supermercado."
+          },
+          "usage": {
+            "it": "Collegare alla sezione Cibi da supermercato su health.html.",
+            "en": "Link to the supermarket foods section on health.html.",
+            "es": "Vincular a la seccion de alimentos de supermercado en health.html."
+          },
+          "risks": {
+            "it": "Una dieta povera e monotona di fibre affama i batteri produttori di butirrato e indebolisce la barriera intestinale. Errore pratico: aumentare le fibre di colpo invece che gradualmente causa gonfiore intenso.",
+            "en": "A low, monotonous fiber diet starves butyrate-producing bacteria and weakens the gut barrier. Practical error: raising fiber suddenly instead of gradually causes intense bloating.",
+            "es": "Una dieta pobre y monotona en fibra deja sin alimento a las bacterias productoras de butirato y debilita la barrera intestinal. Error practico: subir la fibra de golpe en lugar de gradualmente causa hinchazon intensa."
+          },
+          "author": "Will Bulsiewicz (2020)",
+          "amazon": "https://www.amazon.com/s?k=Fiber+Fueled+Will+Bulsiewicz"
         },
         {
-          "title": "Coming Soon",
-          "author": "AwakerHz",
-          "why": {
-            "it": "Un diario di meditazione di 40 giorni con esercizi, intenzioni e tracce sonore, per trasformare l'ascolto in una vera pratica di risveglio interiore.",
-            "en": "A 40-day meditation journal with exercises, intentions, and sound tracks, turning listening into a true practice of inner awakening.",
-            "es": "Un diario de meditación de 40 días con ejercicios, intenciones y pistas sonoras, para transformar la escucha en una verdadera práctica de despertar interior."
-          }
+          "id": "b-sonnenburg",
+          "image": "assets/img/cards/b-sonnenburg.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "The Good Gut",
+            "en": "The Good Gut",
+            "es": "The Good Gut"
+          },
+          "blurb": {
+            "it": "Justin Sonnenburg & Erica Sonnenburg (2015)",
+            "en": "Justin Sonnenburg & Erica Sonnenburg (2015)",
+            "es": "Justin Sonnenburg y Erica Sonnenburg (2015)"
+          },
+          "description": {
+            "it": "I due microbiologi di Stanford spiegano come alimentazione moderna e cibi fermentati rimodellano l'ecosistema intestinale e il sistema immunitario.",
+            "en": "The two Stanford microbiologists explain how modern eating and fermented foods reshape the gut ecosystem and the immune system.",
+            "es": "Los dos microbiologos de Stanford explican como la alimentacion moderna y los fermentados remodelan el ecosistema intestinal y el sistema inmune."
+          },
+          "usage": {
+            "it": "Collegare alle schede Kefir/crauti e Amido resistente su health.html.",
+            "en": "Link to the Kefir/sauerkraut and Resistant starch cards on health.html.",
+            "es": "Vincular a las fichas Kefir/chucrut y Almidon resistente en health.html."
+          },
+          "risks": {
+            "it": "Affidarsi a probiotici generici in capsule senza nutrire il microbioma con cibi reali e fermentati porta spesso a risultati scarsi e soldi spesi male.",
+            "en": "Relying on generic probiotic capsules without feeding the microbiome with real and fermented foods often yields poor results and wasted money.",
+            "es": "Confiar en probioticos genericos en capsulas sin nutrir el microbioma con alimentos reales y fermentados suele dar resultados pobres y dinero mal gastado."
+          },
+          "author": "Justin Sonnenburg & Erica Sonnenburg (2015)",
+          "amazon": "https://www.amazon.com/s?k=The+Good+Gut+Sonnenburg"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "title": {
+        "it": "Suono e neuroscienze",
+        "en": "Sound and neuroscience",
+        "es": "Sonido y neurociencia"
+      },
+      "intro": {
+        "it": "Titoli verificati, con autore e anno. Il link Amazon e una ricerca pronta da sostituire con un affiliato.",
+        "en": "Verified titles, with author and year. The Amazon link is a search ready to swap for an affiliate URL.",
+        "es": "Titulos verificados, con autor y ano. El enlace de Amazon es una busqueda lista para sustituir por un afiliado."
+      },
+      "books": [
+        {
+          "id": "b-levitin",
+          "image": "assets/img/cards/b-levitin.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "This Is Your Brain on Music",
+            "en": "This Is Your Brain on Music",
+            "es": "This Is Your Brain on Music"
+          },
+          "blurb": {
+            "it": "Daniel J. Levitin (2006)",
+            "en": "Daniel J. Levitin (2006)",
+            "es": "Daniel J. Levitin (2006)"
+          },
+          "description": {
+            "it": "Neuroscienze rigorose su come il cervello elabora frequenza, ritmo, armonia ed emozioni: base scientifica perfetta per la sezione Frequencies.",
+            "en": "Rigorous neuroscience on how the brain processes frequency, rhythm, harmony and emotion: a solid scientific base for the Frequencies section.",
+            "es": "Neurociencia rigurosa sobre como el cerebro procesa frecuencia, ritmo, armonia y emociones: base cientifica solida para la seccion Frecuencias."
+          },
+          "usage": {
+            "it": "Collegare a frequencies.html come riferimento serio sul suono.",
+            "en": "Link to frequencies.html as a serious reference on sound.",
+            "es": "Vincular a frequencies.html como referencia seria sobre el sonido."
+          },
+          "risks": {
+            "it": "Senza basi reali di neuroscienze acustiche e facile cadere in semplificazioni pseudoscientifiche sul suono e costruire contenuti poco credibili.",
+            "en": "Without real acoustic neuroscience basics, it is easy to fall into pseudoscientific shortcuts about sound and build low-credibility content.",
+            "es": "Sin bases reales de neurociencia acustica es facil caer en simplificaciones pseudocientificas sobre el sonido y construir contenidos poco creibles."
+          },
+          "author": "Daniel J. Levitin (2006)",
+          "amazon": "https://www.amazon.com/s?k=This+Is+Your+Brain+on+Music+Daniel+Levitin"
+        },
+        {
+          "id": "b-sacks",
+          "image": "assets/img/cards/b-sacks.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Musicophilia",
+            "en": "Musicophilia",
+            "es": "Musicophilia"
+          },
+          "blurb": {
+            "it": "Oliver Sacks (2007)",
+            "en": "Oliver Sacks (2007)",
+            "es": "Oliver Sacks (2007)"
+          },
+          "description": {
+            "it": "Casi clinici neurologici che mostrano il potere profondo della musica su memoria, movimento e coscienza.",
+            "en": "Neurological case studies that show music's deep power over memory, movement and consciousness.",
+            "es": "Casos clinicos neurologicos que muestran el poder profundo de la musica sobre memoria, movimiento y conciencia."
+          },
+          "usage": {
+            "it": "Collegare a frequencies.html.",
+            "en": "Link to frequencies.html.",
+            "es": "Vincular a frequencies.html."
+          },
+          "risks": {
+            "it": "Sottovalutare l'impatto neurologico concreto di ritmo e suono fa perdere applicazioni reali su umore, memoria e regolazione emotiva.",
+            "en": "Underestimating the concrete neurological impact of rhythm and sound loses real applications for mood, memory and emotional regulation.",
+            "es": "Infravalorar el impacto neurologico concreto del ritmo y el sonido hace perder aplicaciones reales sobre animo, memoria y regulacion emocional."
+          },
+          "author": "Oliver Sacks (2007)",
+          "amazon": "https://www.amazon.com/s?k=Musicophilia+Oliver+Sacks"
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": {
+        "it": "Focus profondo",
+        "en": "Deep focus",
+        "es": "Enfoque profundo"
+      },
+      "intro": {
+        "it": "Titoli verificati, con autore e anno. Il link Amazon e una ricerca pronta da sostituire con un affiliato.",
+        "en": "Verified titles, with author and year. The Amazon link is a search ready to swap for an affiliate URL.",
+        "es": "Titulos verificados, con autor y ano. El enlace de Amazon es una busqueda lista para sustituir por un afiliado."
+      },
+      "books": [
+        {
+          "id": "b-newport",
+          "image": "assets/img/cards/b-newport.svg",
+          "evidence": "clinical",
+          "title": {
+            "it": "Deep Work",
+            "en": "Deep Work",
+            "es": "Deep Work"
+          },
+          "blurb": {
+            "it": "Cal Newport (2016)",
+            "en": "Cal Newport (2016)",
+            "es": "Cal Newport (2016)"
+          },
+          "description": {
+            "it": "Strategie concrete per costruire concentrazione profonda nell'era delle notifiche, supportate da psicologia cognitiva sull'attention residue.",
+            "en": "Concrete strategies for building deep concentration in the age of notifications, supported by cognitive psychology on attention residue.",
+            "es": "Estrategias concretas para construir concentracion profunda en la era de las notificaciones, apoyadas en psicologia cognitiva sobre el residuo atencional."
+          },
+          "usage": {
+            "it": "Collegare alla sezione Focus di sleep-focus.html.",
+            "en": "Link to the Focus section of sleep-focus.html.",
+            "es": "Vincular a la seccion Focus de sleep-focus.html."
+          },
+          "risks": {
+            "it": "Lavorare in modalita reattiva perenne (notifiche, social, micro-interruzioni) atrofizza la capacita di concentrazione prolungata e riduce il valore del proprio lavoro.",
+            "en": "Working in permanent reactive mode (notifications, social feeds, micro-interruptions) atrophies prolonged concentration and lowers the value of your work.",
+            "es": "Trabajar en modo reactivo permanente (notificaciones, redes, microinterrupciones) atrofia la concentracion prolongada y reduce el valor del propio trabajo."
+          },
+          "author": "Cal Newport (2016)",
+          "amazon": "https://www.amazon.com/s?k=Deep+Work+Cal+Newport"
+        }
+      ]
+    },
+    {
+      "id": "ancient",
+      "title": {
+        "it": "Conoscenza antica",
+        "en": "Ancient knowledge",
+        "es": "Conocimiento antiguo"
+      },
+      "intro": {
+        "it": "Titoli verificati, con autore e anno. Il link Amazon e una ricerca pronta da sostituire con un affiliato.",
+        "en": "Verified titles, with author and year. The Amazon link is a search ready to swap for an affiliate URL.",
+        "es": "Titulos verificados, con autor y ano. El enlace de Amazon es una busqueda lista para sustituir por un afiliado."
+      },
+      "books": [
+        {
+          "id": "b-marchant",
+          "image": "assets/img/cards/b-marchant.svg",
+          "evidence": "historical",
+          "title": {
+            "it": "Decoding the Heavens",
+            "en": "Decoding the Heavens",
+            "es": "Decoding the Heavens"
+          },
+          "blurb": {
+            "it": "Jo Marchant (2008)",
+            "en": "Jo Marchant (2008)",
+            "es": "Jo Marchant (2008)"
+          },
+          "description": {
+            "it": "Storia documentata della scoperta e della decifrazione scientifica del Meccanismo di Anticitera.",
+            "en": "A documented history of the discovery and scientific decipherment of the Antikythera mechanism.",
+            "es": "Historia documentada del descubrimiento y la descifracion cientifica del mecanismo de Anticitera."
+          },
+          "usage": {
+            "it": "Collegare alla scheda Meccanismo di Anticitera su hidden-knowledge.html.",
+            "en": "Link to the Antikythera mechanism card on hidden-knowledge.html.",
+            "es": "Vincular a la ficha del mecanismo de Anticitera en hidden-knowledge.html."
+          },
+          "risks": {
+            "it": "Affidarsi a fonti sensazionalistiche sulla storia antica fa diffondere errori facilmente smentibili; fonti documentate rendono i contenuti autorevoli e condivisibili.",
+            "en": "Relying on sensational sources about ancient history spreads easily debunked errors; documented sources make content authoritative and shareable.",
+            "es": "Confiar en fuentes sensacionalistas sobre historia antigua difunde errores faciles de desmentir; las fuentes documentadas hacen el contenido autorizado y compartible."
+          },
+          "author": "Jo Marchant (2008)",
+          "amazon": "https://www.amazon.com/s?k=Decoding+the+Heavens+Jo+Marchant"
         }
       ]
     }

@@ -1,116 +1,158 @@
 {
   "intro": {
-    "it": "Dormire bene è un'abitudine che si costruisce nel tempo. Qui trovi spunti pratici e suoni pensati per accompagnare la sera, creare un'atmosfera calma e prepararti al riposo.",
-    "en": "Sleeping well is a habit you build over time. Here you'll find practical tips and sounds designed to ease into the evening, create a calm atmosphere and help you wind down.",
-    "es": "Dormir bien es un hábito que se construye con el tiempo. Aquí encontrarás consejos prácticos y sonidos pensados para acompañar la noche, crear una atmósfera de calma y prepararte para el descanso."
+    "it": "Cinque protocolli avanzati per il sonno profondo: temperatura, amarena, magnesio e glicina, luce serale e risvegli notturni.",
+    "en": "Five advanced protocols for deep sleep: temperature, tart cherry, magnesium and glycine, evening light, and night wakings.",
+    "es": "Cinco protocolos avanzados para el sueno profundo: temperatura, cereza acida, magnesio y glicina, luz nocturna y despertares."
   },
   "topics": [
     {
-      "icon": "wave",
+      "id": "sf-temp",
+      "image": "assets/img/cards/sf-temp.svg",
+      "evidence": "clinical",
       "title": {
-        "it": "Frequenze per la notte",
-        "en": "Frequencies for the night",
-        "es": "Frecuencias para la noche"
+        "it": "Termoregolazione: 17-19 C e doccia calda serale",
+        "en": "Thermoregulation: 17-19 C and an evening warm shower",
+        "es": "Termorregulacion: 17-19 C y ducha caliente nocturna"
       },
       "blurb": {
-        "it": "Onde delta e theta · 174 e 432 Hz · atmosfera lenta",
-        "en": "Delta and theta waves · 174 and 432 Hz · slow atmosphere",
-        "es": "Ondas delta y theta · 174 y 432 Hz · atmósfera lenta"
+        "it": "Il calo della temperatura centrale innesca il sonno.",
+        "en": "A drop in core temperature triggers sleep.",
+        "es": "La bajada de temperatura central dispara el sueno."
       },
-      "long": {
-        "it": "Le onde cerebrali più lente, come le delta (circa 0,5-4 Hz) e le theta (circa 4-8 Hz), sono tradizionalmente associate al sonno profondo e al dormiveglia. Molti scelgono tracce a 174 Hz o accordate a 432 Hz per creare uno sfondo morbido e costante mentre si preparano a dormire. Tienile a volume basso e lascia che diventino parte dell'ambiente, non il centro dell'attenzione.",
-        "en": "The slowest brain waves, such as delta (around 0.5-4 Hz) and theta (around 4-8 Hz), are traditionally associated with deep sleep and the drowsy state before it. Many people choose tracks at 174 Hz or tuned to 432 Hz to create a soft, steady background as they get ready for bed. Keep the volume low and let the sound blend into the room rather than become the focus.",
-        "es": "Las ondas cerebrales más lentas, como las delta (alrededor de 0,5-4 Hz) y las theta (alrededor de 4-8 Hz), se asocian tradicionalmente con el sueño profundo y el adormecimiento previo. Muchas personas eligen pistas a 174 Hz o afinadas a 432 Hz para crear un fondo suave y constante mientras se preparan para dormir. Mantén el volumen bajo y deja que el sonido se funda con el ambiente en lugar de ser el centro de atención."
+      "description": {
+        "it": "Per addormentarsi, il corpo deve abbassare la temperatura interna di circa 1 C. Una doccia calda 60-90 minuti prima di dormire vasodilata mani e piedi, accelerando la dispersione di calore subito dopo.",
+        "en": "To fall asleep, the body must lower core temperature by about 1 C. A warm shower 60-90 minutes before bed dilates vessels in hands and feet, speeding heat loss afterward.",
+        "es": "Para dormirse, el cuerpo debe bajar la temperatura interna cerca de 1 C. Una ducha caliente 60-90 minutos antes de dormir dilata manos y pies, acelerando la perdida de calor justo despues."
+      },
+      "usage": {
+        "it": "Doccia calda (40-42 C) per 10 minuti 60-90 min prima di letto + camera fresca tra 17 e 19 C.",
+        "en": "Warm shower (40-42 C) for 10 minutes, 60-90 min before bed, plus a cool room at 17-19 C.",
+        "es": "Ducha caliente (40-42 C) durante 10 minutos, 60-90 min antes de acostarse, y habitacion fresca entre 17 y 19 C."
+      },
+      "risks": {
+        "it": "Dormire in una stanza troppo calda (sopra 21-22 C) impedisce il calo termico notturno, aumenta i risvegli, riduce sonno profondo e fase REM e lascia sudorazione e stanchezza al risveglio.",
+        "en": "Sleeping in a room that is too warm (above 21-22 C) blocks the night-time temperature drop, increases awakenings, reduces deep and REM sleep, and leaves sweating and fatigue on waking.",
+        "es": "Dormir en una habitacion demasiado caliente (por encima de 21-22 C) impide la bajada termica nocturna, aumenta los despertares, reduce el sueno profundo y REM y deja sudor y cansancio al despertar."
       }
     },
     {
-      "icon": "moon",
+      "id": "sf-cherry",
+      "image": "assets/img/cards/sf-cherry.svg",
+      "evidence": "clinical",
       "title": {
-        "it": "Routine della sera",
-        "en": "Evening wind-down",
-        "es": "Rutina de la noche"
+        "it": "Succo di amarena (Prunus cerasus)",
+        "en": "Tart cherry juice (Prunus cerasus)",
+        "es": "Zumo de cereza acida (Prunus cerasus)"
       },
       "blurb": {
-        "it": "Stessi gesti ogni sera · luci basse · transizione dolce",
-        "en": "Same steps each night · low lights · gentle transition",
-        "es": "Mismos pasos cada noche · luces bajas · transición suave"
+        "it": "Fonte alimentare naturale di melatonina.",
+        "en": "A natural food source of melatonin.",
+        "es": "Fuente alimentaria natural de melatonina."
       },
-      "long": {
-        "it": "Una sequenza di gesti ripetuti ogni sera segnala al corpo che è il momento di rallentare. Prova a dedicare gli ultimi 30-45 minuti ad attività calme come una doccia tiepida, una lettura leggera o qualche minuto di musica di sottofondo, sempre nello stesso ordine. Abbassa le luci man mano che ti avvicini al letto: la costanza, più della singola attività, è ciò che aiuta a creare l'atmosfera giusta.",
-        "en": "A sequence of small actions repeated every night signals to your body that it is time to slow down. Try giving the last 30-45 minutes to calm activities such as a warm shower, light reading or a few minutes of background music, always in the same order. Dim the lights as you get closer to bed: it is the consistency, more than any single activity, that helps set the right atmosphere.",
-        "es": "Una secuencia de pequeños gestos repetidos cada noche le indica al cuerpo que es momento de bajar el ritmo. Dedica los últimos 30-45 minutos a actividades tranquilas como una ducha tibia, una lectura ligera o unos minutos de música de fondo, siempre en el mismo orden. Baja las luces a medida que te acercas a la cama: es la constancia, más que cualquier actividad concreta, la que ayuda a crear la atmósfera adecuada."
+      "description": {
+        "it": "Lo studio di Howatson et al. (European Journal of Nutrition, 2012) ha mostrato aumenti della melatonina urinaria e miglioramenti modesti in durata ed efficienza del sonno con succo concentrato di amarene Montmorency.",
+        "en": "Howatson et al. (European Journal of Nutrition, 2012) reported higher urinary melatonin and modest gains in sleep duration and efficiency with concentrated Montmorency tart cherry juice.",
+        "es": "El estudio de Howatson et al. (European Journal of Nutrition, 2012) mostro aumentos de melatonina urinaria y mejoras modestas en duracion y eficiencia del sueno con zumo concentrado de cereza Montmorency."
+      },
+      "usage": {
+        "it": "30 ml di succo concentrato diluito in acqua (o 150-200 ml non concentrato senza zuccheri aggiunti) 1-2 ore prima di dormire.",
+        "en": "30 ml of concentrate diluted in water (or 150-200 ml unsweetened, not from concentrate) 1-2 hours before sleep.",
+        "es": "30 ml de concentrado diluido en agua (o 150-200 ml sin concentrar y sin azucares anadidos) 1-2 horas antes de dormir."
+      },
+      "risks": {
+        "it": "Versioni zuccherate o dosi eccessive provocano picco glicemico serale e reflusso acido notturno; berlo troppo tardi aumenta i risvegli per urinare.",
+        "en": "Sweetened versions or excess doses cause an evening glucose spike and night acid reflux; drinking it too late increases bathroom awakenings.",
+        "es": "Las versiones azucaradas o las dosis excesivas provocan un pico glucemico nocturno y reflujo acido; beberlo demasiado tarde aumenta los despertares para orinar."
       }
     },
     {
-      "icon": "star",
+      "id": "sf-mag-gly",
+      "image": "assets/img/cards/sf-mag-gly.svg",
+      "evidence": "clinical",
       "title": {
-        "it": "La camera ideale",
-        "en": "The ideal bedroom",
-        "es": "El dormitorio ideal"
+        "it": "Magnesio e glicina (dieta o integrazione mirata)",
+        "en": "Magnesium and glycine (diet or targeted supplement)",
+        "es": "Magnesio y glicina (dieta o suplemento dirigido)"
       },
       "blurb": {
-        "it": "Buio · fresco · silenzio",
-        "en": "Dark · cool · quiet",
-        "es": "Oscuro · fresco · silencio"
+        "it": "Supporto GABAergico e termoregolazione notturna.",
+        "en": "GABAergic support and night thermoregulation.",
+        "es": "Apoyo GABAergico y termorregulacion nocturna."
       },
-      "long": {
-        "it": "L'ambiente in cui dormi conta quanto la routine. Punta a una camera buia, fresca e silenziosa: tende oscuranti o una mascherina per gli occhi, una temperatura leggermente più bassa di quella del giorno e meno rumori possibile. Se il silenzio totale ti disturba, un sottofondo costante e morbido può mascherare i suoni improvvisi e rendere l'ambiente più uniforme.",
-        "en": "The space you sleep in matters as much as your routine. Aim for a bedroom that is dark, cool and quiet: blackout curtains or an eye mask, a temperature slightly lower than during the day and as little noise as possible. If complete silence bothers you, a soft and steady background sound can cover sudden noises and make the room feel more even.",
-        "es": "El espacio en el que duermes importa tanto como la rutina. Busca un dormitorio oscuro, fresco y silencioso: cortinas opacas o un antifaz, una temperatura algo más baja que la del día y el menor ruido posible. Si el silencio total te incomoda, un sonido de fondo suave y constante puede cubrir los ruidos repentinos y hacer que la habitación se sienta más uniforme."
+      "description": {
+        "it": "Il magnesio modula i recettori GABA e riduce l'eccitabilita neuromuscolare; la glicina (3 g in studi giapponesi) favorisce la vasodilatazione periferica e la qualita soggettiva del sonno.",
+        "en": "Magnesium modulates GABA receptors and lowers neuromuscular excitability; glycine (3 g in Japanese studies) supports peripheral vasodilation and subjective sleep quality.",
+        "es": "El magnesio modula los receptores GABA y reduce la excitabilidad neuromuscular; la glicina (3 g en estudios japoneses) favorece la vasodilatacion periferica y la calidad subjetiva del sueno."
+      },
+      "usage": {
+        "it": "Priorita alimentare: semi di zucca, verdure a foglia, brodo d'ossa. In caso di integrazione: magnesio bisglicinato 200-300 mg o glicina 3 g 30-60 min prima di dormire.",
+        "en": "Food first: pumpkin seeds, leafy greens, bone broth. If supplementing: magnesium bisglycinate 200-300 mg or glycine 3 g, 30-60 min before sleep.",
+        "es": "Prioridad alimentaria: semillas de calabaza, verduras de hoja, caldo de huesos. Si hay suplemento: magnesio bisglicinato 200-300 mg o glicina 3 g, 30-60 min antes de dormir."
+      },
+      "risks": {
+        "it": "Carenza cronica di magnesio si associa a crampi, tensione nervosa e sonno frammentato. Dosi eccessive di integratori causano diarrea (specie ossido/citrato), sonnolenza mattutina e sono controindicate in caso di insufficienza renale.",
+        "en": "Chronic magnesium shortage is linked to cramps, nervous tension and fragmented sleep. Excess supplement doses cause diarrhea (especially oxide/citrate), morning drowsiness, and are contraindicated in kidney failure.",
+        "es": "La falta cronica de magnesio se asocia a calambres, tension nerviosa y sueno fragmentado. Dosis excesivas de suplementos causan diarrea (sobre todo oxido/citrato), somnolencia matutina y estan contraindicadas en insuficiencia renal."
       }
     },
     {
-      "icon": "spiral",
+      "id": "sf-lux",
+      "image": "assets/img/cards/sf-lux.svg",
+      "evidence": "clinical",
       "title": {
-        "it": "Respiro lento",
-        "en": "Slow breathing",
-        "es": "Respiración lenta"
+        "it": "Soglia luce serale sotto 10 lux",
+        "en": "Evening light threshold under 10 lux",
+        "es": "Umbral de luz nocturna bajo 10 lux"
       },
       "blurb": {
-        "it": "Espirazione più lunga · ritmo costante · corpo che si scioglie",
-        "en": "Longer exhale · steady rhythm · body softening",
-        "es": "Exhalación más larga · ritmo constante · cuerpo que se relaja"
+        "it": "Anche luce ambientale bianca sopprime la melatonina.",
+        "en": "Even white room light suppresses melatonin.",
+        "es": "Incluso la luz blanca ambiental suprime la melatonina."
       },
-      "long": {
-        "it": "Rallentare il respiro è uno dei modi più semplici per accompagnare il corpo verso la calma prima di dormire. Prova a inspirare contando fino a quattro e a espirare lentamente fino a sei, mantenendo un ritmo regolare per qualche minuto. Mentre respiri, lascia andare le tensioni delle spalle e della mascella: l'obiettivo non è dormire subito, ma creare le condizioni perché il sonno arrivi con naturalezza.",
-        "en": "Slowing your breath is one of the simplest ways to guide your body toward calm before sleep. Try breathing in for a count of four and breathing out slowly for a count of six, keeping a steady rhythm for a few minutes. As you breathe, let the tension leave your shoulders and jaw: the goal is not to fall asleep at once, but to create the conditions for sleep to arrive naturally.",
-        "es": "Bajar el ritmo de la respiración es una de las formas más sencillas de acompañar al cuerpo hacia la calma antes de dormir. Prueba a inhalar contando hasta cuatro y a exhalar lentamente contando hasta seis, manteniendo un ritmo regular durante unos minutos. Mientras respiras, suelta la tensión de los hombros y la mandíbula: el objetivo no es dormirte de inmediato, sino crear las condiciones para que el sueño llegue de forma natural."
+      "description": {
+        "it": "Non contano solo gli schermi: luci a soffitto intense sopra i 50-100 lux nelle 2 ore prima di dormire ritardano la secrezione di melatonina fino a 60-90 minuti.",
+        "en": "Screens are not the only issue: bright ceiling lights above 50-100 lux in the 2 hours before bed can delay melatonin by 60-90 minutes.",
+        "es": "No solo cuentan las pantallas: luces de techo intensas por encima de 50-100 lux en las 2 horas previas a dormir retrasan la melatonina hasta 60-90 minutos."
+      },
+      "usage": {
+        "it": "2 ore prima di dormire spegnere le plafoniere, usare lampade basse a luce calda (2200-2700 K) e filtri rossi/ambra sui dispositivi.",
+        "en": "2 hours before bed, switch off ceiling lights, use low warm lamps (2200-2700 K) and red/amber filters on devices.",
+        "es": "2 horas antes de dormir, apagar plafones, usar lamparas bajas de luz calida (2200-2700 K) y filtros rojos/ambar en los dispositivos."
+      },
+      "risks": {
+        "it": "Se non la riduci: soppressione e ritardo della melatonina, addormentamento lento, sonno meno profondo e piu frammentato, risveglio stanco e sfasamento circadiano (con peggioramento nel tempo di cortisolo mattutino e sensibilita insulinica).",
+        "en": "If you do not dim it: melatonin suppression and delay, slow sleep onset, lighter and more fragmented sleep, tired waking and circadian shift (with later worsening of morning cortisol and insulin sensitivity).",
+        "es": "Si no se reduce: supresion y retraso de la melatonina, inicio lento del sueno, sueno menos profundo y mas fragmentado, despertar cansado y desfase circadiano (con empeoramiento posterior del cortisol matutino y la sensibilidad a la insulina)."
       }
     },
     {
-      "icon": "eye",
+      "id": "sf-nsdr",
+      "image": "assets/img/cards/sf-nsdr.svg",
+      "evidence": "clinical",
       "title": {
-        "it": "Schermi e luce",
-        "en": "Screens and light",
-        "es": "Pantallas y luz"
+        "it": "Protocollo risveglio notturno (NSDR / controllo stimolo)",
+        "en": "Night waking protocol (NSDR / stimulus control)",
+        "es": "Protocolo de despertar nocturno (NSDR / control de estimulos)"
       },
       "blurb": {
-        "it": "Meno schermi la sera · luce calda · pausa prima del letto",
-        "en": "Fewer screens at night · warm light · pause before bed",
-        "es": "Menos pantallas de noche · luz cálida · pausa antes de dormir"
+        "it": "Interrompere il circolo vizioso dell'ansia da insonnia.",
+        "en": "Break the insomnia-anxiety loop.",
+        "es": "Cortar el circulo de la ansiedad por insomnio."
       },
-      "long": {
-        "it": "La luce intensa, soprattutto quella degli schermi, tiene la mente in stato di vigilanza proprio quando vorresti rallentare. Prova a posare telefono e dispositivi nei 30-60 minuti prima di coricarti e a preferire luci calde e soffuse nelle ultime ore della sera. Se ti serve qualcosa per riempire quel momento, scegli un sottofondo sonoro o una lettura su carta al posto dello scorrimento infinito.",
-        "en": "Bright light, especially from screens, keeps the mind alert just when you want to slow down. Try setting your phone and devices aside in the 30-60 minutes before bed and favouring warm, soft lighting in the last hours of the evening. If you need something to fill that moment, choose a background sound or reading on paper instead of endless scrolling.",
-        "es": "La luz intensa, sobre todo la de las pantallas, mantiene la mente en alerta justo cuando quieres bajar el ritmo. Prueba a dejar el teléfono y los dispositivos a un lado en los 30-60 minutos antes de acostarte y a preferir luces cálidas y tenues en las últimas horas de la noche. Si necesitas algo para llenar ese momento, elige un sonido de fondo o una lectura en papel en lugar del desplazamiento infinito."
-      }
-    },
-    {
-      "icon": "key",
-      "title": {
-        "it": "Orari regolari",
-        "en": "Regular sleep schedule",
-        "es": "Horarios regulares"
+      "description": {
+        "it": "Guardare l'ora attiva il sistema simpatico. La terapia cognitivo-comportamentale per l'insonnia (CBT-I) raccomanda di non restare a rimuginare a letto e usare rilassamento guidato senza sforzo (NSDR / Yoga Nidra).",
+        "en": "Checking the clock activates the sympathetic system. Cognitive behavioral therapy for insomnia (CBT-I) advises not lying in bed ruminating, and using effortless guided relaxation (NSDR / Yoga Nidra).",
+        "es": "Mirar la hora activa el sistema simpatico. La terapia cognitivo-conductual para el insomnio (TCC-I) recomienda no rumiar en la cama y usar relajacion guiada sin esfuerzo (NSDR / Yoga Nidra)."
       },
-      "blurb": {
-        "it": "Stessa ora ogni giorno · anche nel weekend · ritmo stabile",
-        "en": "Same time daily · weekends too · steady rhythm",
-        "es": "Misma hora cada día · también el fin de semana · ritmo estable"
+      "usage": {
+        "it": "Se svegli da oltre 20 minuti: non guardare l'orologio, ascoltare un audio NSDR di 10-15 minuti a volume minimo o leggere 10 min con luce calda molto bassa.",
+        "en": "If awake more than 20 minutes: do not check the clock; play a 10-15 minute NSDR audio at minimum volume, or read 10 min under very low warm light.",
+        "es": "Si llevas despierto mas de 20 minutos: no mires el reloj; escucha un audio NSDR de 10-15 minutos a volumen minimo o lee 10 min con luz calida muy baja."
       },
-      "long": {
-        "it": "Andare a letto e svegliarsi più o meno alla stessa ora ogni giorno è una delle abitudini più utili per dormire meglio. Cerca di mantenere orari simili anche nel weekend, così il corpo trova un ritmo stabile e prevedibile. La mattina, esporti presto alla luce naturale aiuta a rinforzare questo ritmo e a rendere più facile addormentarti la sera successiva.",
-        "en": "Going to bed and waking up at roughly the same time every day is one of the most helpful habits for sleeping better. Try to keep similar hours on weekends too, so your body settles into a steady, predictable rhythm. In the morning, getting natural light early helps reinforce that rhythm and makes it easier to fall asleep the following night.",
-        "es": "Acostarte y levantarte más o menos a la misma hora cada día es uno de los hábitos más útiles para dormir mejor. Intenta mantener horarios parecidos también el fin de semana, para que el cuerpo encuentre un ritmo estable y predecible. Por la mañana, exponerte pronto a la luz natural ayuda a reforzar ese ritmo y facilita conciliar el sueño la noche siguiente."
+      "risks": {
+        "it": "Se ignori il protocollo (guardi lo smartphone, controlli l'ora e rimugini a letto): il cervello associa il letto allo stress, scarica adrenalina e trasforma risvegli occasionali in insonnia cronica.",
+        "en": "If you ignore the protocol (phone, clock checks, rumination in bed): the brain links the bed with stress, releases adrenaline, and turns occasional wakes into chronic insomnia.",
+        "es": "Si se ignora el protocolo (movil, mirar la hora y rumiar en la cama): el cerebro asocia la cama con el estres, libera adrenalina y convierte despertares ocasionales en insomnio cronico."
       }
     }
   ]

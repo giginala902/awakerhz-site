@@ -5,231 +5,45 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Cache-Control" content="no-cache">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <title>Healing Frequencies · AwakerHz</title>
-  <meta name="description" content="The 9 Solfeggio healing frequencies — 174, 285, 396, 417, 432, 528, 639, 741, 852, 963 Hz — and what each is traditionally associated with.">
+  <title>Frequencies and Sound · AwakerHz</title>
+  <meta name="description" content="Acoustic science and sound traditions, with evidence levels stated on every card.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=15">
+  <link rel="stylesheet" href="assets/css/style.css?v=16">
 </head>
 <body data-page="frequencies">
 
 <div id="site-header"></div>
 
-<!-- ══════════ PAGE HERO ══════════ -->
 <header class="page-hero">
   <div class="page-hero-inner">
-    <p class="page-eyebrow" data-i18n="freq.label">Solfeggio &amp; Beyond</p>
-    <h1 class="page-title" data-i18n="freq.title">Healing Frequencies</h1>
+    <p class="page-eyebrow" data-i18n="freq.label">Sound and Evidence</p>
+    <h1 class="page-title" data-i18n="freq.title">Frequencies and Sound</h1>
     <div class="page-divider"></div>
   </div>
 </header>
 
-<!-- ══════════ GUIDA: cosa sono / come usarle ══════════ -->
 <section id="freq-guide" style="padding-top:26px">
   <div class="container">
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;max-width:980px;margin:0 auto">
       <div id="about-frequencies" class="fi" style="background:rgba(124,58,237,.06);border:1px solid rgba(124,58,237,.22);border-radius:16px;padding:22px 24px;scroll-margin-top:90px">
-        <h2 data-i18n="freq.about.title" style="font-family:Cinzel,serif;font-size:1.12rem;color:var(--purple-l,#A855F7);margin:0 0 .6rem;letter-spacing:.5px">What are the Solfeggio frequencies?</h2>
-        <p data-i18n="freq.about.text" style="color:#cdd3e0;line-height:1.7;margin:0;font-size:.97rem">The Solfeggio frequencies are a set of tones (from 174 to 963 Hz) rooted in an ancient musical tradition, each historically linked to a different quality, from grounding and calm to focus and openness. They are not medicine: think of them as a soundscape to relax, focus or fall asleep to. Below you'll find what each one is traditionally associated with.</p>
+        <h2 data-i18n="freq.about.title" style="font-family:Cinzel,serif;font-size:1.12rem;color:var(--purple-l,#A855F7);margin:0 0 .6rem;letter-spacing:.5px">Science and tradition, kept distinct</h2>
+        <p data-i18n="freq.about.text" style="color:#cdd3e0;line-height:1.7;margin:0;font-size:.97rem">This page separates acoustic science from symbolic sound traditions. Clinical or scientific cards describe measurable effects. Tradition cards are labeled as contemplative practice, without medical promises.</p>
       </div>
       <div id="how-to-use" class="fi" style="background:rgba(6,182,212,.06);border:1px solid rgba(6,182,212,.22);border-radius:16px;padding:22px 24px;scroll-margin-top:90px">
-        <h2 data-i18n="freq.howto.title" style="font-family:Cinzel,serif;font-size:1.12rem;color:var(--cyan,#06B6D4);margin:0 0 .6rem;letter-spacing:.5px">How to use them</h2>
-        <p data-i18n="freq.howto.text" style="color:#cdd3e0;line-height:1.7;margin:0;font-size:.97rem">Use headphones for the cleanest tone, keep the volume low and comfortable, and let the sound play in the background while you relax, work, study, do yoga or drift off to sleep. There is nothing to do: just listen and breathe. Sessions from 30 minutes to a few hours work well; pick the frequency whose theme fits your moment.</p>
+        <h2 data-i18n="freq.howto.title" style="font-family:Cinzel,serif;font-size:1.12rem;color:var(--cyan,#06B6D4);margin:0 0 .6rem;letter-spacing:.5px">How to listen</h2>
+        <p data-i18n="freq.howto.text" style="color:#cdd3e0;line-height:1.7;margin:0;font-size:.97rem">Use stereo headphones when a card asks for them, keep the volume low and comfortable, and treat every session as listening practice. None of these cards replace medical care.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══════════ FREQUENCIES LIST (accordion verticale) ══════════ -->
 <section id="frequencies" style="padding-top:40px">
   <div class="container">
-    <div class="subtabs" role="tablist">
-      <button class="subtab active" type="button" data-target="sf-solfeggio" data-i18n="freqtab.solfeggio">Solfeggio</button>
-      <button class="subtab" type="button" data-target="sf-chakra" data-i18n="freqtab.chakra">Chakras</button>
-      <button class="subtab" type="button" data-target="sf-binaural" data-i18n="freqtab.binaural">Binaural Beats</button>
-    </div>
-
-    <div class="subpanel active" id="sf-solfeggio">
-    <div class="freq-list">
-
-      <!-- 174 Hz -->
-      <div class="freq-row f174 fi">
-        <div class="freq-row-head" role="button" tabindex="0" aria-expanded="false">
-          <div class="freq-row-hz">174<span class="freq-row-unit">Hz</span></div>
-          <div class="freq-row-main">
-            <div class="freq-row-name" data-i18n="freq.174.name">Foundation</div>
-            <div class="freq-row-desc" data-i18n="freq.174.desc">Grounding · Safety · Stability</div>
-          </div>
-          <span class="freq-row-chevron" aria-hidden="true"></span>
-        </div>
-        <div class="freq-row-body"><div class="freq-row-body-inner">
-          <div class="freq-row-sep"></div>
-          <p class="freq-row-long" data-i18n="freq.174.long">The lowest of the Solfeggio frequencies, traditionally associated with a sense of grounding and a safe base to start from. Many use it as a backdrop to regain stability, ease tension and feel rooted. Ideal for quiet moments, meditation and slow breathing.</p>
-          <a href="https://youtube.com/@AwakerHz" target="_blank" rel="noopener" class="freq-watch" data-i18n="freq.watch">▶ Watch on YouTube</a>
-        </div></div>
-      </div>
-
-      <!-- 285 Hz -->
-      <div class="freq-row f285 fi">
-        <div class="freq-row-head" role="button" tabindex="0" aria-expanded="false">
-          <div class="freq-row-hz">285<span class="freq-row-unit">Hz</span></div>
-          <div class="freq-row-main">
-            <div class="freq-row-name" data-i18n="freq.285.name">Renewal</div>
-            <div class="freq-row-desc" data-i18n="freq.285.desc">Freshness · Vitality · Energy field</div>
-          </div>
-          <span class="freq-row-chevron" aria-hidden="true"></span>
-        </div>
-        <div class="freq-row-body"><div class="freq-row-body-inner">
-          <div class="freq-row-sep"></div>
-          <p class="freq-row-long" data-i18n="freq.285.long">In the Solfeggio tradition it is linked to a feeling of freshness and a revived energy field, like a pause that gets things moving again. Many choose it as a backdrop to feel more present and light during meditation or restorative breaks. An invitation to breathe and begin again with renewed energy.</p>
-          <a href="https://youtube.com/@AwakerHz" target="_blank" rel="noopener" class="freq-watch" data-i18n="freq.watch">▶ Watch on YouTube</a>
-        </div></div>
-      </div>
-
-      <!-- 396 Hz -->
-      <div class="freq-row f396 fi">
-        <div class="freq-row-head" role="button" tabindex="0" aria-expanded="false">
-          <div class="freq-row-hz">396<span class="freq-row-unit">Hz</span></div>
-          <div class="freq-row-main">
-            <div class="freq-row-name" data-i18n="freq.396.name">Liberation</div>
-            <div class="freq-row-desc" data-i18n="freq.396.desc">Letting go · Root chakra · Emotional freedom</div>
-          </div>
-          <span class="freq-row-chevron" aria-hidden="true"></span>
-        </div>
-        <div class="freq-row-body"><div class="freq-row-body-inner">
-          <div class="freq-row-sep"></div>
-          <p class="freq-row-long" data-i18n="freq.396.long">Often linked to the root chakra, in the Solfeggio tradition this is the frequency of letting go of guilt and fear. Many use it as a backdrop to loosen the weights they carry inside and rediscover a sense of emotional freedom. A gentle support for moments of meditation and introspection.</p>
-          <a href="https://youtube.com/@AwakerHz" target="_blank" rel="noopener" class="freq-watch" data-i18n="freq.watch">▶ Watch on YouTube</a>
-        </div></div>
-      </div>
-
-      <!-- 417 Hz -->
-      <div class="freq-row f417 fi">
-        <div class="freq-row-head" role="button" tabindex="0" aria-expanded="false">
-          <div class="freq-row-hz">417<span class="freq-row-unit">Hz</span></div>
-          <div class="freq-row-main">
-            <div class="freq-row-name" data-i18n="freq.417.name">Change</div>
-            <div class="freq-row-desc" data-i18n="freq.417.desc">Transition · Sacral chakra · Creative energy</div>
-          </div>
-          <span class="freq-row-chevron" aria-hidden="true"></span>
-        </div>
-        <div class="freq-row-body"><div class="freq-row-body-inner">
-          <div class="freq-row-sep"></div>
-          <p class="freq-row-long" data-i18n="freq.417.long">Traditionally tied to the sacral chakra, this is the frequency associated with renewal and moments of transition. Many use it as a backdrop to accompany a fresh start and let creative energy flow. Ideal when you want to move toward change with more ease.</p>
-          <a href="https://youtube.com/@AwakerHz" target="_blank" rel="noopener" class="freq-watch" data-i18n="freq.watch">▶ Watch on YouTube</a>
-        </div></div>
-      </div>
-
-      <!-- 432 Hz -->
-      <div class="freq-row f432 fi">
-        <div class="freq-row-head" role="button" tabindex="0" aria-expanded="false">
-          <div class="freq-row-hz">432<span class="freq-row-unit">Hz</span></div>
-          <div class="freq-row-main">
-            <div class="freq-row-name" data-i18n="freq.432.name">Natural Tuning</div>
-            <div class="freq-row-desc" data-i18n="freq.432.desc">Calm · Gentle resonance · Deep sleep</div>
-          </div>
-          <span class="freq-row-chevron" aria-hidden="true"></span>
-        </div>
-        <div class="freq-row-body"><div class="freq-row-body-inner">
-          <div class="freq-row-sep"></div>
-          <p class="freq-row-long" data-i18n="freq.432.long">Known as natural tuning, it is loved for its gentle, enveloping resonance, felt by many as especially relaxing. Often chosen as a backdrop for deep sleep, rest and evening meditation. An invitation to slow down and let yourself be soothed.</p>
-          <a href="https://youtube.com/@AwakerHz" target="_blank" rel="noopener" class="freq-watch" data-i18n="freq.watch">▶ Watch on YouTube</a>
-        </div></div>
-      </div>
-
-      <!-- 528 Hz (riga identica alle altre) -->
-      <div class="freq-row f528 fi">
-        <div class="freq-row-head" role="button" tabindex="0" aria-expanded="false">
-          <div class="freq-row-hz">528<span class="freq-row-unit">Hz</span></div>
-          <div class="freq-row-main">
-            <div class="freq-row-name" data-i18n="freq.528.name">Love Frequency</div>
-            <div class="freq-row-desc" data-i18n="freq.528.desc">Love · Heart · Harmony</div>
-          </div>
-          <span class="freq-row-chevron" aria-hidden="true"></span>
-        </div>
-        <div class="freq-row-body"><div class="freq-row-body-inner">
-          <div class="freq-row-sep"></div>
-          <p class="freq-row-long" data-i18n="freq.528.long">Known as the celebrated "love tone", it is the most searched Solfeggio frequency in the world. In the Solfeggio tradition it is associated with the heart, harmony and a feeling of openness. Many people use it as a backdrop for meditation, relaxation and quiet moments.</p>
-          <a href="https://youtube.com/@AwakerHz" target="_blank" rel="noopener" class="freq-watch" data-i18n="freq.watch">▶ Watch on YouTube</a>
-        </div></div>
-      </div>
-
-      <!-- 639 Hz -->
-      <div class="freq-row f639 fi">
-        <div class="freq-row-head" role="button" tabindex="0" aria-expanded="false">
-          <div class="freq-row-hz">639<span class="freq-row-unit">Hz</span></div>
-          <div class="freq-row-main">
-            <div class="freq-row-name" data-i18n="freq.639.name">Connection</div>
-            <div class="freq-row-desc" data-i18n="freq.639.desc">Relationships · Empathy · Heart</div>
-          </div>
-          <span class="freq-row-chevron" aria-hidden="true"></span>
-        </div>
-        <div class="freq-row-body"><div class="freq-row-body-inner">
-          <div class="freq-row-sep"></div>
-          <p class="freq-row-long" data-i18n="freq.639.long">In the Solfeggio tradition it is linked to relationships, empathy and harmony between people, and is often associated with the heart chakra. Many choose it as a backdrop for moments of connection, reconciliation and meditation. A warm atmosphere for finding balance in our bonds.</p>
-          <a href="https://youtube.com/@AwakerHz" target="_blank" rel="noopener" class="freq-watch" data-i18n="freq.watch">▶ Watch on YouTube</a>
-        </div></div>
-      </div>
-
-      <!-- 741 Hz -->
-      <div class="freq-row f741 fi">
-        <div class="freq-row-head" role="button" tabindex="0" aria-expanded="false">
-          <div class="freq-row-hz">741<span class="freq-row-unit">Hz</span></div>
-          <div class="freq-row-main">
-            <div class="freq-row-name" data-i18n="freq.741.name">Awakening</div>
-            <div class="freq-row-desc" data-i18n="freq.741.desc">Intuition · Expression · Throat</div>
-          </div>
-          <span class="freq-row-chevron" aria-hidden="true"></span>
-        </div>
-        <div class="freq-row-body"><div class="freq-row-body-inner">
-          <div class="freq-row-sep"></div>
-          <p class="freq-row-long" data-i18n="freq.741.long">In the Solfeggio tradition it is associated with intuition, authentic expression and clarity, and is often linked to the throat chakra. Many use it as a backdrop for focus, writing and meditation. An atmosphere meant to help you find your own voice.</p>
-          <a href="https://youtube.com/@AwakerHz" target="_blank" rel="noopener" class="freq-watch" data-i18n="freq.watch">▶ Watch on YouTube</a>
-        </div></div>
-      </div>
-
-      <!-- 852 Hz -->
-      <div class="freq-row f852 fi">
-        <div class="freq-row-head" role="button" tabindex="0" aria-expanded="false">
-          <div class="freq-row-hz">852<span class="freq-row-unit">Hz</span></div>
-          <div class="freq-row-main">
-            <div class="freq-row-name" data-i18n="freq.852.name">Return to Order</div>
-            <div class="freq-row-desc" data-i18n="freq.852.desc">Intuition · Third eye · Calm</div>
-          </div>
-          <span class="freq-row-chevron" aria-hidden="true"></span>
-        </div>
-        <div class="freq-row-body"><div class="freq-row-body-inner">
-          <div class="freq-row-sep"></div>
-          <p class="freq-row-long" data-i18n="freq.852.long">In the Solfeggio tradition it is linked to spiritual intuition and inner calm, and is often associated with the third eye chakra. Many choose it as a backdrop for deep meditation and moments of silence. An atmosphere for finding order and stillness within.</p>
-          <a href="https://youtube.com/@AwakerHz" target="_blank" rel="noopener" class="freq-watch" data-i18n="freq.watch">▶ Watch on YouTube</a>
-        </div></div>
-      </div>
-
-      <!-- 963 Hz -->
-      <div class="freq-row f963 fi">
-        <div class="freq-row-head" role="button" tabindex="0" aria-expanded="false">
-          <div class="freq-row-hz">963<span class="freq-row-unit">Hz</span></div>
-          <div class="freq-row-main">
-            <div class="freq-row-name" data-i18n="freq.963.name">Crown</div>
-            <div class="freq-row-desc" data-i18n="freq.963.desc">Spirituality · Unity · Crown</div>
-          </div>
-          <span class="freq-row-chevron" aria-hidden="true"></span>
-        </div>
-        <div class="freq-row-body"><div class="freq-row-body-inner">
-          <div class="freq-row-sep"></div>
-          <p class="freq-row-long" data-i18n="freq.963.long">The highest of the Solfeggio frequencies: in the tradition it is associated with spiritual connection and a sense of unity, and is often linked to the crown chakra. Many use it as a backdrop for deep meditation, contemplation and moments of openness. A wide, luminous atmosphere.</p>
-          <a href="https://youtube.com/@AwakerHz" target="_blank" rel="noopener" class="freq-watch" data-i18n="freq.watch">▶ Watch on YouTube</a>
-        </div></div>
-      </div>
-
-    </div>
-    </div>
-    <div class="subpanel" id="sf-chakra" data-content="chakras"></div>
-    <div class="subpanel" id="sf-binaural" data-content="binaural"></div>
+    <div data-content="frequencies"></div>
   </div>
 </section>
 
-<!-- ══════════ VIDEOS ══════════ -->
 <section id="videos">
   <div class="container">
     <div class="fi">
@@ -248,9 +62,9 @@
 
 <div id="site-footer"></div>
 
-<script defer src="assets/js/i18n-data.js?v=15"></script>
-<script defer src="assets/js/i18n.js?v=15"></script>
-<script defer src="assets/js/content.js?v=15"></script>
-<script defer src="assets/js/site.js?v=15"></script>
+<script defer src="assets/js/i18n-data.js?v=16"></script>
+<script defer src="assets/js/i18n.js?v=16"></script>
+<script defer src="assets/js/content.js?v=16"></script>
+<script defer src="assets/js/site.js?v=16"></script>
 </body>
 </html>

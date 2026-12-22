@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bpanda-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14082a"/>
+      <stop offset="55%" stop-color="#0b1024"/>
+      <stop offset="100%" stop-color="#07141c"/>
+    </linearGradient>
+    <linearGradient id="bpanda-g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="bpanda-glow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="180" rx="16" fill="url(#bpanda-bg)"/>
+  <rect x="1.2" y="1.2" width="317.6" height="177.6" rx="15" fill="none" stroke="url(#bpanda-g)" stroke-opacity="0.45"/>
+  <circle cx="160" cy="90" r="78" fill="url(#bpanda-glow)"/>
+  <circle cx="28" cy="24" r="1.2" fill="#E2E8F0" opacity="0.45"/>
+  <circle cx="292" cy="30" r="1" fill="#E2E8F0" opacity="0.35"/>
+  <circle cx="48" cy="156" r="1" fill="#F59E0B" opacity="0.4"/>
+  <circle cx="276" cy="150" r="1.3" fill="#22D3EE" opacity="0.4"/>
+  <circle cx="160" cy="18" r="0.9" fill="#E2E8F0" opacity="0.5"/>
+  
+    <rect x="108" y="42" width="104" height="108" rx="6" fill="#0F172A" stroke="#22D3EE" stroke-width="1.5"/>
+    <path d="M124 42v108" stroke="#06B6D4" stroke-width="2"/>
+    <circle cx="168" cy="88" r="18" fill="none" stroke="#F59E0B" stroke-width="2"/>
+    <path d="M168 88V76M168 88l10 6" stroke="#F59E0B" stroke-width="1.6"/>
+    
+</svg>
