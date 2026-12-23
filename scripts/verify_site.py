@@ -24,7 +24,7 @@ VIEWPORTS = {
 
 EXPECTED_CARDS = {
     "health.html": 22,
-    "frequencies.html": 10,
+    "frequencies.html": 25,
     "sleep-focus.html": 10,
     "hidden-knowledge.html": 8,
     "books.html": 0,
