@@ -41,6 +41,13 @@
     return !!(value && String(t(value)).trim());
   }
 
+  function descParagraphs(item) {
+    const raw = String(t(item.description) || '').trim();
+    if (!raw) return '';
+    return raw.split(/\n\s*\n/).map(p => p.replace(/\s+/g, ' ').trim()).filter(Boolean)
+      .map(p => `<p class="kc-desc">${esc(p)}</p>`).join('');
+  }
+
   function knowledgeCard(item) {
     const img = item.image
       ? `<div class="kc-visual"><img src="${esc(item.image)}" alt="" width="800" height="500" loading="lazy"></div>`
@@ -65,7 +72,7 @@
         ${author}
         <h3 class="kc-title">${esc(t(item.title))}</h3>
         <p class="kc-blurb">${esc(t(item.blurb))}</p>
-        <p class="kc-desc">${esc(t(item.description))}</p>
+        ${descParagraphs(item)}
         ${usage}
         ${risks}
       </div>
