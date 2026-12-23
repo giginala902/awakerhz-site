@@ -37,11 +37,34 @@
     return `<span class="kc-badge kc-badge-${esc(key)}">${esc(t(UI[key]))}</span>`;
   }
 
+  function hasCopy(value) {
+    return !!(value && String(t(value)).trim());
+  }
+
+  function descParagraphs(item) {
+    const raw = String(t(item.description) || '').trim();
+    if (!raw) return '';
+    return raw.split(/\n\s*\n/).map(p => p.replace(/\s+/g, ' ').trim()).filter(Boolean)
+      .map(p => `<p class="kc-desc">${esc(p)}</p>`).join('');
+  }
+
   function knowledgeCard(item) {
     const img = item.image
       ? `<div class="kc-visual"><img src="${esc(item.image)}" alt="" width="800" height="500" loading="lazy"></div>`
       : '';
     const author = item.author ? `<p class="kc-author">${esc(item.author)}</p>` : '';
+    const usage = hasCopy(item.usage)
+      ? `<div class="kc-block">
+          <p class="kc-label">${esc(t(UI.usage))}</p>
+          <p class="kc-text">${esc(t(item.usage))}</p>
+        </div>`
+      : '';
+    const risks = hasCopy(item.risks)
+      ? `<div class="kc-block kc-block-risk">
+          <p class="kc-label">${esc(t(UI.risks))}</p>
+          <p class="kc-text">${esc(t(item.risks))}</p>
+        </div>`
+      : '';
     return `<article class="kc-card" id="${esc(item.id || '')}">
       ${img}
       <div class="kc-body">
@@ -49,15 +72,9 @@
         ${author}
         <h3 class="kc-title">${esc(t(item.title))}</h3>
         <p class="kc-blurb">${esc(t(item.blurb))}</p>
-        <p class="kc-desc">${esc(t(item.description))}</p>
-        <div class="kc-block">
-          <p class="kc-label">${esc(t(UI.usage))}</p>
-          <p class="kc-text">${esc(t(item.usage))}</p>
-        </div>
-        <div class="kc-block kc-block-risk">
-          <p class="kc-label">${esc(t(UI.risks))}</p>
-          <p class="kc-text">${esc(t(item.risks))}</p>
-        </div>
+        ${descParagraphs(item)}
+        ${usage}
+        ${risks}
       </div>
     </article>`;
   }

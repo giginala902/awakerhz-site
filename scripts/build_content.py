@@ -19,7 +19,10 @@ def check_copy():
     ids = []
     for c in CARDS:
         ids.append(c["id"])
-        for field in ("title", "blurb", "description", "usage", "risks"):
+        fields = ["title", "blurb", "description"]
+        if c.get("section") != "hidden":
+            fields.extend(["usage", "risks"])
+        for field in fields:
             for lang, text in c[field].items():
                 for token in FORBIDDEN:
                     if token in text:
@@ -47,9 +50,10 @@ def card_payload(c):
         "title": c["title"],
         "blurb": c["blurb"],
         "description": c["description"],
-        "usage": c["usage"],
-        "risks": c["risks"],
     }
+    if c.get("section") != "hidden":
+        out["usage"] = c["usage"]
+        out["risks"] = c["risks"]
     if c.get("author"):
         out["author"] = c["author"]
     return out
