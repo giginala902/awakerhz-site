@@ -29,7 +29,6 @@ AwakerHz-Site/
 ├─ store.html              Store
 ├─ health.html             Salute & Cibo
 ├─ hidden-knowledge.html   Conoscenza Nascosta
-├─ about.html              Chi siamo / missione
 ├─ assets/
 │  ├─ css/style.css        Tutto lo stile (base identica all'originale + estensioni)
 │  └─ js/

@@ -138,30 +138,11 @@
     mount.innerHTML = `<div class="guides">${intro}${themes}</div>`;
   }
 
-  async function renderAbout(mount) {
-    const d = await load('about');
-    const paras = (d.paragraphs || []).map(p => `<p class="about-p">${esc(t(p))}</p>`).join('');
-    const values = (d.values || []).map(v => `
-      <div class="value-card">
-        <h3 class="value-title">${esc(t(v.title))}</h3>
-        <p class="value-text">${esc(t(v.text))}</p>
-      </div>`).join('');
-    mount.innerHTML = `
-      <p class="about-lead">${esc(t(d.lead))}</p>
-      ${paras}
-      <div class="about-mission">
-        <div class="about-mission-label">${esc({ it: 'La Missione', en: 'The Mission', es: 'La Mision' }[lang()] || 'The Mission')}</div>
-        <p class="about-p">${esc(t(d.mission))}</p>
-      </div>
-      <div class="values-grid">${values}</div>`;
-  }
-
   const RENDERERS = {
     hidden: (m) => renderTopics(m, 'hidden'),
     videos: renderVideos,
     sleep: (m) => renderTopics(m, 'sleep'),
     focus: (m) => renderTopics(m, 'focus'),
-    about: renderAbout,
     store: (m) => renderTabbed(m, 'store', cardProduct),
     food: (m) => renderTabbed(m, 'food', knowledgeCard, { disclaimer: true, gridClass: 'kc-grid' }),
     books: renderGuides,

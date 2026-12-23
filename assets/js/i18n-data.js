@@ -25,7 +25,6 @@ window.I18N = {
     "sftab.focus": "Focus",
     "nav.hidden": "Conoscenza Nascosta",
     "hidden.eyebrow": "Storia documentata",
-    "nav.about": "Manifesto",
     "nav.subscribe": "▶ Iscriviti",
 
     /* hero */
@@ -209,7 +208,6 @@ window.I18N = {
     "sftab.focus": "Enfoque",
     "nav.hidden": "Conocimiento Oculto",
     "hidden.eyebrow": "Historia documentada",
-    "nav.about": "Manifiesto",
     "nav.subscribe": "▶ Suscríbete",
 
     /* hero */
