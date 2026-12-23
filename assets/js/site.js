@@ -16,7 +16,6 @@
   const NAV_ITEMS = [
     { page: 'home',        href: 'index.html',            key: 'nav.home',        en: 'Home' },
     { page: 'frequencies', href: 'frequencies.html',      key: 'nav.frequencies', en: 'Frequencies' },
-    { page: 'ask',         href: 'ask.html',              key: 'nav.ask',         en: 'Ask AwakerHz', short: 'Ask' },
     { page: 'books',       href: 'books.html',            key: 'nav.books',       en: 'Guides' },
     { page: 'health',      href: 'health.html',           key: 'nav.health',      en: 'Health & Food' },
     { page: 'sleepfocus',  href: 'sleep-focus.html',      key: 'nav.sleepfocus',  en: 'Sleep & Focus' },
@@ -24,21 +23,19 @@
   ];
 
   const STORE_ICON = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.2 8.2h11.6l-1 11.2H7.2L6.2 8.2Z"/><path d="M9 8.2V7a3 3 0 0 1 6 0v1.2"/></svg>';
+  const ASK_ICON = '<svg class="nav-ask-icon" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 2.15 13.42 8.2 19.5 9.62 13.42 11.05 12 17.1 10.58 11.05 4.5 9.62 10.58 8.2 12 2.15Z"/><path d="M18.55 13.05 19.22 15.62 21.8 16.3 19.22 16.98 18.55 19.55 17.88 16.98 15.3 16.3 17.88 15.62 18.55 13.05Z" opacity=".88"/></svg>';
 
   function storeButton(extraCls) {
     return `<a class="nav-store-btn ${extraCls || ''}" href="${SHOP_URL}" data-shop-link data-page-link="store">${STORE_ICON}<span data-i18n="nav.store">Store</span></a>`;
   }
 
-  function navLabel(i, shortOk) {
-    if (shortOk && i.short) {
-      return `<span class="nav-label-full" data-i18n="${i.key}">${i.en}</span><span class="nav-label-short" data-i18n="nav.ask.short">${i.short}</span>`;
-    }
-    return `<span data-i18n="${i.key}">${i.en}</span>`;
+  function askButton(extraCls) {
+    return `<a class="nav-ask-btn ${extraCls || ''}" href="ask.html" data-page-link="ask">${ASK_ICON}<span class="nav-ask-label-full" data-i18n="nav.ask">Ask AwakerHz</span><span class="nav-ask-label-short" data-i18n="nav.ask.short">Ask</span></a>`;
   }
 
   function navLinks(cls) {
     return NAV_ITEMS.map(i =>
-      `<a class="${cls}" data-page-link="${i.page}" href="${i.href}">${navLabel(i, false)}</a>`
+      `<a class="${cls}" data-page-link="${i.page}" href="${i.href}"><span data-i18n="${i.key}">${i.en}</span></a>`
     ).join('');
   }
 
@@ -55,9 +52,10 @@
       <nav id="mainNav">
         <a href="index.html" class="nav-logo">AWAKERHZ</a>
         <ul class="nav-links">
-          ${NAV_ITEMS.map(i => `<li><a data-page-link="${i.page}" href="${i.href}">${navLabel(i, true)}</a></li>`).join('')}
+          ${NAV_ITEMS.map(i => `<li><a data-page-link="${i.page}" href="${i.href}"><span data-i18n="${i.key}">${i.en}</span></a></li>`).join('')}
         </ul>
         <div class="nav-end">
+          ${askButton('')}
           ${storeButton('')}
           <button class="nav-ham" type="button" aria-label="Menu" id="navHam">☰</button>
         </div>
@@ -68,7 +66,10 @@
     </div>
     <div class="nav-mobile" id="mobileMenu">
       ${navLinks('')}
-      ${storeButton('nav-store-btn-mobile')}
+      <div class="nav-mobile-actions">
+        ${askButton('nav-ask-btn-mobile')}
+        ${storeButton('nav-store-btn-mobile')}
+      </div>
     </div>`;
 
   const FOOTER = `
