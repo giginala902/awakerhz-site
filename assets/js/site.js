@@ -2,7 +2,7 @@
    AwakerHz — script comune a tutte le pagine
    - Inietta header (nav) e footer condivisi → un solo punto da modificare.
    - Evidenzia il tab attivo in base a <body data-page="...">.
-   - Gestisce: scroll nav, menu mobile, switch lingua, card frequenze, newsletter.
+   - Gestisce: scroll nav, menu mobile, switch lingua, card frequenze.
    - Eseguito con defer DOPO i18n-data.js e i18n.js.
    ══════════════════════════════════════════════════════════════ */
 (function () {
@@ -83,7 +83,6 @@
         <a href="ask.html" data-i18n="nav.ask">Ask AwakerHz</a>
         <a href="books.html" data-i18n="nav.books">Guides</a>
         <a href="health.html" data-i18n="nav.health">Health &amp; Food</a>
-        <a href="mailto:contact@awakerhz.com">contact@awakerhz.com</a>
       </div>
       <div class="footer-links" style="margin-top:8px;font-size:.82rem;opacity:.75">
         <a href="privacy.html">Privacy</a>
@@ -113,7 +112,6 @@
     wireSubtabs();
     wireSocials();
     wireShopLinks();
-    wireNewsletter();
     wireFadeIn();
     cookieBanner();
     wireShare();
@@ -267,30 +265,6 @@
         a.setAttribute('target', '_blank');
         a.setAttribute('rel', 'noopener noreferrer');
       }
-    });
-  }
-
-  /* ─────────────── newsletter (Formspree) ─────────────── */
-  function wireNewsletter() {
-    const form = document.getElementById('nlForm');
-    if (!form) return;
-    form.addEventListener('submit', async e => {
-      e.preventDefault();
-      const btn = form.querySelector('button');
-      const label = btn.textContent;
-      btn.textContent = '…';
-      try {
-        const r = await fetch(form.action, {
-          method: 'POST',
-          body: new FormData(form),
-          headers: { 'Accept': 'application/json' }
-        });
-        if (r.ok) {
-          form.style.display = 'none';
-          const s = document.getElementById('nlSuccess');
-          if (s) s.style.display = 'block';
-        } else { btn.textContent = label; }
-      } catch { btn.textContent = label; }
     });
   }
 

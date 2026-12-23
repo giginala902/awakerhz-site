@@ -22,7 +22,7 @@ Stile, colori e font sono **identici** al sito attuale (palette viola/ciano, fon
 
 ```
 AwakerHz-Site/
-├─ index.html              Home (hero animato + intro + tile delle aree + newsletter)
+├─ index.html              Home (hero animato + intro)
 ├─ frequencies.html        Le 9 frequenze Solfeggio (card espandibili) + video
 ├─ ask.html                Ask AwakerHz, risposte locali dalle schede del sito
 ├─ books.html              Guide
@@ -69,8 +69,7 @@ Poi apri <http://localhost:8000> nel browser.
 ## Modifiche rapide frequenti
 
 - **Menu / tab:** array `NAV_ITEMS` in `assets/js/site.js` (un solo posto per tutte le pagine).
-- **Footer / email:** funzione `FOOTER` in `assets/js/site.js`.
-- **Newsletter:** il form usa Formspree (`action="https://formspree.io/f/mkoewqro"`) — sostituibile.
+- **Footer:** funzione `FOOTER` in `assets/js/site.js`.
 - **Video YouTube:** in `frequencies.html`, dentro `.video-thumb` sostituisci il blocco
   `<div class="video-ph">…</div>` con
   `<iframe src="https://www.youtube.com/embed/ID_VIDEO" allowfullscreen loading="lazy"></iframe>`.

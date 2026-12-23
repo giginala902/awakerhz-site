@@ -35,19 +35,9 @@ window.I18N = {
     "hero.btn_x": "@thereal_Awaker",
     "hero.btn_shop": "Shop",
 
-    /* home — esplora */
-    "home.explore.label": "Esplora",
-    "home.explore.title": "L'Universo AwakerHz",
-    "home.explore.sub": "Frequenze, conoscenza e strumenti per corpo, mente e spirito.",
+    /* home */
     "intro.label": "Cos'è AwakerHz",
     "intro.text": "AwakerHz è una piattaforma di ricerca e condivisione dedicata a pratiche, conoscenze e scoperte deliberatamente escluse dai canali mainstream. Attraverso frequenze vibrazionali, antiche sapienze e innovazioni scientifiche dimenticate, AwakerHz illumina percorsi verso la vera salute psicofisica e la libertà mentale. Ogni contenuto è costruito con rigore metodologico per smantellare i vincoli del sistema e restituire all'individuo il potere della piena consapevolezza e dell'autodeterminazione.",
-    "tile.freq.text": "Scienza acustica e tradizioni sonore, con il livello di evidenza su ogni scheda.",
-    "tile.books.text": "Guide pratiche su sonno, respiro, nutrizione, suono, focus e conoscenza antica.",
-    "tile.store.text": "Strumenti, merch e risorse per sostenere la tua pratica.",
-    "tile.health.text": "Cibi da supermercato, protocolli quotidiani e abitudini da limitare, con dosi pratiche.",
-    "tile.hidden.text": "Ingegneria antica documentata, acustica e scienza medica dimenticata.",
-    "tile.about.text": "La mia missione: dove la scienza incontra la spiritualità.",
-    "tile.cta": "Esplora",
     "freqtab.solfeggio": "Solfeggio",
     "freqtab.chakra": "Chakra",
     "freqtab.binaural": "Binaural Beats",
@@ -119,15 +109,6 @@ window.I18N = {
     "video.3.title": "963 Hz | La Frequenza di Dio | Attivazione del Chakra della Corona | 1 Ora",
     "video.3.meta": "1 ora · Chakra della Corona",
     "videos.cta": "Vedi tutti i video su YouTube →",
-
-    /* newsletter */
-    "nl.label": "Resta in Contatto",
-    "nl.title": "Unisciti alla Community",
-    "nl.sub": "Ricevi le notifiche delle nuove frequenze, contenuti esclusivi e guide alla guarigione. Niente spam · solo segnale puro.",
-    "nl.placeholder": "latua@email.com",
-    "nl.button": "Iscriviti",
-    "nl.success": "✓  Sei dentro. Benvenuto in AwakerHz.",
-    "nl.note": "Gratis per sempre · Disiscriviti quando vuoi ·",
 
     /* footer */
     "footer.tagline": "Risveglia corpo, mente e coscienza",
@@ -209,19 +190,9 @@ window.I18N = {
     "hero.btn_x": "@thereal_Awaker",
     "hero.btn_shop": "Tienda",
 
-    /* home — explora */
-    "home.explore.label": "Explora",
-    "home.explore.title": "El Universo AwakerHz",
-    "home.explore.sub": "Frecuencias, conocimiento y herramientas para cuerpo, mente y espíritu.",
+    /* home */
     "intro.label": "Qué es AwakerHz",
     "intro.text": "AwakerHz es una plataforma de investigación e intercambio dedicada a prácticas, conocimientos y descubrimientos deliberadamente excluidos de los canales mainstream. A través de frecuencias vibracionales, sabiduría antigua e innovaciones científicas olvidadas, AwakerHz ilumina caminos hacia la verdadera salud psicofísica y la libertad mental. Cada contenido se construye con rigor metodológico para desmantelar las ataduras del sistema y devolver al individuo el poder de la plena consciencia y la autodeterminación.",
-    "tile.freq.text": "Ciencia acustica y tradiciones sonoras, con el nivel de evidencia en cada ficha.",
-    "tile.books.text": "Guías prácticas sobre sueño, respiración, nutrición, sonido, enfoque y conocimiento antiguo.",
-    "tile.store.text": "Herramientas, merch y recursos para apoyar tu práctica.",
-    "tile.health.text": "Alimentos de supermercado, protocolos diarios y habitos a limitar, con dosis practicas.",
-    "tile.hidden.text": "Ingenieria antigua documentada, acustica y ciencia medica olvidada.",
-    "tile.about.text": "Mi misión: donde la ciencia se encuentra con la espiritualidad.",
-    "tile.cta": "Explorar",
     "freqtab.solfeggio": "Solfeggio",
     "freqtab.chakra": "Chakras",
     "freqtab.binaural": "Binaural Beats",
@@ -293,15 +264,6 @@ window.I18N = {
     "video.3.title": "963 Hz | La Frecuencia de Dios | Activación del Chakra Corona | 1 Hora",
     "video.3.meta": "1 hora · Chakra Corona",
     "videos.cta": "Ver todos los vídeos en YouTube →",
-
-    /* newsletter */
-    "nl.label": "Mantente Conectado",
-    "nl.title": "Únete a la Comunidad",
-    "nl.sub": "Recibe avisos de nuevos lanzamientos de frecuencias, contenido exclusivo y guías de sanación. Sin spam · solo señal pura.",
-    "nl.placeholder": "tu@email.com",
-    "nl.button": "Suscríbete",
-    "nl.success": "✓  Estás dentro. Bienvenido a AwakerHz.",
-    "nl.note": "Gratis para siempre · Cancela cuando quieras ·",
 
     /* footer */
     "footer.tagline": "Despierta cuerpo, mente y consciencia",
