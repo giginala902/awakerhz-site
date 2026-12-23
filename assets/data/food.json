@@ -20,7 +20,7 @@
       "items": [
         {
           "id": "h-garlic",
-          "image": "assets/img/cards/h-garlic.svg",
+          "image": "assets/images/cards/h-garlic.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Aglio crudo schiacciato",
@@ -50,7 +50,7 @@
         },
         {
           "id": "h-broccoli",
-          "image": "assets/img/cards/h-broccoli.svg",
+          "image": "assets/images/cards/h-broccoli.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Broccoli e crucifere + semi di senape",
@@ -80,7 +80,7 @@
         },
         {
           "id": "h-evoo",
-          "image": "assets/img/cards/h-evoo.svg",
+          "image": "assets/images/cards/h-evoo.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Olio extravergine d'oliva ad alti polifenoli",
@@ -110,7 +110,7 @@
         },
         {
           "id": "h-turmeric",
-          "image": "assets/img/cards/h-turmeric.svg",
+          "image": "assets/images/cards/h-turmeric.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Curcuma + pepe nero + grasso",
@@ -140,7 +140,7 @@
         },
         {
           "id": "h-starch",
-          "image": "assets/img/cards/h-starch.svg",
+          "image": "assets/images/cards/h-starch.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Riso e patate cotti e raffreddati",
@@ -170,7 +170,7 @@
         },
         {
           "id": "h-sardines",
-          "image": "assets/img/cards/h-sardines.svg",
+          "image": "assets/images/cards/h-sardines.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Sardine e sgombro",
@@ -200,7 +200,7 @@
         },
         {
           "id": "h-eggs",
-          "image": "assets/img/cards/h-eggs.svg",
+          "image": "assets/images/cards/h-eggs.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Uova intere",
@@ -230,7 +230,7 @@
         },
         {
           "id": "h-fermented",
-          "image": "assets/img/cards/h-fermented.svg",
+          "image": "assets/images/cards/h-fermented.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Kefir e crauti non pastorizzati",
@@ -260,7 +260,7 @@
         },
         {
           "id": "h-cacao",
-          "image": "assets/img/cards/h-cacao.svg",
+          "image": "assets/images/cards/h-cacao.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Cacao amaro non alcalinizzato (o fondente 85%+)",
@@ -290,7 +290,7 @@
         },
         {
           "id": "h-pumpkin",
-          "image": "assets/img/cards/h-pumpkin.svg",
+          "image": "assets/images/cards/h-pumpkin.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Semi di zucca",
@@ -320,7 +320,7 @@
         },
         {
           "id": "h-greentea",
-          "image": "assets/img/cards/h-greentea.svg",
+          "image": "assets/images/cards/h-greentea.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Te verde e matcha",
@@ -350,7 +350,7 @@
         },
         {
           "id": "h-ginger-rosemary",
-          "image": "assets/img/cards/h-ginger-rosemary.svg",
+          "image": "assets/images/cards/h-ginger-rosemary.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Zenzero fresco e rosmarino",
@@ -395,7 +395,7 @@
       "items": [
         {
           "id": "h-sunlight",
-          "image": "assets/img/cards/h-sunlight.svg",
+          "image": "assets/images/cards/h-sunlight.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Luce solare diretta al risveglio",
@@ -425,7 +425,7 @@
         },
         {
           "id": "h-sigh",
-          "image": "assets/img/cards/h-sigh.svg",
+          "image": "assets/images/cards/h-sigh.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Sospiro ciclico fisiologico",
@@ -455,7 +455,7 @@
         },
         {
           "id": "h-walk",
-          "image": "assets/img/cards/h-walk.svg",
+          "image": "assets/images/cards/h-walk.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Camminata post-prandiale breve",
@@ -485,7 +485,7 @@
         },
         {
           "id": "h-humming",
-          "image": "assets/img/cards/h-humming.svg",
+          "image": "assets/images/cards/h-humming.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Humming nasale (vibrazione vocale)",
@@ -515,7 +515,7 @@
         },
         {
           "id": "h-tre",
-          "image": "assets/img/cards/h-tre.svg",
+          "image": "assets/images/cards/h-tre.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Finestra alimentare circadiana",
@@ -560,7 +560,7 @@
       "items": [
         {
           "id": "h-sugar",
-          "image": "assets/img/cards/h-sugar.svg",
+          "image": "assets/images/cards/h-sugar.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Zuccheri liquidi e picchi isolati",
@@ -590,7 +590,7 @@
         },
         {
           "id": "h-upf",
-          "image": "assets/img/cards/h-upf.svg",
+          "image": "assets/images/cards/h-upf.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Cibi ultra-processati",
@@ -620,7 +620,7 @@
         },
         {
           "id": "h-caffeine",
-          "image": "assets/img/cards/h-caffeine.svg",
+          "image": "assets/images/cards/h-caffeine.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Caffeina nel tardo pomeriggio",
@@ -650,7 +650,7 @@
         },
         {
           "id": "h-alcohol",
-          "image": "assets/img/cards/h-alcohol.svg",
+          "image": "assets/images/cards/h-alcohol.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Alcol nelle ore serali",
@@ -680,7 +680,7 @@
         },
         {
           "id": "h-oils",
-          "image": "assets/img/cards/h-oils.svg",
+          "image": "assets/images/cards/h-oils.jpg",
           "evidence": "clinical",
           "title": {
             "it": "Oli raffinati surriscaldati",

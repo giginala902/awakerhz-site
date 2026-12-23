@@ -14,7 +14,6 @@
   const UI = {
     usage: { it: 'Uso pratico', en: 'Practical use', es: 'Uso practico' },
     risks: { it: 'Se lo ignori / cautele', en: 'If ignored / cautions', es: 'Si lo ignoras / precauciones' },
-    amazon: { it: 'Cerca su Amazon', en: 'Find on Amazon', es: 'Buscar en Amazon' },
     clinical: { it: 'Evidenza clinica/scientifica', en: 'Clinical/Scientific Evidence', es: 'Evidencia clinica/cientifica' },
     historical: { it: 'Documentato storicamente', en: 'Historically Documented', es: 'Documentado historicamente' },
     tradition: { it: 'Tradizione simbolica / ipotesi', en: 'Symbolic Tradition / Hypothesis', es: 'Tradicion simbolica / hipotesis' }
@@ -40,12 +39,9 @@
 
   function knowledgeCard(item) {
     const img = item.image
-      ? `<div class="kc-visual"><img src="${esc(item.image)}" alt="" width="320" height="180" loading="lazy"></div>`
+      ? `<div class="kc-visual"><img src="${esc(item.image)}" alt="" width="800" height="500" loading="lazy"></div>`
       : '';
     const author = item.author ? `<p class="kc-author">${esc(item.author)}</p>` : '';
-    const amazon = item.amazon
-      ? `<a class="kc-amazon" href="${esc(item.amazon)}" target="_blank" rel="noopener noreferrer">${esc(t(UI.amazon))}</a>`
-      : '';
     return `<article class="kc-card" id="${esc(item.id || '')}">
       ${img}
       <div class="kc-body">
@@ -62,7 +58,6 @@
           <p class="kc-label">${esc(t(UI.risks))}</p>
           <p class="kc-text">${esc(t(item.risks))}</p>
         </div>
-        ${amazon}
       </div>
     </article>`;
   }
@@ -117,7 +112,7 @@
     ).join('');
     const rowsMode = !!(opts && opts.rows);
     const panels = secs.map((s, i) => {
-      const items = (s.products || s.items || s.books || []);
+      const items = (s.products || s.items || []);
       const inner = items.map(cardFn).join('');
       const wrapClass = (opts && opts.gridClass) || (rowsMode ? 'freq-list' : 'card-grid');
       return `<div class="subpanel${i === 0 ? ' active' : ''}" id="${ids[i]}">
@@ -130,22 +125,17 @@
     mount.innerHTML = `<div class="subtabs" role="tablist">${bar}</div><div class="subpanels">${panels}</div>${disclaimer}`;
   }
 
-  async function renderAbout(mount) {
-    const d = await load('about');
-    const paras = (d.paragraphs || []).map(p => `<p class="about-p">${esc(t(p))}</p>`).join('');
-    const values = (d.values || []).map(v => `
-      <div class="value-card">
-        <h3 class="value-title">${esc(t(v.title))}</h3>
-        <p class="value-text">${esc(t(v.text))}</p>
-      </div>`).join('');
-    mount.innerHTML = `
-      <p class="about-lead">${esc(t(d.lead))}</p>
-      ${paras}
-      <div class="about-mission">
-        <div class="about-mission-label">${esc({ it: 'La Missione', en: 'The Mission', es: 'La Mision' }[lang()] || 'The Mission')}</div>
-        <p class="about-p">${esc(t(d.mission))}</p>
-      </div>
-      <div class="values-grid">${values}</div>`;
+  async function renderGuides(mount) {
+    const d = await load('books');
+    const intro = d.intro ? `<p class="guides-lead">${esc(t(d.intro))}</p>` : '';
+    const themes = (d.themes || []).map(function (theme) {
+      const paras = (theme.paragraphs || []).map(p => `<p>${esc(t(p))}</p>`).join('');
+      return `<article class="guide-block" id="${esc(theme.id || '')}">
+        <h2>${esc(t(theme.title))}</h2>
+        ${paras}
+      </article>`;
+    }).join('');
+    mount.innerHTML = `<div class="guides">${intro}${themes}</div>`;
   }
 
   const RENDERERS = {
@@ -153,10 +143,9 @@
     videos: renderVideos,
     sleep: (m) => renderTopics(m, 'sleep'),
     focus: (m) => renderTopics(m, 'focus'),
-    about: renderAbout,
     store: (m) => renderTabbed(m, 'store', cardProduct),
     food: (m) => renderTabbed(m, 'food', knowledgeCard, { disclaimer: true, gridClass: 'kc-grid' }),
-    books: (m) => renderTabbed(m, 'books', knowledgeCard, { gridClass: 'kc-grid' }),
+    books: renderGuides,
     frequencies: (m) => renderTabbed(m, 'frequencies', knowledgeCard, { gridClass: 'kc-grid' })
   };
 

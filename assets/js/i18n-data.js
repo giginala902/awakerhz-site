@@ -12,7 +12,9 @@ window.I18N = {
     /* nav */
     "nav.home": "Home",
     "nav.frequencies": "Frequenze",
-    "nav.books": "Libri",
+    "nav.ask": "Chiedi ad AwakerHz",
+    "nav.ask.short": "Ask",
+    "nav.books": "Guide",
     "nav.store": "Store",
     "nav.health": "Salute & Cibo",
     "nav.sleepfocus": "Sonno e Focus",
@@ -23,7 +25,6 @@ window.I18N = {
     "sftab.focus": "Focus",
     "nav.hidden": "Conoscenza Nascosta",
     "hidden.eyebrow": "Storia documentata",
-    "nav.about": "Manifesto",
     "nav.subscribe": "▶ Iscriviti",
 
     /* hero */
@@ -41,7 +42,7 @@ window.I18N = {
     "intro.label": "Cos'è AwakerHz",
     "intro.text": "AwakerHz è una piattaforma di ricerca e condivisione dedicata a pratiche, conoscenze e scoperte deliberatamente escluse dai canali mainstream. Attraverso frequenze vibrazionali, antiche sapienze e innovazioni scientifiche dimenticate, AwakerHz illumina percorsi verso la vera salute psicofisica e la libertà mentale. Ogni contenuto è costruito con rigore metodologico per smantellare i vincoli del sistema e restituire all'individuo il potere della piena consapevolezza e dell'autodeterminazione.",
     "tile.freq.text": "Scienza acustica e tradizioni sonore, con il livello di evidenza su ogni scheda.",
-    "tile.books.text": "Nove libri verificati su sonno, respiro, nutrizione, suono, focus e storia antica.",
+    "tile.books.text": "Guide pratiche su sonno, respiro, nutrizione, suono, focus e conoscenza antica.",
     "tile.store.text": "Strumenti, merch e risorse per sostenere la tua pratica.",
     "tile.health.text": "Cibi da supermercato, protocolli quotidiani e abitudini da limitare, con dosi pratiche.",
     "tile.hidden.text": "Ingegneria antica documentata, acustica e scienza medica dimenticata.",
@@ -141,12 +142,21 @@ window.I18N = {
     "footer.tagline": "Risveglia corpo, mente e coscienza",
     "footer.copy": "© 2026 AwakerHz  ·  awakerhz.com  ·  Tutti i diritti riservati",
 
-    /* pagina Libri */
-    "books.eyebrow": "Libreria",
-    "books.title": "Libri & Letture",
-    "books.sub": "Nove titoli verificati su sonno, respiro, nutrizione, suono, focus e conoscenza antica.",
+    /* pagina Guide */
+    "books.eyebrow": "Temi",
+    "books.title": "Guide",
+    "books.sub": "Sei temi pratici su sonno, respiro, nutrizione, suono, focus e conoscenza antica.",
     "books.notice.title": "Elenco selezionato in arrivo",
     "books.notice.text": "Sto curando la mia lista di letture consigliate. Torna presto per la collezione completa.",
+    "ask.eyebrow": "Guida locale",
+    "ask.title": "Chiedi ad AwakerHz",
+    "ask.sub": "Fai una domanda breve di tutti i giorni. Le risposte restano su questo dispositivo e usano solo le schede verificate già pubblicate sul sito.",
+    "ask.label": "La tua domanda",
+    "ask.placeholder": "Scrivi una domanda, per esempio Ho mal di testa",
+    "ask.submit": "Chiedi",
+    "ask.chips": "Esempi rapidi",
+    "ask.disclaimer.title": "Avvertenza medica",
+    "ask.disclaimer.text": "Questa pagina offre informazioni educative generali tratte dalle schede AwakerHz. Non è una diagnosi né un trattamento medico e non sostituisce il parere di un clinico qualificato. Se i sintomi sono gravi, improvvisi o preoccupanti, cerca assistenza medica.",
 
     /* pagina Store */
     "store.eyebrow": "Negozio",
@@ -185,7 +195,9 @@ window.I18N = {
     /* nav */
     "nav.home": "Inicio",
     "nav.frequencies": "Frecuencias",
-    "nav.books": "Libros",
+    "nav.ask": "Pregunta a AwakerHz",
+    "nav.ask.short": "Ask",
+    "nav.books": "Guías",
     "nav.store": "Tienda",
     "nav.health": "Salud & Comida",
     "nav.sleepfocus": "Sueño y Enfoque",
@@ -196,7 +208,6 @@ window.I18N = {
     "sftab.focus": "Enfoque",
     "nav.hidden": "Conocimiento Oculto",
     "hidden.eyebrow": "Historia documentada",
-    "nav.about": "Manifiesto",
     "nav.subscribe": "▶ Suscríbete",
 
     /* hero */
@@ -214,7 +225,7 @@ window.I18N = {
     "intro.label": "Qué es AwakerHz",
     "intro.text": "AwakerHz es una plataforma de investigación e intercambio dedicada a prácticas, conocimientos y descubrimientos deliberadamente excluidos de los canales mainstream. A través de frecuencias vibracionales, sabiduría antigua e innovaciones científicas olvidadas, AwakerHz ilumina caminos hacia la verdadera salud psicofísica y la libertad mental. Cada contenido se construye con rigor metodológico para desmantelar las ataduras del sistema y devolver al individuo el poder de la plena consciencia y la autodeterminación.",
     "tile.freq.text": "Ciencia acustica y tradiciones sonoras, con el nivel de evidencia en cada ficha.",
-    "tile.books.text": "Nueve libros verificados sobre sueno, respiracion, nutricion, sonido, enfoque e historia antigua.",
+    "tile.books.text": "Guías prácticas sobre sueño, respiración, nutrición, sonido, enfoque y conocimiento antiguo.",
     "tile.store.text": "Herramientas, merch y recursos para apoyar tu práctica.",
     "tile.health.text": "Alimentos de supermercado, protocolos diarios y habitos a limitar, con dosis practicas.",
     "tile.hidden.text": "Ingenieria antigua documentada, acustica y ciencia medica olvidada.",
@@ -314,12 +325,21 @@ window.I18N = {
     "footer.tagline": "Despierta cuerpo, mente y consciencia",
     "footer.copy": "© 2026 AwakerHz  ·  awakerhz.com  ·  Todos los derechos reservados",
 
-    /* página Libros */
-    "books.eyebrow": "Biblioteca",
-    "books.title": "Libros y Lecturas",
-    "books.sub": "Nueve titulos verificados sobre sueno, respiracion, nutricion, sonido, enfoque y conocimiento antiguo.",
+    /* pagina Guias */
+    "books.eyebrow": "Temas",
+    "books.title": "Guías",
+    "books.sub": "Seis temas prácticos sobre sueño, respiración, nutrición, sonido, enfoque y conocimiento antiguo.",
     "books.notice.title": "Lista seleccionada próximamente",
     "books.notice.text": "Estoy curando mi lista de lecturas recomendadas. Vuelve pronto para ver la colección completa.",
+    "ask.eyebrow": "Guía local",
+    "ask.title": "Pregunta a AwakerHz",
+    "ask.sub": "Haz una pregunta breve de cada día. Las respuestas se quedan en este dispositivo y usan solo las fichas verificadas ya publicadas en el sitio.",
+    "ask.label": "Tu pregunta",
+    "ask.placeholder": "Escribe una pregunta, por ejemplo Tengo dolor de cabeza",
+    "ask.submit": "Preguntar",
+    "ask.chips": "Ejemplos rápidos",
+    "ask.disclaimer.title": "Aviso médico",
+    "ask.disclaimer.text": "Esta página ofrece información educativa general tomada de las fichas de AwakerHz. No es un diagnóstico ni un tratamiento médico y no sustituye la atención de un clínico cualificado. Si los síntomas son graves, repentinos o preocupantes, busca atención médica.",
 
     /* página Tienda */
     "store.eyebrow": "Tienda",

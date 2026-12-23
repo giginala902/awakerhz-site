@@ -7,7 +7,7 @@
   "topics": [
     {
       "id": "sf-ultradian",
-      "image": "assets/img/cards/sf-ultradian.svg",
+      "image": "assets/images/cards/sf-ultradian.jpg",
       "evidence": "clinical",
       "title": {
         "it": "Cicli ultradiani da 90 minuti",
@@ -37,7 +37,7 @@
     },
     {
       "id": "sf-residue",
-      "image": "assets/img/cards/sf-residue.svg",
+      "image": "assets/images/cards/sf-residue.jpg",
       "evidence": "clinical",
       "title": {
         "it": "Ridurre l'attention residue",
@@ -67,7 +67,7 @@
     },
     {
       "id": "sf-theanine",
-      "image": "assets/img/cards/sf-theanine.svg",
+      "image": "assets/images/cards/sf-theanine.jpg",
       "evidence": "clinical",
       "title": {
         "it": "Sinergia L-teanina + caffeina (2:1)",
@@ -97,7 +97,7 @@
     },
     {
       "id": "sf-panoramic",
-      "image": "assets/img/cards/sf-panoramic.svg",
+      "image": "assets/images/cards/sf-panoramic.jpg",
       "evidence": "clinical",
       "title": {
         "it": "Visione panoramica e regola 20-20-20",
@@ -127,7 +127,7 @@
     },
     {
       "id": "sf-audio",
-      "image": "assets/img/cards/sf-audio.svg",
+      "image": "assets/images/cards/sf-audio.jpg",
       "evidence": "clinical",
       "title": {
         "it": "Audio strumentale ripetitivo o rumore marrone",
