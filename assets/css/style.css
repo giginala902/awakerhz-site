@@ -739,6 +739,8 @@ footer {
 .kc-badge-clinical { background:rgba(34,211,238,.12); color:var(--cyan-l); border:1px solid rgba(34,211,238,.35); }
 .kc-badge-historical { background:rgba(196,181,253,.12); color:#c4b5fd; border:1px solid rgba(196,181,253,.4); }
 .kc-badge-tradition { background:rgba(168,85,247,.14); color:var(--purple-l); border:1px solid rgba(168,85,247,.4); }
+.kc-badge-meditation { background:rgba(168,85,247,.14); color:var(--purple-l); border:1px solid rgba(168,85,247,.4); }
+.kc-badge-preliminary { background:rgba(245,158,11,.12); color:#fbbf24; border:1px solid rgba(245,158,11,.4); }
 .kc-author { font-size:12px; letter-spacing:1px; color:var(--cyan-l); margin:0; }
 .kc-title {
   font-family:'Cinzel',Georgia,serif; font-size:18px; line-height:1.3;

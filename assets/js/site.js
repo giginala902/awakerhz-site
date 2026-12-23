@@ -216,7 +216,9 @@
       const num = (h.match(/\d{2,4}/) || [])[0];
       let target = null;
       if (num) {
-        target = document.querySelector('.f' + num) ||
+        target = document.getElementById('f-' + num) ||
+          document.getElementById('f' + num) ||
+          document.querySelector('.f' + num) ||
           [].slice.call(document.querySelectorAll('.freq-row')).find(function (r) {
             const hz = r.querySelector('.freq-row-hz');
             return hz && hz.textContent.replace(/\D/g, '') === num;

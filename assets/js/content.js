@@ -16,7 +16,9 @@
     risks: { it: 'Se lo ignori / cautele', en: 'If ignored / cautions', es: 'Si lo ignoras / precauciones' },
     clinical: { it: 'Evidenza clinica/scientifica', en: 'Clinical/Scientific Evidence', es: 'Evidencia clinica/cientifica' },
     historical: { it: 'Documentato storicamente', en: 'Historically Documented', es: 'Documentado historicamente' },
-    tradition: { it: 'Tradizione simbolica / ipotesi', en: 'Symbolic Tradition / Hypothesis', es: 'Tradicion simbolica / hipotesis' }
+    tradition: { it: 'Tradizione simbolica / ipotesi', en: 'Symbolic Tradition / Hypothesis', es: 'Tradicion simbolica / hipotesis' },
+    meditation: { it: 'Tradizione / meditazione sonora', en: 'Traditional / Sound Meditation', es: 'Tradicion / meditacion sonora' },
+    preliminary: { it: 'Evidenza preliminare', en: 'Preliminary Evidence', es: 'Evidencia preliminar' }
   };
 
   async function load(name) {

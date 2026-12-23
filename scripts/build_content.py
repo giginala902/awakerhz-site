@@ -31,8 +31,8 @@ def check_copy():
             for token in FORBIDDEN:
                 if token in c["author"]:
                     bad.append(f"{c['id']}.author: {token}")
-    if len(CARDS) != 50:
-        bad.append(f"expected 50 cards, got {len(CARDS)}")
+    if len(CARDS) != 65:
+        bad.append(f"expected 65 cards, got {len(CARDS)}")
     if len(set(ids)) != len(ids):
         bad.append("duplicate ids")
     missing_photo = [i for i in ids if not os.path.isfile(os.path.join(IMG, i + ".jpg"))]
@@ -118,6 +118,22 @@ def main():
 
     dump("frequencies.json", {
         "sections": groups("frequencies", [
+            ("solfeggio", {
+                "title": {"it": "Frequenze Solfeggio e Hz", "en": "Solfeggio and Hz frequencies", "es": "Frecuencias Solfeggio y Hz"},
+                "intro": {
+                    "it": "Dieci frequenze classiche, da 174 a 963 Hz, con associazioni tradizionali, uso di ascolto e cautele. Sono pratiche di meditazione sonora, senza promesse mediche.",
+                    "en": "Ten classic frequencies, from 174 to 963 Hz, with traditional associations, listening use and cautions. They are sound meditation practices, without medical promises.",
+                    "es": "Diez frecuencias clasicas, de 174 a 963 Hz, con asociaciones tradicionales, uso de escucha y precauciones. Son practicas de meditacion sonora, sin promesas medicas.",
+                },
+            }),
+            ("brainwaves", {
+                "title": {"it": "Bande cerebrali e binaurali", "en": "Brainwave and binaural bands", "es": "Bandas cerebrales y binaurales"},
+                "intro": {
+                    "it": "Delta, Theta, Alpha, Beta e Gamma: cosa indica ogni banda, come ascoltare in sicurezza e quale livello di evidenza dichiarare.",
+                    "en": "Delta, Theta, Alpha, Beta and Gamma: what each band refers to, how to listen safely, and which evidence level to state.",
+                    "es": "Delta, Theta, Alfa, Beta y Gamma: que indica cada banda, como escuchar con seguridad y que nivel de evidencia declarar.",
+                },
+            }),
             ("science", {
                 "title": {"it": "Scienza acustica", "en": "Acoustic science", "es": "Ciencia acustica"},
                 "intro": {
