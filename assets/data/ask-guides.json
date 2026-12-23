@@ -1,63 +1,177 @@
 {
   "ui": {
-    "eyebrow": { "en": "Local guide", "it": "Guida locale", "es": "Guia local" },
-    "title": { "en": "Ask AwakerHz", "it": "Chiedi AwakerHz", "es": "Pregunta AwakerHz" },
+    "eyebrow": {
+      "en": "Local guide",
+      "it": "Guida locale",
+      "es": "Guía local"
+    },
+    "title": {
+      "en": "Ask AwakerHz",
+      "it": "Chiedi ad AwakerHz",
+      "es": "Pregunta a AwakerHz"
+    },
     "sub": {
       "en": "Ask a short everyday question. Answers stay on this device and use only the verified cards already published on this site.",
-      "it": "Fai una domanda breve di tutti i giorni. Le risposte restano su questo dispositivo e usano solo le schede verificate gia pubblicate sul sito.",
-      "es": "Haz una pregunta breve de cada dia. Las respuestas se quedan en este dispositivo y usan solo las fichas verificadas ya publicadas en el sitio."
+      "it": "Fai una domanda breve di tutti i giorni. Le risposte restano su questo dispositivo e usano solo le schede verificate già pubblicate sul sito.",
+      "es": "Haz una pregunta breve de cada día. Las respuestas se quedan en este dispositivo y usan solo las fichas verificadas ya publicadas en el sitio."
     },
     "placeholder": {
       "en": "Type a question, for example I have a headache",
       "it": "Scrivi una domanda, per esempio Ho mal di testa",
       "es": "Escribe una pregunta, por ejemplo Tengo dolor de cabeza"
     },
-    "submit": { "en": "Ask", "it": "Chiedi", "es": "Preguntar" },
-    "chipsLabel": { "en": "Quick examples", "it": "Esempi rapidi", "es": "Ejemplos rapidos" },
-    "steps": { "en": "Try right now", "it": "Da provare subito", "es": "Para probar ahora" },
-    "cautions": { "en": "Cautions / What to avoid", "it": "Cautele / Cosa evitare", "es": "Precauciones / Que evitar" },
-    "flags": { "en": "Red flags: when to seek medical care", "it": "Segnali di allarme: quando cercare assistenza medica", "es": "Senales de alarma: cuando buscar atencion medica" },
-    "related": { "en": "Related cards on this site", "it": "Schede collegate su questo sito", "es": "Fichas relacionadas en este sitio" },
-    "cards": { "en": "Matching site cards", "it": "Schede del sito corrispondenti", "es": "Fichas del sitio coincidentes" },
-    "open": { "en": "Open card", "it": "Apri scheda", "es": "Abrir ficha" },
-    "usage": { "en": "Practical use", "it": "Uso pratico", "es": "Uso practico" },
-    "fallbackTitle": { "en": "No verified match", "it": "Nessuna corrispondenza verificata", "es": "Sin coincidencia verificada" },
+    "submit": {
+      "en": "Ask",
+      "it": "Chiedi",
+      "es": "Preguntar"
+    },
+    "chipsLabel": {
+      "en": "Quick examples",
+      "it": "Esempi rapidi",
+      "es": "Ejemplos rápidos"
+    },
+    "steps": {
+      "en": "Try right now",
+      "it": "Da provare subito",
+      "es": "Para probar ahora"
+    },
+    "cautions": {
+      "en": "Cautions / What to avoid",
+      "it": "Cautele / Cosa evitare",
+      "es": "Precauciones / Qué evitar"
+    },
+    "flags": {
+      "en": "Red flags: when to seek medical care",
+      "it": "Segnali di allarme: quando cercare assistenza medica",
+      "es": "Señales de alarma: cuando buscar atención médica"
+    },
+    "related": {
+      "en": "Related cards on this site",
+      "it": "Schede collegate su questo sito",
+      "es": "Fichas relacionadas en este sitio"
+    },
+    "cards": {
+      "en": "Matching site cards",
+      "it": "Schede del sito corrispondenti",
+      "es": "Fichas del sitio coincidentes"
+    },
+    "open": {
+      "en": "Open card",
+      "it": "Apri scheda",
+      "es": "Abrir ficha"
+    },
+    "usage": {
+      "en": "Practical use",
+      "it": "Uso pratico",
+      "es": "Uso práctico"
+    },
+    "fallbackTitle": {
+      "en": "No verified match",
+      "it": "Nessuna corrispondenza verificata",
+      "es": "Sin coincidencia verificada"
+    },
     "fallback": {
       "en": "This local guide has no verified answer for that wording. Try one of the example chips, or name a food, protocol, or topic already covered on the site, such as garlic, caffeine, sleep, or 40 Hz.",
-      "it": "Questa guida locale non ha una risposta verificata per quella formulazione. Prova uno degli esempi rapidi, oppure nomina un cibo, un protocollo o un tema gia presente sul sito, come aglio, caffeina, sonno o 40 Hz.",
-      "es": "Esta guia local no tiene una respuesta verificada para esa formulacion. Prueba uno de los ejemplos rapidos, o nombra un alimento, un protocolo o un tema ya presente en el sitio, como ajo, cafeina, sueno o 40 Hz."
+      "it": "Questa guida locale non ha una risposta verificata per quella formulazione. Prova uno degli esempi rapidi, oppure nomina un cibo, un protocollo o un tema già presente sul sito, come aglio, caffeina, sonno o 40 Hz.",
+      "es": "Esta guía local no tiene una respuesta verificada para esa formulación. Prueba uno de los ejemplos rápidos, o nombra un alimento, un protocolo o un tema ya presente en el sitio, como ajo, cafeína, sueño o 40 Hz."
     },
-    "disclaimerTitle": { "en": "Medical disclaimer", "it": "Avvertenza medica", "es": "Aviso medico" },
+    "disclaimerTitle": {
+      "en": "Medical disclaimer",
+      "it": "Avvertenza medica",
+      "es": "Aviso médico"
+    },
     "disclaimer": {
       "en": "This page offers general educational information from the AwakerHz cards. It is not a medical diagnosis or treatment, and it does not replace care from a qualified clinician. If symptoms are severe, sudden, or worrying, seek medical care.",
-      "it": "Questa pagina offre informazioni educative generali tratte dalle schede AwakerHz. Non e una diagnosi ne un trattamento medico e non sostituisce il parere di un clinico qualificato. Se i sintomi sono gravi, improvvisi o preoccupanti, cerca assistenza medica.",
-      "es": "Esta pagina ofrece informacion educativa general tomada de las fichas de AwakerHz. No es un diagnostico ni un tratamiento medico y no sustituye la atencion de un clinico cualificado. Si los sintomas son graves, repentinos o preocupantes, busca atencion medica."
+      "it": "Questa pagina offre informazioni educative generali tratte dalle schede AwakerHz. Non è una diagnosi né un trattamento medico e non sostituisce il parere di un clinico qualificato. Se i sintomi sono gravi, improvvisi o preoccupanti, cerca assistenza medica.",
+      "es": "Esta página ofrece información educativa general tomada de las fichas de AwakerHz. No es un diagnóstico ni un tratamiento médico y no sustituye la atención de un clínico cualificado. Si los síntomas son graves, repentinos o preocupantes, busca atención médica."
     },
-    "empty": { "en": "Write a question or choose an example.", "it": "Scrivi una domanda o scegli un esempio.", "es": "Escribe una pregunta o elige un ejemplo." }
+    "empty": {
+      "en": "Write a question or choose an example.",
+      "it": "Scrivi una domanda o scegli un esempio.",
+      "es": "Escribe una pregunta o elige un ejemplo."
+    }
   },
   "chips": [
-    { "en": "I have a headache", "it": "Ho mal di testa", "es": "Tengo dolor de cabeza" },
-    { "en": "I can't sleep", "it": "Non riesco a dormire", "es": "No puedo dormir" },
-    { "en": "I feel stressed / anxious", "it": "Mi sento stressato / in ansia", "es": "Me siento estresado / ansioso" },
-    { "en": "Low focus / brain fog", "it": "Poca concentrazione / mente annebbiata", "es": "Poco enfoque / mente nublada" },
-    { "en": "Bloating / slow digestion", "it": "Gonfiore / digestione lenta", "es": "Hinchazon / digestion lenta" },
-    { "en": "Afternoon energy crash", "it": "Calo di energia nel pomeriggio", "es": "Bajon de energia por la tarde" },
-    { "en": "Eye strain / screens", "it": "Affaticamento occhi / schermi", "es": "Fatiga visual / pantallas" },
-    { "en": "Neck & back tension", "it": "Tensione a collo e schiena", "es": "Tension de cuello y espalda" }
+    {
+      "en": "I have a headache",
+      "it": "Ho mal di testa",
+      "es": "Tengo dolor de cabeza"
+    },
+    {
+      "en": "I can't sleep",
+      "it": "Non riesco a dormire",
+      "es": "No puedo dormir"
+    },
+    {
+      "en": "I feel stressed / anxious",
+      "it": "Mi sento stressato / in ansia",
+      "es": "Me siento estresado / ansioso"
+    },
+    {
+      "en": "Low focus / brain fog",
+      "it": "Poca concentrazione / mente annebbiata",
+      "es": "Poco enfoque / mente nublada"
+    },
+    {
+      "en": "Bloating / slow digestion",
+      "it": "Gonfiore / digestione lenta",
+      "es": "Hinchazón / digestión lenta"
+    },
+    {
+      "en": "Afternoon energy crash",
+      "it": "Calo di energia nel pomeriggio",
+      "es": "Bajón de energía por la tarde"
+    },
+    {
+      "en": "Eye strain / screens",
+      "it": "Affaticamento occhi / schermi",
+      "es": "Fatiga visual / pantallas"
+    },
+    {
+      "en": "Neck & back tension",
+      "it": "Tensione a collo e schiena",
+      "es": "Tensión de cuello y espalda"
+    }
   ],
   "topics": [
     {
       "id": "headache",
       "keywords": {
-        "en": ["headache", "head ache", "migraine", "head pain", "pain in my head", "throbbing head"],
-        "it": ["mal di testa", "mal testa", "cefalea", "emicrania", "testa che fa male", "dolore alla testa", "mal di testa forte"],
-        "es": ["dolor de cabeza", "dolor cabeza", "cefalea", "migrana", "jaqueca", "me duele la cabeza"]
+        "en": [
+          "headache",
+          "head ache",
+          "migraine",
+          "head pain",
+          "pain in my head",
+          "throbbing head"
+        ],
+        "it": [
+          "mal di testa",
+          "mal testa",
+          "cefalea",
+          "emicrania",
+          "testa che fa male",
+          "dolore alla testa",
+          "mal di testa forte"
+        ],
+        "es": [
+          "dolor de cabeza",
+          "dolor cabeza",
+          "cefalea",
+          "migrana",
+          "jaqueca",
+          "me duele la cabeza"
+        ]
       },
-      "title": { "en": "Headache", "it": "Mal di testa", "es": "Dolor de cabeza" },
+      "title": {
+        "en": "Headache",
+        "it": "Mal di testa",
+        "es": "Dolor de cabeza"
+      },
       "blurb": {
         "en": "A common headache often eases with water, a quieter room, and a short rest. Sudden or unusual pain needs medical care.",
-        "it": "Un mal di testa comune spesso si attenua con acqua, una stanza piu quieta e un breve riposo. Un dolore improvviso o insolito richiede assistenza medica.",
-        "es": "Un dolor de cabeza comun suele aliviarse con agua, una habitacion mas quieta y un descanso breve. Un dolor subito o insolito necesita atencion medica."
+        "it": "Un mal di testa comune spesso si attenua con acqua, una stanza più quieta e un breve riposo. Un dolore improvviso o insolito richiede assistenza medica.",
+        "es": "Un dolor de cabeza común suele aliviarse con agua, una habitación más quieta y un descanso breve. Un dolor súbito o insólito necesita atención médica."
       },
       "steps": {
         "en": [
@@ -70,13 +184,13 @@
           "Bevi un bicchiere d'acqua e mangia se hai saltato un pasto.",
           "Siediti o sdraiati per 20 minuti in una stanza quieta e poco illuminata.",
           "Rilassa mandibola, collo e spalle, e allontana lo sguardo dagli schermi luminosi.",
-          "Annota sonno recente, caffeina, stress e tempo davanti allo schermo, cosi un fattore ripetuto e piu facile da riconoscere."
+          "Annota sonno recente, caffeina, stress e tempo davanti allo schermo, così un fattore ripetuto è più facile da riconoscere."
         ],
         "es": [
           "Bebe un vaso de agua y come si te saltaste una comida.",
-          "Sientate o tumbate 20 minutos en una habitacion quieta y con poca luz.",
-          "Relaja mandibula, cuello y hombros, y aparta la vista de las pantallas brillantes.",
-          "Anota el sueno reciente, la cafeina, el estres y el tiempo de pantalla para reconocer un desencadenante repetido."
+          "Siéntate o túmbate 20 minutos en una habitación quieta y con poca luz.",
+          "Relaja mandíbula, cuello y hombros, y aparta la vista de las pantallas brillantes.",
+          "Anota el sueño reciente, la cafeína, el estrés y el tiempo de pantalla para reconocer un desencadenante repetido."
         ]
       },
       "cautions": {
@@ -87,13 +201,13 @@
         ],
         "it": [
           "Non trattare un mal di testa nuovo o forte come un problema di routine.",
-          "Evita di aggiungere caffeina o piu prodotti antidolorifici senza un parere professionale.",
+          "Evita di aggiungere caffeina o più prodotti antidolorifici senza un parere professionale.",
           "Non guidare e non usare macchinari se vista, equilibrio o vigilanza sono alterati."
         ],
         "es": [
           "No trates un dolor de cabeza nuevo o fuerte como un problema rutinario.",
-          "Evita sumar cafeina o varios productos para el dolor sin consejo profesional.",
-          "No conduzcas ni uses maquinaria si la vista, el equilibrio o la alerta estan afectados."
+          "Evita sumar cafeína o varios productos para el dolor sin consejo profesional.",
+          "No conduzcas ni uses maquinaria si la vista, el equilibrio o la alerta están afectados."
         ]
       },
       "redFlags": {
@@ -103,35 +217,73 @@
           "Vision changes, speech difficulty, weakness, or numbness."
         ],
         "it": [
-          "Esordio improvviso e forte, oppure il mal di testa piu forte della vita.",
+          "Esordio improvviso e forte, oppure il mal di testa più forte della vita.",
           "Febbre, collo rigido, confusione, svenimento o un trauma cranico recente.",
-          "Cambi della vista, difficolta a parlare, debolezza o formicolio."
+          "Cambi della vista, difficoltà a parlare, debolezza o formicolio."
         ],
         "es": [
-          "Inicio subito e intenso, o el peor dolor de cabeza de tu vida.",
-          "Fiebre, rigidez de nuca, confusion, desmayo o un golpe reciente en la cabeza.",
-          "Cambios de vision, dificultad para hablar, debilidad u hormigueo."
+          "Inicio súbito e intenso, o el peor dolor de cabeza de tu vida.",
+          "Fiebre, rigidez de nuca, confusión, desmayo o un golpe reciente en la cabeza.",
+          "Cambios de visión, dificultad para hablar, debilidad u hormigueo."
         ]
       },
       "related": [
-        { "source": "food", "id": "h-sigh" },
-        { "source": "food", "id": "h-caffeine" },
-        { "source": "sleep", "id": "sf-lux" },
-        { "source": "books", "id": "sleep" }
+        {
+          "source": "food",
+          "id": "h-sigh"
+        },
+        {
+          "source": "food",
+          "id": "h-caffeine"
+        },
+        {
+          "source": "sleep",
+          "id": "sf-lux"
+        },
+        {
+          "source": "books",
+          "id": "sleep"
+        }
       ]
     },
     {
       "id": "insomnia",
       "keywords": {
-        "en": ["can't sleep", "cannot sleep", "insomnia", "sleepless", "trouble sleeping", "awake at night", "can't fall asleep"],
-        "it": ["non riesco a dormire", "non dormo", "insonnia", "non mi addormento", "sveglio di notte", "dormire male"],
-        "es": ["no puedo dormir", "no duermo", "insomnio", "no me duermo", "despierto de noche", "dormir mal"]
+        "en": [
+          "can't sleep",
+          "cannot sleep",
+          "insomnia",
+          "sleepless",
+          "trouble sleeping",
+          "awake at night",
+          "can't fall asleep"
+        ],
+        "it": [
+          "non riesco a dormire",
+          "non dormo",
+          "insonnia",
+          "non mi addormento",
+          "sveglio di notte",
+          "dormire male"
+        ],
+        "es": [
+          "no puedo dormir",
+          "no duermo",
+          "insomnio",
+          "no me duermo",
+          "despierto de noche",
+          "dormir mal"
+        ]
       },
-      "title": { "en": "Trouble sleeping", "it": "Difficolta a dormire", "es": "Dificultad para dormir" },
+      "title": {
+        "en": "Trouble sleeping",
+        "it": "Difficoltà a dormire",
+        "es": "Dificultad para dormir"
+      },
       "blurb": {
         "en": "Sleep usually improves when evening light, caffeine timing, and room temperature stay consistent.",
         "it": "Il sonno di solito migliora quando luce serale, orario della caffeina e temperatura della stanza restano costanti.",
-        "es": "El sueno suele mejorar cuando la luz nocturna, el horario de la cafeina y la temperatura de la habitacion se mantienen constantes."
+        "es": "El sueño suele mejorar cuando la luz nocturna, el horario de la cafeína y la temperatura de la habitación se mantienen constantes."
       },
       "steps": {
         "en": [
@@ -147,10 +299,10 @@
           "Mantieni un orario di risveglio regolare, anche dopo una notte breve."
         ],
         "es": [
-          "Deja la cafeina desde primera hora de la tarde y baja las pantallas brillantes en la ultima hora antes de dormir.",
-          "Mantén la habitacion fresca, oscura y silenciosa.",
-          "Si tras unos 20 minutos sigues despierto, levantate un momento y vuelve cuando llegue el sueno.",
-          "Mantén una hora regular para despertar, incluso despues de una noche corta."
+          "Deja la cafeína desde primera hora de la tarde y baja las pantallas brillantes en la última hora antes de dormir.",
+          "Mantén la habitación fresca, oscura y silenciosa.",
+          "Si tras unos 20 minutos sigues despierto, levántate un momento y vuelve cuando llegue el sueño.",
+          "Mantén una hora regular para despertar, incluso después de una noche corta."
         ]
       },
       "cautions": {
@@ -160,14 +312,14 @@
           "Do not drive if you are severely sleep deprived."
         ],
         "it": [
-          "Non usare l'alcol come aiuto per dormire. Piu tardi frammenta il sonno.",
+          "Non usare l'alcol come aiuto per dormire. Più tardi frammenta il sonno.",
           "Evita pasti tardivi e pesanti e la luce forte vicina all'ora di dormire.",
-          "Non guidare se la privazione di sonno e grave."
+          "Non guidare se la privazione di sonno è grave."
         ],
         "es": [
-          "No uses el alcohol como ayuda para dormir. Mas tarde fragmenta el sueno.",
-          "Evita comidas tardias y pesadas y la luz fuerte cerca de la hora de dormir.",
-          "No conduzcas si la falta de sueno es grave."
+          "No uses el alcohol como ayuda para dormir. Más tarde fragmenta el sueño.",
+          "Evita comidas tardías y pesadas y la luz fuerte cerca de la hora de dormir.",
+          "No conduzcas si la falta de sueño es grave."
         ]
       },
       "redFlags": {
@@ -179,33 +331,75 @@
         "it": [
           "Russamento forte con boccheggiamento, o pause del respiro durante il sonno.",
           "Dolore al petto, mancanza di fiato grave o pensieri di farsi del male.",
-          "Insonnia che dura settimane con difficolta di giorno, o confusione improvvisa di notte."
+          "Insonnia che dura settimane con difficoltà di giorno, o confusione improvvisa di notte."
         ],
         "es": [
-          "Ronquido fuerte con jadeo, o pausas de la respiracion durante el sueno.",
-          "Dolor de pecho, falta de aire grave o pensamientos de hacerse dano.",
-          "Insomnio de varias semanas con dificultad diurna, o confusion repentina por la noche."
+          "Ronquido fuerte con jadeo, o pausas de la respiración durante el sueño.",
+          "Dolor de pecho, falta de aire grave o pensamientos de hacerse daño.",
+          "Insomnio de varias semanas con dificultad diurna, o confusión repentina por la noche."
         ]
       },
       "related": [
-        { "source": "sleep", "id": "sf-temp" },
-        { "source": "sleep", "id": "sf-lux" },
-        { "source": "food", "id": "h-caffeine" },
-        { "source": "books", "id": "sleep" }
+        {
+          "source": "sleep",
+          "id": "sf-temp"
+        },
+        {
+          "source": "sleep",
+          "id": "sf-lux"
+        },
+        {
+          "source": "food",
+          "id": "h-caffeine"
+        },
+        {
+          "source": "books",
+          "id": "sleep"
+        }
       ]
     },
     {
       "id": "stress",
       "keywords": {
-        "en": ["stressed", "stress", "anxious", "anxiety", "panic", "nervous", "overwhelmed", "worried"],
-        "it": ["stressato", "stress", "ansia", "ansioso", "agitato", "nervoso", "preoccupato", "in ansia"],
-        "es": ["estresado", "estres", "ansioso", "ansiedad", "nervioso", "agobiado", "preocupado"]
+        "en": [
+          "stressed",
+          "stress",
+          "anxious",
+          "anxiety",
+          "panic",
+          "nervous",
+          "overwhelmed",
+          "worried"
+        ],
+        "it": [
+          "stressato",
+          "stress",
+          "ansia",
+          "ansioso",
+          "agitato",
+          "nervoso",
+          "preoccupato",
+          "in ansia"
+        ],
+        "es": [
+          "estresado",
+          "estres",
+          "ansioso",
+          "ansiedad",
+          "nervioso",
+          "agobiado",
+          "preocupado"
+        ]
       },
-      "title": { "en": "Stress or anxiety", "it": "Stress o ansia", "es": "Estres o ansiedad" },
+      "title": {
+        "en": "Stress or anxiety",
+        "it": "Stress o ansia",
+        "es": "Estrés o ansiedad"
+      },
       "blurb": {
         "en": "A slower exhale can lower physical tension quickly. Ongoing anxiety still deserves proper support.",
-        "it": "Un'espirazione piu lenta puo ridurre in fretta la tensione fisica. Un'ansia che continua merita comunque un supporto adeguato.",
-        "es": "Una exhalacion mas lenta puede bajar pronto la tension fisica. Una ansiedad que continua merece igualmente un apoyo adecuado."
+        "it": "Un'espirazione più lenta può ridurre in fretta la tensione fisica. Un'ansia che continua merita comunque un supporto adeguato.",
+        "es": "Una exhalación más lenta puede bajar pronto la tensión física. Una ansiedad que continúa merece igualmente un apoyo adecuado."
       },
       "steps": {
         "en": [
@@ -215,15 +409,15 @@
           "Name one next task only, and postpone the rest until the body settles."
         ],
         "it": [
-          "Siediti con entrambi i piedi a terra e fai un'espirazione piu lunga dell'inspirazione per 3 o 5 minuti.",
+          "Siediti con entrambi i piedi a terra e fai un'espirazione più lunga dell'inspirazione per 3 o 5 minuti.",
           "Prova una doppia inspirazione dal naso, poi un'espirazione lenta e completa dalla bocca.",
           "Esci o cammina per qualche minuto se la stanza sembra stretta.",
-          "Scegli un solo compito successivo e rimanda il resto finche il corpo si calma."
+          "Scegli un solo compito successivo e rimanda il resto finché il corpo si calma."
         ],
         "es": [
-          "Sientate con ambos pies en el suelo y haz una exhalacion mas larga que la inhalacion durante 3 a 5 minutos.",
-          "Prueba una doble inhalacion por la nariz y luego una exhalacion lenta y completa por la boca.",
-          "Sal o camina unos minutos si la habitacion se siente estrecha.",
+          "Siéntate con ambos pies en el suelo y haz una exhalación más larga que la inhalación durante 3 a 5 minutos.",
+          "Prueba una doble inhalación por la nariz y luego una exhalación lenta y completa por la boca.",
+          "Sal o camina unos minutos si la habitación se siente estrecha.",
           "Elige una sola tarea siguiente y aplaza el resto hasta que el cuerpo se calme."
         ]
       },
@@ -236,12 +430,12 @@
         "it": [
           "Non forzare il respiro. Fermati se compare vertigine.",
           "Evita caffeina extra o alcol per attenuare l'ansia.",
-          "Questa pagina non e un servizio di crisi."
+          "Questa pagina non è un servizio di crisi."
         ],
         "es": [
-          "No fuerces la respiracion. Detente si aparece mareo.",
-          "Evita cafeina extra o alcohol para atenuar la ansiedad.",
-          "Esta pagina no es un servicio de crisis."
+          "No fuerces la respiración. Detente si aparece mareo.",
+          "Evita cafeína extra o alcohol para atenuar la ansiedad.",
+          "Esta página no es un servicio de crisis."
         ]
       },
       "redFlags": {
@@ -257,29 +451,68 @@
         ],
         "es": [
           "Dolor de pecho, desmayo o falta de aire grave.",
-          "Pensamientos de suicidio o de hacerse dano, o sentir que no puedes mantenerte a salvo.",
-          "Panico con confusion, o sintomas que no se alivian y vuelven a menudo."
+          "Pensamientos de suicidio o de hacerse daño, o sentir que no puedes mantenerte a salvo.",
+          "Pánico con confusión, o síntomas que no se alivian y vuelven a menudo."
         ]
       },
       "related": [
-        { "source": "food", "id": "h-sigh" },
-        { "source": "food", "id": "h-humming" },
-        { "source": "frequencies", "id": "f-vagal" },
-        { "source": "books", "id": "breath" }
+        {
+          "source": "food",
+          "id": "h-sigh"
+        },
+        {
+          "source": "food",
+          "id": "h-humming"
+        },
+        {
+          "source": "frequencies",
+          "id": "f-vagal"
+        },
+        {
+          "source": "books",
+          "id": "breath"
+        }
       ]
     },
     {
       "id": "focus",
       "keywords": {
-        "en": ["brain fog", "low focus", "can't focus", "cannot focus", "concentration", "foggy", "distracted", "unfocused"],
-        "it": ["mente annebbiata", "poca concentrazione", "non riesco a concentrarmi", "nebbia mentale", "distratto", "concentrazione"],
-        "es": ["mente nublada", "poco enfoque", "no puedo concentrarme", "niebla mental", "distraido", "concentracion"]
+        "en": [
+          "brain fog",
+          "low focus",
+          "can't focus",
+          "cannot focus",
+          "concentration",
+          "foggy",
+          "distracted",
+          "unfocused"
+        ],
+        "it": [
+          "mente annebbiata",
+          "poca concentrazione",
+          "non riesco a concentrarmi",
+          "nebbia mentale",
+          "distratto",
+          "concentrazione"
+        ],
+        "es": [
+          "mente nublada",
+          "poco enfoque",
+          "no puedo concentrarme",
+          "niebla mental",
+          "distraido",
+          "concentracion"
+        ]
       },
-      "title": { "en": "Low focus or brain fog", "it": "Poca concentrazione o mente annebbiata", "es": "Poco enfoque o mente nublada" },
+      "title": {
+        "en": "Low focus or brain fog",
+        "it": "Poca concentrazione o mente annebbiata",
+        "es": "Poco enfoque o mente nublada"
+      },
       "blurb": {
         "en": "Focus often returns when sleep debt, interruptions, and one clear task are handled first.",
         "it": "La concentrazione spesso torna quando prima si affrontano debito di sonno, interruzioni e un solo compito chiaro.",
-        "es": "El enfoque suele volver cuando primero se atienden la falta de sueno, las interrupciones y una sola tarea clara."
+        "es": "El enfoque suele volver cuando primero se atienden la falta de sueño, las interrupciones y una sola tarea clara."
       },
       "steps": {
         "en": [
@@ -295,10 +528,10 @@
           "Se la nebbia segue una notte breve, proteggi la prossima finestra di sonno prima di aggiungere altri stimoli."
         ],
         "es": [
-          "Bebe agua, come si tienes hambre y levantate dos minutos.",
+          "Bebe agua, come si tienes hambre y levántate dos minutos.",
           "Silencia las notificaciones y trabaja en una sola tarea durante un bloque breve.",
           "Mira un punto lejano durante 20 segundos y luego vuelve a la tarea.",
-          "Si la niebla sigue a una noche corta, protege la siguiente ventana de sueno antes de anadir mas estimulos."
+          "Si la niebla sigue a una noche corta, protege la siguiente ventana de sueño antes de añadir más estímulos."
         ]
       },
       "cautions": {
@@ -310,12 +543,12 @@
         "it": [
           "Non continuare ad aggiungere caffeina a fine giornata per superare la nebbia.",
           "Evita di cambiare compito ogni pochi minuti.",
-          "Una confusione improvvisa non e una comune mente annebbiata."
+          "Una confusione improvvisa non è una comune mente annebbiata."
         ],
         "es": [
-          "No sigas anadiendo cafeina al final del dia para atravesar la niebla.",
+          "No sigas añadiendo cafeína al final del día para atravesar la niebla.",
           "Evita cambiar de tarea cada pocos minutos.",
-          "Una confusion repentina no es una mente nublada comun."
+          "Una confusión repentina no es una mente nublada común."
         ]
       },
       "redFlags": {
@@ -325,35 +558,73 @@
           "Fog that appears suddenly with fever or a stiff neck."
         ],
         "it": [
-          "Confusione improvvisa, difficolta a parlare, debolezza o un mal di testa forte.",
+          "Confusione improvvisa, difficoltà a parlare, debolezza o un mal di testa forte.",
           "Svenimento, dolore al petto o un trauma cranico.",
           "Nebbia che compare all'improvviso con febbre o collo rigido."
         ],
         "es": [
-          "Confusion repentina, dificultad para hablar, debilidad o un dolor de cabeza fuerte.",
+          "Confusión repentina, dificultad para hablar, debilidad o un dolor de cabeza fuerte.",
           "Desmayo, dolor de pecho o un golpe en la cabeza.",
           "Niebla que aparece de pronto con fiebre o rigidez de nuca."
         ]
       },
       "related": [
-        { "source": "focus", "id": "sf-ultradian" },
-        { "source": "focus", "id": "sf-residue" },
-        { "source": "focus", "id": "sf-panoramic" },
-        { "source": "books", "id": "focus" }
+        {
+          "source": "focus",
+          "id": "sf-ultradian"
+        },
+        {
+          "source": "focus",
+          "id": "sf-residue"
+        },
+        {
+          "source": "focus",
+          "id": "sf-panoramic"
+        },
+        {
+          "source": "books",
+          "id": "focus"
+        }
       ]
     },
     {
       "id": "digestion",
       "keywords": {
-        "en": ["bloating", "bloated", "slow digestion", "indigestion", "gas", "stomach heavy", "digestive"],
-        "it": ["gonfiore", "gonfio", "digestione lenta", "indigestione", "pancia gonfia", "digestione"],
-        "es": ["hinchazon", "hinchado", "digestion lenta", "indigestion", "gases", "digestion"]
+        "en": [
+          "bloating",
+          "bloated",
+          "slow digestion",
+          "indigestion",
+          "gas",
+          "stomach heavy",
+          "digestive"
+        ],
+        "it": [
+          "gonfiore",
+          "gonfio",
+          "digestione lenta",
+          "indigestione",
+          "pancia gonfia",
+          "digestione"
+        ],
+        "es": [
+          "hinchazon",
+          "hinchado",
+          "digestion lenta",
+          "indigestion",
+          "gases",
+          "digestion"
+        ]
       },
-      "title": { "en": "Bloating or slow digestion", "it": "Gonfiore o digestione lenta", "es": "Hinchazon o digestion lenta" },
+      "title": {
+        "en": "Bloating or slow digestion",
+        "it": "Gonfiore o digestione lenta",
+        "es": "Hinchazón o digestión lenta"
+      },
       "blurb": {
         "en": "A short walk after eating and a simpler meal often help more than adding several new foods at once.",
-        "it": "Una camminata breve dopo mangiato e un pasto piu semplice spesso aiutano piu che aggiungere tanti cibi nuovi insieme.",
-        "es": "Una caminata breve despues de comer y una comida mas simple suelen ayudar mas que anadir varios alimentos nuevos a la vez."
+        "it": "Una camminata breve dopo mangiato e un pasto più semplice spesso aiutano più che aggiungere tanti cibi nuovi insieme.",
+        "es": "Una caminata breve después de comer y una comida más simple suelen ayudar más que añadir varios alimentos nuevos a la vez."
       },
       "steps": {
         "en": [
@@ -365,14 +636,14 @@
         "it": [
           "Cammina con calma per 10 minuti dopo il pasto.",
           "Mangia lentamente e fermati prima di sentirti troppo pieno.",
-          "Scegli un piatto piu semplice al pasto successivo, con verdure e meno cibi ultraprocessati.",
+          "Scegli un piatto più semplice al pasto successivo, con verdure e meno cibi ultraprocessati.",
           "Annota se un cibo specifico, un pasto tardivo o le bevande gassate ripetono il gonfiore."
         ],
         "es": [
-          "Camina con calma 10 minutos despues de la comida.",
+          "Camina con calma 10 minutos después de la comida.",
           "Come despacio y para antes de sentirte demasiado lleno.",
-          "Elige un plato mas simple en la siguiente comida, con verduras y menos ultraprocesados.",
-          "Anota si un alimento concreto, una comida tardia o las bebidas con gas repiten la hinchazon."
+          "Elige un plato más simple en la siguiente comida, con verduras y menos ultraprocesados.",
+          "Anota si un alimento concreto, una comida tardía o las bebidas con gas repiten la hinchazón."
         ]
       },
       "cautions": {
@@ -382,14 +653,14 @@
           "Persistent pain is not the same as ordinary fullness."
         ],
         "it": [
-          "Non iniziare insieme piu integratori nuovi o diete restrittive.",
+          "Non iniziare insieme più integratori nuovi o diete restrittive.",
           "Evita di sdraiarti subito dopo un pasto abbondante.",
-          "Un dolore persistente non e la stessa cosa di una comune sazieta."
+          "Un dolore persistente non è la stessa cosa di una comune sazietà."
         ],
         "es": [
           "No empieces a la vez varios suplementos nuevos o dietas restrictivas.",
-          "Evita tumbarte justo despues de una comida abundante.",
-          "Un dolor persistente no es lo mismo que una saciedad comun."
+          "Evita tumbarte justo después de una comida abundante.",
+          "Un dolor persistente no es lo mismo que una saciedad común."
         ]
       },
       "redFlags": {
@@ -401,33 +672,76 @@
         "it": [
           "Dolore addominale forte, vomito con sangue o feci nere.",
           "Febbre, vomito persistente o addome gonfio e duro.",
-          "Calo di peso inspiegato, o gonfiore con difficolta a respirare."
+          "Calo di peso inspiegato, o gonfiore con difficoltà a respirare."
         ],
         "es": [
-          "Dolor abdominal fuerte, vomito con sangre o heces negras.",
-          "Fiebre, vomito persistente o abdomen hinchado y duro.",
-          "Perdida de peso inexplicada, o hinchazon con dificultad para respirar."
+          "Dolor abdominal fuerte, vómito con sangre o heces negras.",
+          "Fiebre, vómito persistente o abdomen hinchado y duro.",
+          "Pérdida de peso inexplicada, o hinchazón con dificultad para respirar."
         ]
       },
       "related": [
-        { "source": "food", "id": "h-walk" },
-        { "source": "food", "id": "h-fermented" },
-        { "source": "food", "id": "h-upf" },
-        { "source": "books", "id": "nutrition" }
+        {
+          "source": "food",
+          "id": "h-walk"
+        },
+        {
+          "source": "food",
+          "id": "h-fermented"
+        },
+        {
+          "source": "food",
+          "id": "h-upf"
+        },
+        {
+          "source": "books",
+          "id": "nutrition"
+        }
       ]
     },
     {
       "id": "crash",
       "keywords": {
-        "en": ["afternoon crash", "energy crash", "afternoon slump", "tired in the afternoon", "crash", "energy dip", "tired", "fatigue", "exhausted"],
-        "it": ["calo di energia", "calo pomeridiano", "stanco nel pomeriggio", "crollo di energia", "energia bassa", "stanco", "stanchezza", "stanca"],
-        "es": ["bajon de energia", "bajon por la tarde", "cansado por la tarde", "caida de energia", "cansado", "cansancio", "fatiga"]
+        "en": [
+          "afternoon crash",
+          "energy crash",
+          "afternoon slump",
+          "tired in the afternoon",
+          "crash",
+          "energy dip",
+          "tired",
+          "fatigue",
+          "exhausted"
+        ],
+        "it": [
+          "calo di energia",
+          "calo pomeridiano",
+          "stanco nel pomeriggio",
+          "crollo di energia",
+          "energia bassa",
+          "stanco",
+          "stanchezza",
+          "stanca"
+        ],
+        "es": [
+          "bajon de energia",
+          "bajon por la tarde",
+          "cansado por la tarde",
+          "caida de energia",
+          "cansado",
+          "cansancio",
+          "fatiga"
+        ]
       },
-      "title": { "en": "Afternoon energy crash", "it": "Calo di energia nel pomeriggio", "es": "Bajon de energia por la tarde" },
+      "title": {
+        "en": "Afternoon energy crash",
+        "it": "Calo di energia nel pomeriggio",
+        "es": "Bajón de energía por la tarde"
+      },
       "blurb": {
         "en": "An afternoon dip is common. Light, a short walk, and meal timing usually matter more than another strong coffee.",
-        "it": "Un calo pomeridiano e comune. Luce, una camminata breve e l'orario dei pasti di solito contano piu di un altro caffe forte.",
-        "es": "Un bajon por la tarde es comun. La luz, una caminata breve y el horario de las comidas suelen importar mas que otro cafe fuerte."
+        "it": "Un calo pomeridiano è comune. Luce, una camminata breve e l'orario dei pasti di solito contano più di un altro caffè forte.",
+        "es": "Un bajón por la tarde es común. La luz, una caminata breve y el horario de las comidas suelen importar más que otro café fuerte."
       },
       "steps": {
         "en": [
@@ -438,15 +752,15 @@
         ],
         "it": [
           "Prendi luce diurna e cammina per 5 o 10 minuti.",
-          "Bevi acqua e fai uno spuntino equilibrato se l'ultimo pasto e di qualche ora fa.",
+          "Bevi acqua e fai uno spuntino equilibrato se l'ultimo pasto è di qualche ora fa.",
           "Tieni l'eventuale caffeina nella prima parte della giornata, non come recupero tardivo.",
-          "Se i cali seguono bevande dolci o pasti raffinati abbondanti, prova un piatto piu stabile la volta successiva."
+          "Se i cali seguono bevande dolci o pasti raffinati abbondanti, prova un piatto più stabile la volta successiva."
         ],
         "es": [
           "Toma luz diurna y camina 5 a 10 minutos.",
-          "Bebe agua y toma un tentempie equilibrado si la ultima comida fue hace varias horas.",
-          "Deja la cafeina para la primera parte del dia, no como rescate tardio.",
-          "Si los bajones siguen a bebidas dulces o comidas refinadas abundantes, prueba un plato mas estable la proxima vez."
+          "Bebe agua y toma un tentempié equilibrado si la última comida fue hace varias horas.",
+          "Deja la cafeína para la primera parte del día, no como rescate tardío.",
+          "Si los bajones siguen a bebidas dulces o comidas refinadas abundantes, prueba un plato más estable la próxima vez."
         ]
       },
       "cautions": {
@@ -456,14 +770,14 @@
           "Sudden severe fatigue is not a routine afternoon dip."
         ],
         "it": [
-          "Non usare caffeina tardiva per coprire un calo se il sonno e gia breve.",
+          "Non usare caffeina tardiva per coprire un calo se il sonno è già breve.",
           "Evita una bevanda molto zuccherata come unica risposta.",
-          "Una stanchezza improvvisa e forte non e un comune calo pomeridiano."
+          "Una stanchezza improvvisa e forte non è un comune calo pomeridiano."
         ],
         "es": [
-          "No uses cafeina tardia para tapar un bajon si el sueno ya es corto.",
-          "Evita una bebida muy azucarada como unica respuesta.",
-          "Un cansancio subito e fuerte no es un bajon comun de la tarde."
+          "No uses cafeína tardía para tapar un bajón si el sueño ya es corto.",
+          "Evita una bebida muy azucarada como única respuesta.",
+          "Un cansancio súbito y fuerte no es un bajón común de la tarde."
         ]
       },
       "redFlags": {
@@ -475,33 +789,68 @@
         "it": [
           "Svenimento, dolore al petto, mancanza di fiato grave o confusione.",
           "Stanchezza con febbre, calo di peso inspiegato o sanguinamento.",
-          "Sonnolenza cosi forte da rendere pericoloso restare svegli alla guida."
+          "Sonnolenza così forte da rendere pericoloso restare svegli alla guida."
         ],
         "es": [
-          "Desmayo, dolor de pecho, falta de aire grave o confusion.",
-          "Cansancio con fiebre, perdida de peso inexplicada o sangrado.",
+          "Desmayo, dolor de pecho, falta de aire grave o confusión.",
+          "Cansancio con fiebre, pérdida de peso inexplicada o sangrado.",
           "Somnolencia tan fuerte que mantenerse despierto al volante no es seguro."
         ]
       },
       "related": [
-        { "source": "food", "id": "h-walk" },
-        { "source": "food", "id": "h-sugar" },
-        { "source": "food", "id": "h-sunlight" },
-        { "source": "food", "id": "h-caffeine" }
+        {
+          "source": "food",
+          "id": "h-walk"
+        },
+        {
+          "source": "food",
+          "id": "h-sugar"
+        },
+        {
+          "source": "food",
+          "id": "h-sunlight"
+        },
+        {
+          "source": "food",
+          "id": "h-caffeine"
+        }
       ]
     },
     {
       "id": "groggy",
       "keywords": {
-        "en": ["morning grogginess", "groggy", "hard to wake", "sleepy in the morning", "can't wake up", "morning fog"],
-        "it": ["intontito al mattino", "fatica a svegliarmi", "sonnolenza mattutina", "non riesco a svegliarmi", "groggy"],
-        "es": ["aturdido por la manana", "cuesta despertar", "somnolencia matutina", "no puedo despertar", "groggy"]
+        "en": [
+          "morning grogginess",
+          "groggy",
+          "hard to wake",
+          "sleepy in the morning",
+          "can't wake up",
+          "morning fog"
+        ],
+        "it": [
+          "intontito al mattino",
+          "fatica a svegliarmi",
+          "sonnolenza mattutina",
+          "non riesco a svegliarmi",
+          "groggy"
+        ],
+        "es": [
+          "aturdido por la manana",
+          "cuesta despertar",
+          "somnolencia matutina",
+          "no puedo despertar",
+          "groggy"
+        ]
       },
-      "title": { "en": "Morning grogginess", "it": "Intontimento al mattino", "es": "Aturdimiento por la manana" },
+      "title": {
+        "en": "Morning grogginess",
+        "it": "Intontimento al mattino",
+        "es": "Aturdimiento por la mañana"
+      },
       "blurb": {
         "en": "Morning fog often follows short sleep, late light, or a late caffeine or alcohol night.",
         "it": "La nebbia del mattino spesso segue un sonno breve, luce tardiva o una sera con caffeina o alcol.",
-        "es": "La niebla de la manana suele seguir a un sueno corto, luz tardia o una noche con cafeina o alcohol."
+        "es": "La niebla de la mañana suele seguir a un sueño corto, luz tardía o una noche con cafeína o alcohol."
       },
       "steps": {
         "en": [
@@ -517,10 +866,10 @@
           "Rivedi luce serale, caffeina e alcol della sera prima."
         ],
         "es": [
-          "Toma luz exterior en la primera hora despues de despertar.",
+          "Toma luz exterior en la primera hora después de despertar.",
           "Bebe agua y mantén estable la hora de despertar.",
-          "Muevete unos minutos en lugar de quedarte en una habitacion oscura.",
-          "Revisa la luz nocturna, la cafeina y el alcohol de la noche anterior."
+          "Muévete unos minutos en lugar de quedarte en una habitación oscura.",
+          "Revisa la luz nocturna, la cafeína y el alcohol de la noche anterior."
         ]
       },
       "cautions": {
@@ -531,13 +880,13 @@
         ],
         "it": [
           "Non fissare il sole.",
-          "Evita di guidare finche non ti senti del tutto vigile.",
-          "Non rispondere alla nebbia del mattino con caffeina tardiva ripetuta se le notti sono gia brevi."
+          "Evita di guidare finché non ti senti del tutto vigile.",
+          "Non rispondere alla nebbia del mattino con caffeina tardiva ripetuta se le notti sono già brevi."
         ],
         "es": [
           "No mires fijamente al sol.",
           "Evita conducir hasta sentirte del todo alerta.",
-          "No respondas a la niebla matutina con cafeina tardia repetida si las noches ya son cortas."
+          "No respondas a la niebla matutina con cafeína tardía repetida si las noches ya son cortas."
         ]
       },
       "redFlags": {
@@ -552,26 +901,63 @@
           "Debolezza nuova, cambio della parola o perdita della vista al mattino."
         ],
         "es": [
-          "Confusion, desmayo, dolor de pecho o un dolor de cabeza fuerte al despertar.",
-          "Jadeo o pausas de respiracion durante el sueno, referidas por otra persona.",
-          "Debilidad nueva, cambio del habla o perdida de vision por la manana."
+          "Confusión, desmayo, dolor de pecho o un dolor de cabeza fuerte al despertar.",
+          "Jadeo o pausas de respiración durante el sueño, referidas por otra persona.",
+          "Debilidad nueva, cambio del habla o pérdida de visión por la mañana."
         ]
       },
       "related": [
-        { "source": "food", "id": "h-sunlight" },
-        { "source": "sleep", "id": "sf-lux" },
-        { "source": "food", "id": "h-alcohol" },
-        { "source": "books", "id": "sleep" }
+        {
+          "source": "food",
+          "id": "h-sunlight"
+        },
+        {
+          "source": "sleep",
+          "id": "sf-lux"
+        },
+        {
+          "source": "food",
+          "id": "h-alcohol"
+        },
+        {
+          "source": "books",
+          "id": "sleep"
+        }
       ]
     },
     {
       "id": "eyes",
       "keywords": {
-        "en": ["eye strain", "eyes hurt", "screen fatigue", "tired eyes", "screens", "computer eyes", "dry eyes"],
-        "it": ["affaticamento occhi", "occhi stanchi", "occhi affaticati", "schermi", "stanchezza visiva", "occhi secchi"],
-        "es": ["fatiga visual", "ojos cansados", "pantallas", "vista cansada", "ojos secos"]
+        "en": [
+          "eye strain",
+          "eyes hurt",
+          "screen fatigue",
+          "tired eyes",
+          "screens",
+          "computer eyes",
+          "dry eyes"
+        ],
+        "it": [
+          "affaticamento occhi",
+          "occhi stanchi",
+          "occhi affaticati",
+          "schermi",
+          "stanchezza visiva",
+          "occhi secchi"
+        ],
+        "es": [
+          "fatiga visual",
+          "ojos cansados",
+          "pantallas",
+          "vista cansada",
+          "ojos secos"
+        ]
       },
-      "title": { "en": "Eye strain from screens", "it": "Affaticamento degli occhi da schermi", "es": "Fatiga visual por pantallas" },
+      "title": {
+        "en": "Eye strain from screens",
+        "it": "Affaticamento degli occhi da schermi",
+        "es": "Fatiga visual por pantallas"
+      },
       "blurb": {
         "en": "Screen strain usually eases with distance, blinking, and regular breaks.",
         "it": "L'affaticamento da schermo di solito si attenua con la distanza, l'ammiccamento e pause regolari.",
@@ -586,15 +972,15 @@
         ],
         "it": [
           "Ogni 20 minuti guarda qualcosa di lontano per 20 secondi.",
-          "Ammicca in modo completo e alza lo schermo cosi il collo resta neutro.",
-          "Abbassa la luminosita dello schermo per adattarla alla stanza e riduci i riflessi.",
-          "Riposa gli occhi in una luce piu morbida per qualche minuto."
+          "Ammicca in modo completo e alza lo schermo così il collo resta neutro.",
+          "Abbassa la luminosità dello schermo per adattarla alla stanza e riduci i riflessi.",
+          "Riposa gli occhi in una luce più morbida per qualche minuto."
         ],
         "es": [
           "Cada 20 minutos mira algo lejano durante 20 segundos.",
           "Parpadea por completo y sube la pantalla para que el cuello quede neutro.",
-          "Baja el brillo de la pantalla para igualarlo a la habitacion y reduce los reflejos.",
-          "Descansa los ojos con una luz mas suave durante unos minutos."
+          "Baja el brillo de la pantalla para igualarlo a la habitación y reduce los reflejos.",
+          "Descansa los ojos con una luz más suave durante unos minutos."
         ]
       },
       "cautions": {
@@ -610,7 +996,7 @@
         ],
         "es": [
           "No sigas trabajando con un dolor agudo en los ojos.",
-          "Evita pantallas muy brillantes en una habitacion oscura.",
+          "Evita pantallas muy brillantes en una habitación oscura.",
           "No te frotes los ojos con fuerza."
         ]
       },
@@ -623,33 +1009,72 @@
         "it": [
           "Perdita improvvisa della vista, visione doppia o un sipario sul campo visivo.",
           "Dolore forte all'occhio, trauma o schizzo di sostanza chimica.",
-          "Cambio della vista con mal di testa forte, debolezza o difficolta a parlare."
+          "Cambio della vista con mal di testa forte, debolezza o difficoltà a parlare."
         ],
         "es": [
-          "Perdida subita de vision, vision doble o una cortina sobre la vista.",
-          "Dolor fuerte en el ojo, golpe o salpicadura quimica.",
-          "Cambio de vision con dolor de cabeza fuerte, debilidad o dificultad para hablar."
+          "Pérdida súbita de visión, visión doble o una cortina sobre la vista.",
+          "Dolor fuerte en el ojo, golpe o salpicadura química.",
+          "Cambio de visión con dolor de cabeza fuerte, debilidad o dificultad para hablar."
         ]
       },
       "related": [
-        { "source": "focus", "id": "sf-panoramic" },
-        { "source": "sleep", "id": "sf-lux" },
-        { "source": "focus", "id": "sf-ultradian" },
-        { "source": "books", "id": "focus" }
+        {
+          "source": "focus",
+          "id": "sf-panoramic"
+        },
+        {
+          "source": "sleep",
+          "id": "sf-lux"
+        },
+        {
+          "source": "focus",
+          "id": "sf-ultradian"
+        },
+        {
+          "source": "books",
+          "id": "focus"
+        }
       ]
     },
     {
       "id": "tension",
       "keywords": {
-        "en": ["neck tension", "back tension", "neck pain", "back pain", "stiff neck", "tight shoulders", "muscle tension"],
-        "it": ["tensione al collo", "tensione alla schiena", "collo rigido", "mal di schiena", "spalle tese", "tensione muscolare", "collo e schiena"],
-        "es": ["tension de cuello", "tension de espalda", "dolor de cuello", "dolor de espalda", "hombros tensos", "tension muscular"]
+        "en": [
+          "neck tension",
+          "back tension",
+          "neck pain",
+          "back pain",
+          "stiff neck",
+          "tight shoulders",
+          "muscle tension"
+        ],
+        "it": [
+          "tensione al collo",
+          "tensione alla schiena",
+          "collo rigido",
+          "mal di schiena",
+          "spalle tese",
+          "tensione muscolare",
+          "collo e schiena"
+        ],
+        "es": [
+          "tension de cuello",
+          "tension de espalda",
+          "dolor de cuello",
+          "dolor de espalda",
+          "hombros tensos",
+          "tension muscular"
+        ]
       },
-      "title": { "en": "Neck and back tension", "it": "Tensione a collo e schiena", "es": "Tension de cuello y espalda" },
+      "title": {
+        "en": "Neck and back tension",
+        "it": "Tensione a collo e schiena",
+        "es": "Tensión de cuello y espalda"
+      },
       "blurb": {
         "en": "Desk tension often eases with posture changes, gentle movement, and a slower breath.",
-        "it": "La tensione da scrivania spesso si attenua con cambi di postura, movimento gentile e un respiro piu lento.",
-        "es": "La tension de escritorio suele aliviarse con cambios de postura, movimiento suave y una respiracion mas lenta."
+        "it": "La tensione da scrivania spesso si attenua con cambi di postura, movimento gentile e un respiro più lento.",
+        "es": "La tensión de escritorio suele aliviarse con cambios de postura, movimiento suave y una respiración más lenta."
       },
       "steps": {
         "en": [
@@ -665,10 +1090,10 @@
           "Usa un'espirazione lenta per 2 o 3 minuti se i muscoli restano contratti."
         ],
         "es": [
-          "Levantate, baja los hombros y camina unos minutos.",
+          "Levántate, baja los hombros y camina unos minutos.",
           "Pon la pantalla a la altura de los ojos y apoya ambos pies.",
-          "Gira despacio la cabeza a un lado y al otro dentro de un rango comodo.",
-          "Usa una exhalacion lenta durante 2 o 3 minutos si los musculos siguen tensos."
+          "Gira despacio la cabeza a un lado y al otro dentro de un rango cómodo.",
+          "Usa una exhalación lenta durante 2 o 3 minutos si los músculos siguen tensos."
         ]
       },
       "cautions": {
@@ -680,12 +1105,12 @@
         "it": [
           "Non forzare un allungamento fino a un dolore acuto.",
           "Evita di restare a lungo nella stessa postura senza pausa.",
-          "Un collo rigido con febbre non e una comune tensione da scrivania."
+          "Un collo rigido con febbre non è una comune tensione da scrivania."
         ],
         "es": [
           "No fuerces un estiramiento hasta un dolor agudo.",
           "Evita quedarte mucho tiempo en la misma postura sin pausa.",
-          "Un cuello rigido con fiebre no es una tension comun de escritorio."
+          "Un cuello rígido con fiebre no es una tensión común de escritorio."
         ]
       },
       "redFlags": {
@@ -700,30 +1125,65 @@
           "Dolore al petto, o dolore che si accompagna a mancanza di fiato."
         ],
         "es": [
-          "Rigidez de nuca con fiebre, dolor de cabeza fuerte o confusion.",
-          "Hormigueo, debilidad, perdida del control de la vejiga o dolor tras una caida.",
-          "Dolor de pecho, o dolor acompanado de falta de aire."
+          "Rigidez de nuca con fiebre, dolor de cabeza fuerte o confusión.",
+          "Hormigueo, debilidad, pérdida del control de la vejiga o dolor tras una caída.",
+          "Dolor de pecho, o dolor acompañado de falta de aire."
         ]
       },
       "related": [
-        { "source": "food", "id": "h-walk" },
-        { "source": "food", "id": "h-sigh" },
-        { "source": "focus", "id": "sf-panoramic" },
-        { "source": "books", "id": "breath" }
+        {
+          "source": "food",
+          "id": "h-walk"
+        },
+        {
+          "source": "food",
+          "id": "h-sigh"
+        },
+        {
+          "source": "focus",
+          "id": "sf-panoramic"
+        },
+        {
+          "source": "books",
+          "id": "breath"
+        }
       ]
     },
     {
       "id": "sugar",
       "keywords": {
-        "en": ["sugar craving", "sugar cravings", "glucose spike", "sweet craving", "craving sugar", "blood sugar"],
-        "it": ["voglia di zucchero", "voglie di dolce", "picco glicemico", "craving di zucchero", "voglia di dolci"],
-        "es": ["antojo de azucar", "antojos de dulce", "pico de glucosa", "ganas de dulce", "pico glucemico"]
+        "en": [
+          "sugar craving",
+          "sugar cravings",
+          "glucose spike",
+          "sweet craving",
+          "craving sugar",
+          "blood sugar"
+        ],
+        "it": [
+          "voglia di zucchero",
+          "voglie di dolce",
+          "picco glicemico",
+          "craving di zucchero",
+          "voglia di dolci"
+        ],
+        "es": [
+          "antojo de azucar",
+          "antojos de dulce",
+          "pico de glucosa",
+          "ganas de dulce",
+          "pico glucemico"
+        ]
       },
-      "title": { "en": "Sugar cravings or glucose spikes", "it": "Voglia di zucchero o picchi glicemici", "es": "Antojos de azucar o picos de glucosa" },
+      "title": {
+        "en": "Sugar cravings or glucose spikes",
+        "it": "Voglia di zucchero o picchi glicemici",
+        "es": "Antojos de azúcar o picos de glucosa"
+      },
       "blurb": {
         "en": "A short walk after eating and a less sugary next choice are the practical first steps already described on this site.",
-        "it": "Una camminata breve dopo mangiato e una scelta successiva meno zuccherata sono i primi passi pratici gia descritti su questo sito.",
-        "es": "Una caminata breve despues de comer y una eleccion siguiente menos azucarada son los primeros pasos practicos ya descritos en este sitio."
+        "it": "Una camminata breve dopo mangiato e una scelta successiva meno zuccherata sono i primi passi pratici già descritti su questo sito.",
+        "es": "Una caminata breve después de comer y una elección siguiente menos azucarada son los primeros pasos prácticos ya descritos en este sitio."
       },
       "steps": {
         "en": [
@@ -739,9 +1199,9 @@
           "Tieni le bevande dolci occasionali, invece che continue nel pomeriggio."
         ],
         "es": [
-          "Camina 10 minutos despues de una comida o una bebida dulce.",
+          "Camina 10 minutos después de una comida o una bebida dulce.",
           "Bebe agua y espera 10 minutos antes de decidir otro alimento dulce.",
-          "Acompana el siguiente carbohidrato con proteina, fibra o grasa de alimentos ordinarios.",
+          "Acompaña el siguiente carbohidrato con proteína, fibra o grasa de alimentos ordinarios.",
           "Deja las bebidas dulces como algo ocasional, no continuo durante la tarde."
         ]
       },
@@ -758,8 +1218,8 @@
         ],
         "es": [
           "No trates una sed fuerte repetida o ganas frecuentes de orinar como un simple antojo.",
-          "Evita usar mas dulces para perseguir el siguiente bajon.",
-          "Esta pagina no sustituye el control de glucosa indicado por un clinico."
+          "Evita usar más dulces para perseguir el siguiente bajón.",
+          "Esta página no sustituye el control de glucosa indicado por un clínico."
         ]
       },
       "redFlags": {
@@ -771,19 +1231,31 @@
         "it": [
           "Confusione, svenimento, vomito o alito fruttato con sete intensa.",
           "Diabete noto con valori molto alti o molto bassi e malessere.",
-          "Dolore al petto, debolezza grave o difficolta a restare svegli."
+          "Dolore al petto, debolezza grave o difficoltà a restare svegli."
         ],
         "es": [
-          "Confusion, desmayo, vomito o aliento afrutado con sed intensa.",
+          "Confusión, desmayo, vómito o aliento afrutado con sed intensa.",
           "Diabetes conocida con valores muy altos o muy bajos y malestar.",
           "Dolor de pecho, debilidad grave o dificultad para mantenerse despierto."
         ]
       },
       "related": [
-        { "source": "food", "id": "h-walk" },
-        { "source": "food", "id": "h-sugar" },
-        { "source": "food", "id": "h-starch" },
-        { "source": "books", "id": "nutrition" }
+        {
+          "source": "food",
+          "id": "h-walk"
+        },
+        {
+          "source": "food",
+          "id": "h-sugar"
+        },
+        {
+          "source": "food",
+          "id": "h-starch"
+        },
+        {
+          "source": "books",
+          "id": "nutrition"
+        }
       ]
     }
   ]

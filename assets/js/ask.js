@@ -195,6 +195,14 @@
     }
   }
 
+  function syncHead() {
+    if (!guides) return;
+    const title = t(guides.ui.title);
+    document.title = title + ' · AwakerHz';
+    const meta = document.querySelector('meta[name="description"]');
+    if (meta) meta.setAttribute('content', t(guides.ui.sub));
+  }
+
   function renderChips() {
     const mount = document.getElementById('askChips');
     if (!mount || !guides) return;
@@ -219,6 +227,7 @@
       answer(input.value);
     });
     document.addEventListener('i18n:changed', () => {
+      syncHead();
       renderChips();
       if (lastQuery) answer(lastQuery);
     });
@@ -233,6 +242,7 @@
         return src.items(data).map(item => Object.assign({ source: src.file, page: src.page }, item));
       }));
       cards = loaded.flat();
+      syncHead();
       renderChips();
       bind();
     } catch (e) {
