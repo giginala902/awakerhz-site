@@ -120,15 +120,6 @@ window.I18N = {
     "video.3.meta": "1 ora · Chakra della Corona",
     "videos.cta": "Vedi tutti i video su YouTube →",
 
-    /* about */
-    "about.label": "La Mia Missione",
-    "about.title": "La Scienza Incontra la Spiritualità",
-    "about.p1": "AwakerHz unisce la saggezza antica alla comprensione moderna. Creo musica a frequenze di alta qualità: toni Solfeggio, binaural beats e chakra healing, pensati per sostenere meditazione, sonno e crescita spirituale.",
-    "about.p2": "Ogni traccia è realizzata con precisione: toni in Hz accurati, differenziali binaurali calibrati e paesaggi sonori immersivi che invitano a stati di coscienza profondi.",
-    "about.stat1": "Frequenze",
-    "about.stat2": "Video in Programma",
-    "about.stat3": "Ore di Suono",
-
     /* newsletter */
     "nl.label": "Resta in Contatto",
     "nl.title": "Unisciti alla Community",
@@ -302,15 +293,6 @@ window.I18N = {
     "video.3.title": "963 Hz | La Frecuencia de Dios | Activación del Chakra Corona | 1 Hora",
     "video.3.meta": "1 hora · Chakra Corona",
     "videos.cta": "Ver todos los vídeos en YouTube →",
-
-    /* nosotros */
-    "about.label": "Mi Misión",
-    "about.title": "La Ciencia se Encuentra con la Espiritualidad",
-    "about.p1": "AwakerHz une la sabiduría antigua con la comprensión moderna. Creo música de frecuencias de alta calidad: tonos Solfeggio, binaural beats y chakra healing, diseñados para apoyar la meditación, el sueño y el crecimiento espiritual.",
-    "about.p2": "Cada pista se elabora con precisión: tonos en Hz exactos, diferenciales binaurales calibrados y paisajes sonoros envolventes que invitan a estados profundos de conciencia.",
-    "about.stat1": "Frecuencias",
-    "about.stat2": "Vídeos Planeados",
-    "about.stat3": "Horas de Sonido",
 
     /* newsletter */
     "nl.label": "Mantente Conectado",
